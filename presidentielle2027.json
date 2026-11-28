@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T17:22:54Z",
+  "updatedAt": "2026-11-28T17:11:06Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6173,6 +6173,27 @@
       "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-oui-on-aide-mais-au-detriment-de-quoi-teddy-riner-tente-de-clarifier-ses-propos-sur-lukraine-26-11-2026-PKPDMF6P3JAORDG47A3L52BDME.php",
       "kind": "presse",
       "date": "2026-11-26"
+    },
+    "lcp-2026-11-27-lepen-outre-mer": {
+      "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+      "publisher": "LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+      "kind": "presse",
+      "date": "2026-11-27"
+    },
+    "lemonde-2026-11-27-lepen-secret-instruction": {
+      "title": "Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html",
+      "kind": "presse",
+      "date": "2026-11-27"
+    },
+    "tv5monde-afp-2026-11-27-melenchon-chine": {
+      "title": "À Berlin, Mélenchon promet de « ne pas aider les Américains à faire la guerre aux Chinois »",
+      "publisher": "TV5MONDE / AFP",
+      "url": "https://information.tv5monde.com/france/berlin-melenchon-promet-de-ne-pas-aider-les-americains-faire-la-guerre-aux-chinois-2847320",
+      "kind": "presse",
+      "date": "2026-11-27"
     }
   },
   "candidates": [
@@ -23912,13 +23933,14 @@
           "themeKey": "log",
           "subthemeKey": "log-outre-mer",
           "title": "Hausse du budget de la mission Outre-mer",
-          "detail": "Marine Le Pen propose d'augmenter de 0,7 Md€ le budget de la mission Outre-mer pour renforcer les infrastructures et la compétitivité des entreprises ultramarines, et de réformer l'octroi de mer. Figure dans le contre-budget 2026 présenté le 23 octobre 2025 par le groupe Rassemblement national à l'Assemblée nationale, que préside Marine Le Pen.",
+          "detail": "Marine Le Pen propose d'augmenter de 0,7 Md€ le budget de la mission Outre-mer pour renforcer les infrastructures et la compétitivité des entreprises ultramarines, et de réformer l'octroi de mer. Figure dans le contre-budget 2026 présenté le 23 octobre 2025 par le groupe Rassemblement national à l'Assemblée nationale, que préside Marine Le Pen. Lors de la présentation du 27 novembre 2026, Jordan Bardella a annoncé un relèvement de 10 % de l’effort de l’État outre-mer, soit près de 3 milliards d’euros sur cinq ans ; le projet prévoit aussi une réforme de l’octroi de mer et des dispositifs de défiscalisation ciblés.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2025-10-23",
-          "lastChanged": "2025-10-23",
+          "lastChanged": "2026-11-28",
           "sourceIds": [
-            "rassemblementnational-2025-10-23-contre-budget-2026"
+            "rassemblementnational-2025-10-23-contre-budget-2026",
+            "lcp-2026-11-27-lepen-outre-mer"
           ],
           "history": [
             {
@@ -23927,6 +23949,16 @@
               "sourceIds": [
                 "rassemblementnational-2025-10-23-contre-budget-2026"
               ]
+            },
+            {
+              "date": "2026-11-28",
+              "type": "modification",
+              "note": "Ajout du chiffrage annoncé par Jordan Bardella et des précisions présentées par le RN le 27 novembre 2026.",
+              "sourceIds": [
+                "lcp-2026-11-27-lepen-outre-mer"
+              ],
+              "before": "Hausse du budget de la mission Outre-mer — Marine Le Pen propose d'augmenter de 0,7 Md€ le budget de la mission Outre-mer pour renforcer les infrastructures et la compétitivité des entreprises ultramarines, et de réformer l'octroi de mer. Figure dans le contre-budget 2026 présenté le 23 octobre 2025 par le groupe Rassemblement national à l'Assemblée nationale, que préside Marine Le Pen.",
+              "after": "Hausse du budget de la mission Outre-mer — Marine Le Pen propose d'augmenter de 0,7 Md€ le budget de la mission Outre-mer pour renforcer les infrastructures et la compétitivité des entreprises ultramarines, et de réformer l'octroi de mer. Figure dans le contre-budget 2026 présenté le 23 octobre 2025 par le groupe Rassemblement national à l'Assemblée nationale, que préside Marine Le Pen. Lors de la présentation du 27 novembre 2026, Jordan Bardella a annoncé un relèvement de 10 % de l’effort de l’État outre-mer, soit près de 3 milliards d’euros sur cinq ans ; le projet prévoit aussi une réforme de l’octroi de mer et des dispositifs de défiscalisation ciblés."
             }
           ]
         },
@@ -24489,6 +24521,121 @@
               "sourceIds": [
                 "lemonde-2026-11-26-lepen-is-progressif",
                 "leparisien-2026-11-26-lepen-bareme-is"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-log-loi-programmation-outre-mer",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Loi de programmation de douze ans pour les outre-mer",
+          "detail": "Marine Le Pen propose une loi de programmation dédiée aux outre-mer, votée dès les premiers mois du mandat et pensée sur douze ans, avec des objectifs chiffrés d’autonomie économique et d’autosuffisance alimentaire et énergétique. Le détail doit être dévoilé ultérieurement. Présenté le 27 novembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-28",
+          "lastChanged": "2026-11-28",
+          "sourceIds": [
+            "lcp-2026-11-27-lepen-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-11-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-11-27-lepen-outre-mer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-log-bouclier-transport-outre-mer",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Un aller-retour annuel à prix contraint entre les outre-mer et l’Hexagone",
+          "detail": "Marine Le Pen propose un « bouclier tarifaire » garantissant à chaque résident ultramarin un aller-retour annuel vers l’Hexagone à un prix contraint. Présenté le 27 novembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-28",
+          "lastChanged": "2026-11-28",
+          "sourceIds": [
+            "lcp-2026-11-27-lepen-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-11-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-11-27-lepen-outre-mer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-log-ministere-etat-outre-mer",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Création d’un ministère d’État des Outre-mer chargé du domaine maritime",
+          "detail": "Marine Le Pen propose de créer un ministère d’État des Outre-mer également chargé du domaine maritime et du développement des zones économiques exclusives, ainsi qu’un conseil interministériel consacré aux outre-mer réuni deux fois par an. Présenté le 27 novembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-28",
+          "lastChanged": "2026-11-28",
+          "sourceIds": [
+            "lcp-2026-11-27-lepen-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-11-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-11-27-lepen-outre-mer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-def-base-interarmees-noumea",
+          "themeKey": "def",
+          "subthemeKey": "def-budget",
+          "title": "Renforcement d’une base interarmées à Nouméa",
+          "detail": "Marine Le Pen propose de créer une base interarmées renforcée à Nouméa, en Nouvelle-Calédonie. Présenté le 27 novembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-28",
+          "lastChanged": "2026-11-28",
+          "sourceIds": [
+            "lcp-2026-11-27-lepen-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-11-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-11-27-lepen-outre-mer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-aggravation-peines-recel-secret-instruction",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Aggravation des peines pour recel de violation du secret de l’enquête ou de l’instruction par les journalistes",
+          "detail": "Marine Le Pen propose d’aggraver les peines existantes lorsque des journalistes sont condamnés pour recel de violation du secret de l’enquête ou de l’instruction. Déclaration lors d’une conférence de presse le 27 novembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-28",
+          "lastChanged": "2026-11-28",
+          "sourceIds": [
+            "lemonde-2026-11-27-lepen-secret-instruction"
+          ],
+          "history": [
+            {
+              "date": "2026-11-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-11-27-lepen-secret-instruction"
               ]
             }
           ]
@@ -31877,14 +32024,15 @@
           "themeKey": "etr",
           "subthemeKey": "etr-puissances",
           "title": "Coopération avec la Chine",
-          "detail": "Jean-Luc Mélenchon se prononce pour une coopération avec la Chine.",
+          "detail": "Jean-Luc Mélenchon se prononce pour une coopération avec la Chine. À Berlin, le 27 novembre 2026, il déclare qu’en cas d’élection il ouvrirait « immédiatement » des discussions avec Pékin et que la France n’aiderait pas les États-Unis à faire la guerre à la Chine.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-07-01",
-          "lastChanged": "2026-07-01",
+          "lastChanged": "2026-11-28",
           "sourceIds": [
             "businessam-2026-07-01-le-candidat-a-la-presidence-francaise",
-            "melenchon-fr-2026-09-28-doctrine-geopolitique"
+            "melenchon-fr-2026-09-28-doctrine-geopolitique",
+            "tv5monde-afp-2026-11-27-melenchon-chine"
           ],
           "history": [
             {
@@ -31893,6 +32041,16 @@
               "sourceIds": [
                 "businessam-2026-07-01-le-candidat-a-la-presidence-francaise"
               ]
+            },
+            {
+              "date": "2026-11-28",
+              "type": "modification",
+              "note": "Ajout d’une déclaration sur les relations avec Pékin et un éventuel conflit sino-américain.",
+              "sourceIds": [
+                "tv5monde-afp-2026-11-27-melenchon-chine"
+              ],
+              "before": "Coopération avec la Chine — Jean-Luc Mélenchon se prononce pour une coopération avec la Chine.",
+              "after": "Coopération avec la Chine — Jean-Luc Mélenchon se prononce pour une coopération avec la Chine. À Berlin, le 27 novembre 2026, il déclare qu’en cas d’élection il ouvrirait « immédiatement » des discussions avec Pékin et que la France n’aiderait pas les États-Unis à faire la guerre à la Chine."
             }
           ]
         },
@@ -81358,6 +81516,162 @@
           ]
         }
       ]
+    },
+    {
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNEWS"
+      ],
+      "fieldworkStart": "2026-11-25",
+      "fieldworkEnd": "2026-11-26",
+      "publishedAt": "2026-11-26",
+      "population": "Échantillon de 912 personnes inscrites sur les listes électorales, issu d’un échantillon de 1 020 personnes représentatif de la population française âgée de 18 ans et plus.",
+      "sampleSize": 1020,
+      "method": "Enquête en ligne par questionnaire auto-administré CAWI ; méthode des quotas selon le sexe, l’âge, la catégorie socioprofessionnelle, la catégorie d’agglomération et la région.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/11/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-26-novembre-2026.pdf",
+      "id": "opinionway-2026-11-26-cnews-t1",
+      "round": 1,
+      "margin": "Marge d’incertitude de 1,7 à 3,8 points au plus pour les résultats publiés sur les inscrits certains d’aller voter.",
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Premier tour (Karim Bouamrane : moins de 1 %)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 4
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 12
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNEWS"
+      ],
+      "fieldworkStart": "2026-11-25",
+      "fieldworkEnd": "2026-11-26",
+      "publishedAt": "2026-11-26",
+      "population": "Échantillon de 912 personnes inscrites sur les listes électorales, issu d’un échantillon de 1 020 personnes représentatif de la population française âgée de 18 ans et plus.",
+      "sampleSize": 1020,
+      "method": "Enquête en ligne par questionnaire auto-administré CAWI ; méthode des quotas selon le sexe, l’âge, la catégorie socioprofessionnelle, la catégorie d’agglomération et la région.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/11/OpinionWay-pour-CNEWS-Les-intentions-de-vote-a-lelection-presidentielle-2027-26-novembre-2026.pdf",
+      "id": "opinionway-2026-11-26-cnews-t2",
+      "round": 2,
+      "margin": "Marges d’incertitude maximales selon l’hypothèse : 4,2 points (Mélenchon), 4,6 (Lisnard), 4,3 (Glucksmann), 4,4 (Philippe).",
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Jean-Luc Mélenchon contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 31
+            },
+            {
+              "candidateId": "lepen",
+              "value": 69
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "David Lisnard contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 45
+            },
+            {
+              "candidateId": "lepen",
+              "value": 55
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Raphaël Glucksmann contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 42
+            },
+            {
+              "candidateId": "lepen",
+              "value": 58
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Édouard Philippe contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 41
+            },
+            {
+              "candidateId": "lepen",
+              "value": 59
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -82930,9 +83244,39 @@
       "sourceIds": [
         "lcp-2026-11-21-ruffin-retrait"
       ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-11-27-outre-mer",
+      "date": "2026-11-28",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Présente les grandes orientations du projet du RN pour les outre-mer lors d’une conférence de presse. Le détail du texte de programmation doit être dévoilé ultérieurement.",
+      "quote": "« Mon projet présidentiel rompt radicalement avec ce cercle vicieux. »",
+      "sourceIds": [
+        "lcp-2026-11-27-lepen-outre-mer"
+      ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-11-27-chine",
+      "date": "2026-11-27",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "À Berlin, annonce qu’il ouvrirait des discussions avec Pékin s’il était élu et qu’il refuserait d’aider les États-Unis à faire la guerre à la Chine.",
+      "quote": "« Nous n’aiderons pas les Américains à faire la guerre aux Chinois. »",
+      "sourceIds": [
+        "tv5monde-afp-2026-11-27-melenchon-chine"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-11-28",
+      "text": "Veille depuis le 26 novembre : ajout du sondage OpinionWay pour CNEWS du 26 novembre (premier tour et quatre duels de second tour), avec notice de la Commission des sondages ; la valeur « moins de 1 % » de Karim Bouamrane figure dans le libellé de l’hypothèse sans valeur numérique inventée. Mise à jour du budget outre-mer de Marine Le Pen à partir de la conférence de presse RN du 27 novembre ; ajout de propositions sur la programmation outre-mer, le transport aérien, le ministère, le conseil interministériel et la base de Nouméa ; ajout de sa proposition d’aggravation des peines liées au recel de violations du secret de l’enquête ou de l’instruction. Mise à jour de la mesure de Jean-Luc Mélenchon sur la Chine après ses déclarations à Berlin du 27 novembre. Ajout des déclarations de campagne de ces deux candidats."
+    },
     {
       "date": "2026-11-26",
       "text": "Mise à jour du 26 novembre : ajout des propositions de santé présentées par Édouard Philippe (vaccinations, accès aux soins, effectifs médicaux, écrans et intelligence artificielle), avec précision de sa proposition sur la vaccination HPV ; ajout de la proposition de Marine Le Pen d’un barème de l’impôt sur les sociétés à cinq tranches, sans inventer les taux ni les seuils ; ajout des dernières déclarations publiques d’Édouard Philippe, Marine Le Pen et Teddy Riner. Sources de presse ouvertes le jour de la veille. Aucun chiffre de taux ou de seuil absent des sources n’a été extrapolé."
