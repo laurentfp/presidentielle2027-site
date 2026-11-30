@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T17:11:06Z",
+  "updatedAt": "2026-11-30T21:49:55Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6194,6 +6194,45 @@
       "url": "https://information.tv5monde.com/france/berlin-melenchon-promet-de-ne-pas-aider-les-americains-faire-la-guerre-aux-chinois-2847320",
       "kind": "presse",
       "date": "2026-11-27"
+    },
+    "batho-priorites-pleine-sante-2026-11-30": {
+      "title": "La pleine santé",
+      "publisher": "Delphine Batho",
+      "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+      "kind": "programme"
+    },
+    "batho-priorites-republique-terrestre-2026-11-30": {
+      "title": "La République terrestre",
+      "publisher": "Delphine Batho",
+      "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+      "kind": "programme"
+    },
+    "riner-engagements-prioritaires-2026-11-30": {
+      "title": "Accueil | La France Qu’on Veut",
+      "publisher": "La France Qu’on Veut — Teddy Riner",
+      "url": "https://www.riner2027.fr/",
+      "kind": "programme"
+    },
+    "leparisien-2026-11-30-riner-cent-parrainages": {
+      "title": "Présidentielle 2027 : « Ça avance bien », Teddy Riner assure avoir déjà « à peu près » cent parrainages",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-avance-bien-teddy-riner-assure-avoir-deja-a-peu-pres-cent-parrainages-30-11-2026-LWCASZQ7JRBI5GKQYXKXLFPEMU.php",
+      "kind": "presse",
+      "date": "2026-11-30"
+    },
+    "lfi-2026-11-30-projet-accord-ecologistes": {
+      "title": "Communiqué - Un projet d’accord historique entre la France insoumise et les Écologistes",
+      "publisher": "La France insoumise",
+      "url": "https://lafranceinsoumise.fr/2026/11/30/communique-un-projet-daccord-historique-entre-la-france-insoumise-et-les-ecologistes/",
+      "kind": "programme",
+      "date": "2026-11-30"
+    },
+    "lcp-2026-11-30-tondelier-accord-lfi": {
+      "title": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon",
+      "publisher": "LCP-Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
+      "kind": "presse",
+      "date": "2026-11-30"
     }
   },
   "candidates": [
@@ -10223,8 +10262,354 @@
               ]
             }
           ]
+        },
+        {
+          "id": "batho-agr-retrait-pesticides-cmr-endocriniens",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Retrait des pesticides CMR et perturbateurs endocriniens",
+          "detail": "Retrait immédiat des autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-agr-aides-bio-agroecologie",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Aides agricoles conditionnées au bio et à l’agroécologie",
+          "detail": "Conditionnement des aides à ces pratiques au terme du quinquennat.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-ecol-conseils-citoyens-eau",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Création de conseils citoyens de l’eau",
+          "detail": "Conseils territoriaux chargés de la qualité et de la disponibilité de l’eau potable.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-agr-nutriscore-obligatoire",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Nutriscore obligatoire",
+          "detail": "Obligation d’afficher le Nutriscore.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-agr-interdiction-publicite-produits-nocifs",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Interdiction de publicité pour les produits nocifs",
+          "detail": "Interdiction de la publicité pour les produits alimentaires nocifs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-san-regulation-installation-medecins",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Régulation de l’installation des médecins",
+          "detail": "Adoption de la proposition de loi transpartisane contre les déserts médicaux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-san-creation-centres-sante",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Création de centres de santé",
+          "detail": "Centres de santé prévus dans cette proposition de loi.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-san-defenseur-sante-humaine-animale",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Création d’un Défenseur de la santé humaine et animale",
+          "detail": "Autorité saisissable par les citoyens et disposant de pouvoirs d’enquête.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-inst-pleine-sante-habitabilite-constitution",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Pleine santé et habitabilité inscrites dans la Constitution",
+          "detail": "Constitutionnalisation de ces deux principes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-pleine-sante-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-pleine-sante-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-inst-ressources-autonomes-territoires",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Ressources autonomes pour les territoires",
+          "detail": "Réorganisation des compétences et autonomie de ressources pour l’adaptation climatique locale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-republique-terrestre-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-republique-terrestre-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-fin-empreinte-ecologique-indice-sante-sociale",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Décisions fondées sur l’empreinte écologique et la santé sociale",
+          "detail": "Remplacement de l’objectif de croissance du PIB par ces indicateurs pour guider les décisions publiques.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-republique-terrestre-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-republique-terrestre-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-fin-programmation-budgetaire-ecologique",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Programmation budgétaire pluriannuelle pour l’écologie",
+          "detail": "Lois de programmation pour la sortie des énergies fossiles, l’adaptation climatique et la souveraineté écologique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-republique-terrestre-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-republique-terrestre-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-ent-controle-administratif-posteriori",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Contrôle administratif a posteriori",
+          "detail": "Règles stabilisées et priorité au contrôle après mise en œuvre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-republique-terrestre-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-republique-terrestre-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-inst-loi-separation-lobbies-etat",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Loi de séparation des lobbies et de l’État",
+          "detail": "Présentation au Parlement d’une loi de séparation entre les lobbies et l’État.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-republique-terrestre-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-republique-terrestre-2026-11-30"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-inst-etats-generaux-outre-mer",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "États généraux des outre-mer",
+          "detail": "Concertation avec les forces de la société civile sur l’égalité territoriale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "batho-priorites-republique-terrestre-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-priorites-republique-terrestre-2026-11-30"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "websiteUrl": "https://www.delphinebatho.fr/"
     },
     {
       "id": "bayrou",
@@ -46961,7 +47346,8 @@
           "sourceIds": [
             "dhnet-2026-11-09-des-tatamis-a-l-elysee-teddy-riner",
             "lcp-2026-11-10-que-propose-teddy-riner",
-            "publicsenat-2026-11-10-teddy-riner-capital-sympathie"
+            "publicsenat-2026-11-10-teddy-riner-capital-sympathie",
+            "riner-engagements-prioritaires-2026-11-30"
           ],
           "history": [
             {
@@ -47018,6 +47404,41 @@
                 "lcp-2026-11-10-que-propose-teddy-riner"
               ]
             }
+          ]
+        },
+        {
+          "id": "riner-fin-financement-principalement-francais",
+          "themeKey": "fin",
+          "subthemeKey": "fin-dette",
+          "title": "Dette financée principalement auprès des Français",
+          "detail": "Priorité au financement de la dette française par les Français ; modalités non détaillées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "riner-engagements-prioritaires-2026-11-30"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "riner-engagements-prioritaires-2026-11-30"
+              ]
+            }
+          ]
+        }
+      ],
+      "websiteUrl": "https://www.riner2027.fr/",
+      "programmeUrl": "https://www.riner2027.fr/",
+      "sponsorships": [
+        {
+          "date": "2026-11-29",
+          "count": 100,
+          "kind": "annonce",
+          "sourceIds": [
+            "leparisien-2026-11-30-riner-cent-parrainages"
           ]
         }
       ]
@@ -64877,6 +65298,16 @@
             "sourceIds": [
               "publicsenat-2026-11-12-grand-oral-services-publics"
             ]
+          },
+          "batho": {
+            "value": 2,
+            "note": "Propose une loi régulant l’installation médicale pour lutter contre les déserts médicaux.",
+            "measureIds": [
+              "batho-san-regulation-installation-medecins"
+            ],
+            "sourceIds": [
+              "batho-priorites-pleine-sante-2026-11-30"
+            ]
           }
         }
       },
@@ -81672,6 +82103,283 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cluster17-2026-11-26",
+      "institute": "Cluster17",
+      "sponsors": [
+        "Politico"
+      ],
+      "fieldworkStart": "2026-11-24",
+      "fieldworkEnd": "2026-11-26",
+      "publishedAt": "2026-11-30",
+      "population": "1 534 inscrits sur les listes électorales issus de 1 640 adultes représentatifs de la population française.",
+      "sampleSize": 1534,
+      "method": "Questionnaire auto-administré en ligne ; quotas selon sexe, âge, catégorie socioprofessionnelle, taille de commune et région. Redressements sociodémographiques et politiques (présidentielle 2022, européennes 2024), pondération par la probabilité de vote. Intentions exprimées H1–H5 : 1 441, 1 416, 1 395, 1 356, 1 369 ; effectifs utiles pondérés : 1 092, 1 065, 1 031, 995, 1 014.",
+      "margin": "Grille pour des scores de 5 à 95 % : ±1,3 à ±3,0 points (H1 et H2) ; ±1,3 à ±3,1 (H3 et H5) ; ±1,4 à ±3,1 (H4). Voir page 3 de la notice.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "reportUrl": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Scénario élargi à 16 candidatures",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 9
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "attal",
+              "value": 2.5
+            },
+            {
+              "candidateId": "polony",
+              "value": 2
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 10
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 5
+            },
+            {
+              "candidateId": "asselineau",
+              "value": 1.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 28.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Scénario intermédiaire à 13 candidatures",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 11
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 5.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 29
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2.5
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Édouard Philippe et David Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "philippe",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 14
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Édouard Philippe candidat de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 22
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5.5
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "David Lisnard candidat de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 22
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -83270,9 +83978,41 @@
       "sourceIds": [
         "tv5monde-afp-2026-11-27-melenchon-chine"
       ]
+    },
+    {
+      "id": "evt-tondelier-alliance-2026-11-30",
+      "date": "2026-11-30",
+      "type": "alliance",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Annonce un projet de coalition entre Les Écologistes et LFI autour de Jean-Luc Mélenchon, avec des candidatures législatives communes. L’accord reste soumis au vote des adhérents écologistes du 10 au 13 décembre.",
+      "sourceIds": [
+        "lfi-2026-11-30-projet-accord-ecologistes",
+        "lcp-2026-11-30-tondelier-accord-lfi"
+      ]
+    },
+    {
+      "id": "evt-tondelier-declaration-2026-11-30",
+      "date": "2026-11-30",
+      "type": "declaration",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Au journal de 20 heures de France 2, annonce un projet d’accord avec LFI soumis au vote des adhérents.",
+      "quote": "« Nous sommes tombés d’accord sur une coalition gouvernementale, programmatique, législative »",
+      "sourceIds": [
+        "lcp-2026-11-30-tondelier-accord-lfi"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-11-30",
+      "text": "Veille depuis le 28 novembre. Sondages : ajout de Cluster17 pour Politico, publié le 30 novembre (terrain du 24 au 26), cinq hypothèses de premier tour ; colonnes « Publié » de la notice 10404 recoupées avec le rapport de l’institut, sans moyenne ni duel inventé. Vie de la campagne : projet d’accord Écologistes–LFI et déclaration de Marine Tondelier ajoutés. La confirmation de candidature de Teddy Riner du 29 novembre est examinée sans ajouter une seconde déclaration dans la semaine de celle déjà publiée le 26 novembre. Le vote des adhérents écologistes reste à venir ; aucun retrait définitif ni changement de statut déduit du titre indexé de LCP, dont le corps ne l’établit pas. Parrainages : 100 promesses annoncées par Teddy Riner sur France 2 le 29 novembre, chiffre approché conservé comme tel et non assimilé à des signatures validées. Mesures : rattrapage ciblé de 15 propositions des pages officielles non datées de Delphine Batho, constatées aujourd’hui, et une proposition de Teddy Riner sur l’origine du financement de la dette ; la page de campagne confirme aussi son allégement des charges déjà suivi, sans modifier cette mesure. Coordonnées de campagne vérifiées pour ces deux candidats. Questionnaire : une position ajoutée dans la banque sur l’installation médicale pour Delphine Batho. Rotation de la banque : santé, institutions et finances publiques ; les autres énoncés examinés ne justifient pas de position supplémentaire à partir de ces pages. Rotation complémentaire : Nathalie Arthaud, François Asselineau, Jean-Noël Barrot, Olivier Becht, Emmanuel Dubuisson, Philippe Herlin, Jean-François Legendre, Anasse Kazib et Selma Labib ; pages de campagne ou de programme et presse consultées, sans nouveauté établie dans le périmètre examiné. Le meeting de Selma Labib publié le 30 novembre est proposé en vidéo sans transcription vérifiable : aucune citation déduite. Recherches également effectuées pour Sébastien Bonnal et Mélody Delmur ; pas de source primaire nouvelle exploitable, pas d’ajout fondé sur les agrégateurs. Agenda et parrainages examinés dans les publications de l’organisateur LCP, du Gouvernement et dans le point de LCP du 25 novembre : aucune nouvelle échéance électorale ajoutée. Cette passe est partielle : elle ne constitue pas une revue intégrale des programmes ; les autres candidats et thèmes restent à couvrir dans la rotation hebdomadaire."
+    },
     {
       "date": "2026-11-28",
       "text": "Veille depuis le 26 novembre : ajout du sondage OpinionWay pour CNEWS du 26 novembre (premier tour et quatre duels de second tour), avec notice de la Commission des sondages ; la valeur « moins de 1 % » de Karim Bouamrane figure dans le libellé de l’hypothèse sans valeur numérique inventée. Mise à jour du budget outre-mer de Marine Le Pen à partir de la conférence de presse RN du 27 novembre ; ajout de propositions sur la programmation outre-mer, le transport aérien, le ministère, le conseil interministériel et la base de Nouméa ; ajout de sa proposition d’aggravation des peines liées au recel de violations du secret de l’enquête ou de l’instruction. Mise à jour de la mesure de Jean-Luc Mélenchon sur la Chine après ses déclarations à Berlin du 27 novembre. Ajout des déclarations de campagne de ces deux candidats."
