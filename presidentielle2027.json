@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T21:49:55Z",
+  "updatedAt": "2026-11-30T22:00:16Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6233,6 +6233,44 @@
       "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
       "kind": "presse",
       "date": "2026-11-30"
+    },
+    "equinoxe-nd-montesquieu-partage-pouvoir": {
+      "title": "Opération Montesquieu : partage du pouvoir",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+      "kind": "programme"
+    },
+    "equinoxe-nd-350-pays-de-france": {
+      "title": "Faire les 350 Pays de France",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/une-competence-un-echelon-un-budget/",
+      "kind": "programme"
+    },
+    "equinoxe-nd-contribution-carbone-redistributive": {
+      "title": "Récompenser les ménages les plus sobres",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/",
+      "kind": "programme"
+    },
+    "equinoxe-nd-soignant-pres-de-chez-vous": {
+      "title": "Un soignant près de chez vous",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/un-soignant-pres-de-chez-vous/",
+      "kind": "programme"
+    },
+    "leparisien-2026-11-01-polony-174-promesses": {
+      "title": "Présidentielle 2027 : Natacha Polony dit avoir reçu le soutien de l’ex-ministre Jean-Pierre Chevènement, et 174 parrainages de maires",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-natacha-polony-dit-avoir-recu-le-soutien-de-lex-ministre-jean-pierre-chevenement-et-174-parrainages-de-maires-01-11-2026-VOYQJ65WTVDRZCG3DVNXU4B2PM.php",
+      "date": "2026-11-01",
+      "kind": "presse"
+    },
+    "leparisien-2026-11-06-course-parrainages": {
+      "title": "Présidentielle 2027 : les candidats n’ont plus que quatre mois pour trouver les 500 parrainages nécessaires avant le premier tour",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-candidats-nont-plus-que-quatre-mois-pour-trouver-les-500-parrainages-necessaires-avant-le-premier-tour-06-11-2026-Z2U635YNRRFQZMABPMN5YUEGQU.php?at_campaign=Partage+Bluesky+CM&at_creation=Le+Parisien&at_medium=Social+media&at_variant=link",
+      "date": "2026-11-06",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -36571,7 +36609,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "parti-equinoxe-nd-presidentielle-2027"
+            "parti-equinoxe-nd-presidentielle-2027",
+            "equinoxe-nd-montesquieu-partage-pouvoir"
           ],
           "history": [
             {
@@ -36594,7 +36633,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "parti-equinoxe-nd-presidentielle-2027"
+            "parti-equinoxe-nd-presidentielle-2027",
+            "equinoxe-nd-350-pays-de-france"
           ],
           "history": [
             {
@@ -36628,9 +36668,466 @@
               ]
             }
           ]
+        },
+        {
+          "id": "mikolajczak-inst-septennat-unique",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Mandat présidentiel unique de sept ans",
+          "detail": "Équinoxe propose un seul mandat présidentiel, d’une durée de sept ans.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-jugement-majoritaire-presidentielle",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Élection présidentielle au jugement majoritaire",
+          "detail": "Équinoxe propose d’élire le président au jugement majoritaire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-confiance-investiture-gouvernement",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Vote de confiance préalable au gouvernement",
+          "detail": "Équinoxe conditionne l’entrée en fonction du gouvernement à un vote de confiance sur un programme prépublié.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-censure-constructive",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Motion de censure constructive",
+          "detail": "Équinoxe conditionne la censure du gouvernement à la désignation d’une majorité de remplacement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-scrutin-mixte-legislatif",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Scrutin législatif mixte avec deux voix",
+          "detail": "Équinoxe propose une voix pour la circonscription et une pour la représentation proportionnelle nationale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-sieges-vote-blanc-tirage-au-sort",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Sièges correspondant aux votes blancs attribués par tirage au sort",
+          "detail": "Équinoxe propose d’attribuer à des citoyens tirés au sort la part des sièges correspondant aux votes blancs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-senat-tirage-au-sort-elus",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Sénat tiré au sort parmi les élus locaux",
+          "detail": "Équinoxe propose un Sénat tiré au sort parmi les élus locaux, paritaire et représentant les territoires.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-montesquieu-partage-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-montesquieu-partage-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-350-pays-remplacement-departements",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Remplacement des départements par 350 pays",
+          "detail": "Équinoxe propose une Assise des territoires pendant les trois premières années pour dessiner 350 pays remplaçant les départements.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-350-pays-de-france"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-350-pays-de-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-fis-taxe-territoire-progressive",
+          "themeKey": "fis",
+          "subthemeKey": "fis-patrimoine",
+          "title": "Taxe Territoire unique et progressive",
+          "detail": "Équinoxe propose de remplacer les taxes d’habitation et foncière par une taxe Territoire progressive.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-350-pays-de-france"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-350-pays-de-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-log-services-pays-horizon-2040",
+          "themeKey": "log",
+          "subthemeKey": "log-territoires",
+          "title": "Hôpital, gare et pôle de formation dans chaque pays en 2040",
+          "detail": "Équinoxe vise un réseau hospitalier et d’urgence, une gare connectée et un pôle universitaire et de formation dans chaque pays en 2040.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-350-pays-de-france"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-350-pays-de-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ecol-contribution-carbone-100-euros-2030",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Contribution carbone visant au moins 100 €/tCO₂e en 2030",
+          "detail": "Équinoxe propose de taxer carburant, fioul et gaz selon leurs émissions, en remplaçant les taxes carbone existantes et en évitant une double taxation européenne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-contribution-carbone-redistributive"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-contribution-carbone-redistributive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ecol-revenu-carbone-mensuel",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Redistribution de 80 % des bénéfices de la taxe carbone aux ménages",
+          "detail": "Équinoxe propose un revenu carbone mensuel, indépendant des émissions du ménage, avec compléments pour les ménages modestes et ruraux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-contribution-carbone-redistributive"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-contribution-carbone-redistributive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ecol-caisse-transition-energetique",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Caisse nationale de la transition énergétique financée par 20 % des bénéfices",
+          "detail": "Équinoxe affecte les 20 % restants au financement de la transition, notamment par des prêts à taux zéro aux ménages.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-contribution-carbone-redistributive"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-contribution-carbone-redistributive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ecol-taxation-carbone-importations",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Taxation des importations selon leur empreinte carbone",
+          "detail": "Équinoxe propose une taxation douanière cohérente avec le mécanisme européen d’ajustement carbone aux frontières.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-contribution-carbone-redistributive"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-contribution-carbone-redistributive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ecol-affichage-ecoscore",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Affichage systématique de l’éco-score",
+          "detail": "Équinoxe propose de systématiser l’affichage de l’éco-score.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-contribution-carbone-redistributive"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-contribution-carbone-redistributive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-installation-medecins-besoins",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Installation des médecins conditionnée aux besoins territoriaux",
+          "detail": "Équinoxe propose un zonage par bassin de vie et spécialité, défini collectivement, pour conditionner les installations libérales aux besoins prioritaires.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-soignant-pres-de-chez-vous"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-soignant-pres-de-chez-vous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-cesp-regime-par-defaut",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Contrat d’engagement de service public proposé par défaut aux étudiants en médecine",
+          "detail": "Équinoxe prévoit un soutien financier dès la deuxième année, avec possibilité de refus, contre un exercice public ou libéral en zone sous-dotée d’une durée équivalente.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-soignant-pres-de-chez-vous"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-soignant-pres-de-chez-vous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-triplement-structures-mobiles",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Triplement des structures médicales mobiles",
+          "detail": "Équinoxe propose de tripler les structures mobiles de consultation dans les zones sous-dotées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-soignant-pres-de-chez-vous"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-soignant-pres-de-chez-vous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-facultes-antennes-zones-sous-dotees",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Facultés de médecine et antennes universitaires en zones sous-dotées",
+          "detail": "Équinoxe propose de créer ces formations près des besoins et de faciliter les stages d’internat dans ces territoires.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "equinoxe-nd-soignant-pres-de-chez-vous"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "note": "Page officielle non datée, consultée le 30 novembre 2026.",
+              "sourceIds": [
+                "equinoxe-nd-soignant-pres-de-chez-vous"
+              ]
+            }
+          ]
         }
       ],
-      "websiteUrl": "https://parti-equinoxe.fr/presidentielle-2027/"
+      "websiteUrl": "https://parti-equinoxe.fr/presidentielle-2027/",
+      "programmeUrl": "https://parti-equinoxe.fr/programme-2027/"
     },
     {
       "id": "mlekuz",
@@ -43238,6 +43735,24 @@
                 "sudradio-2026-10-14-polony-propositions-lycees-education"
               ]
             }
+          ]
+        }
+      ],
+      "sponsorships": [
+        {
+          "date": "2026-11-01",
+          "count": 174,
+          "kind": "annonce",
+          "sourceIds": [
+            "leparisien-2026-11-01-polony-174-promesses"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "count": 187,
+          "kind": "annonce",
+          "sourceIds": [
+            "leparisien-2026-11-06-course-parrainages"
           ]
         }
       ]
@@ -60842,6 +61357,16 @@
             "sourceIds": [
               "europe1-2026-10-25-congres-du-rn-a-orleans-ce-qu-il-faut-retenir"
             ]
+          },
+          "mikolajczak": {
+            "value": 1,
+            "note": "Scrutin mixte associant sièges de circonscription et représentation proportionnelle nationale.",
+            "measureIds": [
+              "mikolajczak-inst-scrutin-mixte-legislatif"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-montesquieu-partage-pouvoir"
+            ]
           }
         }
       },
@@ -65308,6 +65833,16 @@
             "sourceIds": [
               "batho-priorites-pleine-sante-2026-11-30"
             ]
+          },
+          "mikolajczak": {
+            "value": 2,
+            "note": "Installations libérales conditionnées aux besoins territoriaux définis collectivement.",
+            "measureIds": [
+              "mikolajczak-san-installation-medecins-besoins"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-soignant-pres-de-chez-vous"
+            ]
           }
         }
       },
@@ -68861,6 +69396,16 @@
             "sourceIds": [
               "unenouvelleenergie-nd-generer-un-renouveau-civique"
             ]
+          },
+          "mikolajczak": {
+            "value": 1,
+            "note": "Redistribution aux ménages de 80 % des bénéfices ; les 20 % restants financent la transition énergétique.",
+            "measureIds": [
+              "mikolajczak-ecol-revenu-carbone-mensuel"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-contribution-carbone-redistributive"
+            ]
           }
         }
       },
@@ -69286,6 +69831,16 @@
             "sourceIds": [
               "herlin27-nd-mon-deprogramme"
             ]
+          },
+          "mikolajczak": {
+            "value": 2,
+            "note": "Mandat présidentiel proposé de sept ans.",
+            "measureIds": [
+              "mikolajczak-inst-septennat-unique"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-montesquieu-partage-pouvoir"
+            ]
           }
         }
       },
@@ -69327,6 +69882,16 @@
             ],
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
+            ]
+          },
+          "mikolajczak": {
+            "value": 2,
+            "note": "Un seul mandat présidentiel proposé.",
+            "measureIds": [
+              "mikolajczak-inst-septennat-unique"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-montesquieu-partage-pouvoir"
             ]
           }
         }
@@ -84009,6 +84574,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-11-30",
+      "text": "Veille complémentaire à la publication du 30 novembre : recherche web et ouverture des sources le jour même. Rotation : Antoine Mikolajczak, Natacha Polony, Mira Markovic, Manolo Mlekuz, Lydie Massard, Xavier Bertrand, Juan Branco, Bernard Cazeneuve, Clara Egger, David Saforcada, Erwan Rohou ; repérage de presse pour Benoît Mathieu, Jean Lassalle, Sandrine Rousseau, Élisabeth Borne, Bruno Le Maire, Thierry Breton, Matthieu Pigasse, Manuel Valls, Gilles Platret et Francis Lalanne. Rattrapage ciblé de 19 propositions du programme officiel d’Équinoxe : institutions (7), organisation territoriale (1), fiscalité locale (1), services territoriaux (1), fiscalité carbone (5) et accès aux soins (4). Pages non datées : première observation fixée au 30 novembre, sans date de publication supposée ; programmeUrl renseigné et deux sources de confirmation ajoutées à des mesures existantes sans réécriture de leur historique. Questionnaire : une position du test et quatre de la banque ajoutées pour Antoine Mikolajczak. Rotation de la banque : institutions, santé et écologie ; positions nuancées pour le scrutin mixte et la redistribution de 80 % de la fiscalité carbone. Parrainages : deux relevés historiques ajoutés pour Natacha Polony (174 promesses le 1er novembre, 187 le 5 novembre), d’après Le Parisien ; aucun parrainage officiel déduit. Sa déclaration du 24 novembre évoquant la moitié des signatures reste à documenter par un chiffre explicite, sans conversion en nombre estimé. Candidatures : aucun statut changé ; le retrait de Lydie Massard signalé par des agrégateurs reste en attente, l’article original de Ouest-France du 9 septembre étant inaccessible. Aucun changement relevé pour les autres candidats dans les seules pages examinées ; la page de campagne de Mira Markovic ne donne pas de décompte de promesses. La liste de la Commission des sondages confirme que la dernière enquête présidentielle est Cluster17/Politico du 30 novembre, déjà intégrée : aucun doublon ajouté, les enquêtes de popularité et de primaire sont exclues. Aucun fait de campagne ni échéance ajouté. Cette passe complète la rotation ; les programmes non intégralement transcrits et les autres candidats restent à examiner lors des prochaines exécutions."
+    },
     {
       "date": "2026-11-30",
       "text": "Veille depuis le 28 novembre. Sondages : ajout de Cluster17 pour Politico, publié le 30 novembre (terrain du 24 au 26), cinq hypothèses de premier tour ; colonnes « Publié » de la notice 10404 recoupées avec le rapport de l’institut, sans moyenne ni duel inventé. Vie de la campagne : projet d’accord Écologistes–LFI et déclaration de Marine Tondelier ajoutés. La confirmation de candidature de Teddy Riner du 29 novembre est examinée sans ajouter une seconde déclaration dans la semaine de celle déjà publiée le 26 novembre. Le vote des adhérents écologistes reste à venir ; aucun retrait définitif ni changement de statut déduit du titre indexé de LCP, dont le corps ne l’établit pas. Parrainages : 100 promesses annoncées par Teddy Riner sur France 2 le 29 novembre, chiffre approché conservé comme tel et non assimilé à des signatures validées. Mesures : rattrapage ciblé de 15 propositions des pages officielles non datées de Delphine Batho, constatées aujourd’hui, et une proposition de Teddy Riner sur l’origine du financement de la dette ; la page de campagne confirme aussi son allégement des charges déjà suivi, sans modifier cette mesure. Coordonnées de campagne vérifiées pour ces deux candidats. Questionnaire : une position ajoutée dans la banque sur l’installation médicale pour Delphine Batho. Rotation de la banque : santé, institutions et finances publiques ; les autres énoncés examinés ne justifient pas de position supplémentaire à partir de ces pages. Rotation complémentaire : Nathalie Arthaud, François Asselineau, Jean-Noël Barrot, Olivier Becht, Emmanuel Dubuisson, Philippe Herlin, Jean-François Legendre, Anasse Kazib et Selma Labib ; pages de campagne ou de programme et presse consultées, sans nouveauté établie dans le périmètre examiné. Le meeting de Selma Labib publié le 30 novembre est proposé en vidéo sans transcription vérifiable : aucune citation déduite. Recherches également effectuées pour Sébastien Bonnal et Mélody Delmur ; pas de source primaire nouvelle exploitable, pas d’ajout fondé sur les agrégateurs. Agenda et parrainages examinés dans les publications de l’organisateur LCP, du Gouvernement et dans le point de LCP du 25 novembre : aucune nouvelle échéance électorale ajoutée. Cette passe est partielle : elle ne constitue pas une revue intégrale des programmes ; les autres candidats et thèmes restent à couvrir dans la rotation hebdomadaire."
