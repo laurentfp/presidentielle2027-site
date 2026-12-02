@@ -3,7 +3,7 @@
 **Présidentielle 2027 × France 2040**  
 **Date d’édition : 28 novembre 2026 — Europe/Paris.**  
 **Période : 22 au 28 novembre 2026 inclus. Comparaison : édition du 21 novembre 2026.** [B1](https://laurentfp.github.io/presidentielle2027-site/reports/veille%20presidentielle%202027%202026-11-21.pdf)  
-Publication effective de cette reconstitution : **1er décembre 2026**. Clôture documentaire : 28 novembre à 23 h 59, heure de Paris.
+Publication effective de cette reconstitution : **2 décembre 2026**. Clôture documentaire : 28 novembre à 23 h 59, heure de Paris.
 
 ## 1. Synthèse exécutive
 
@@ -208,7 +208,7 @@ Le rapport Dares–France Stratégie de 2022 fournit un cadre de besoins de recr
 
 ## 10. Méthode et sources principales
 
-Recherche réalisée le **1er décembre 2026**, avec clôture au **28 novembre** : requêtes nominatives et thématiques, ouverture des documents cités, contrôle des dates et des déclarations personnelles. Les agrégateurs ont servi de pistes, les sources retenues de preuves. Les éléments de navigation récents ajoutés aux articles anciens ont été écartés. Le corpus n’est pas un relevé exhaustif de chaque intervention.
+Recherche réalisée le **2 décembre 2026**, avec clôture au **28 novembre** : requêtes nominatives et thématiques, ouverture des documents cités, contrôle des dates et des déclarations personnelles. Les agrégateurs ont servi de pistes, les sources retenues de preuves. Les éléments de navigation récents ajoutés aux articles anciens ont été écartés. Le corpus n’est pas un relevé exhaustif de chaque intervention.
 
 Comparaison avec le PDF du 21 et la seule base publique. La date de saisie dans cette base postérieure ne prouve pas la date d’une annonce. Les versions actuelles de programmes sans historique fiable ne servent pas à compléter rétroactivement la semaine. Les quinze candidatures du tableau ont une déclaration personnelle vérifiée ; une investiture seule ne suffit pas.
 
