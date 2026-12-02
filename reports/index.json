@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-11-28",
   "reports": [
+    {
+      "title": "Veille hebdomadaire — 22 au 28 novembre 2026",
+      "path": "./reports/veille%20presidentielle%202027%202026-11-28.pdf",
+      "markdownPath": "./reports/veille%20presidentielle%202027%202026-11-28.md",
+      "date": "28 novembre 2026",
+      "editionDate": "2026-11-28",
+      "publicationDate": "2026-12-01",
+      "periodStart": "2026-11-22",
+      "periodEnd": "2026-11-28",
+      "comparisonDate": "2026-11-21",
+      "baseUpdatedAt": "2026-12-01T20:08:12Z",
+      "sourceCount": 55,
+      "summary": "Santé chez Édouard Philippe, université chez Bruno Retailleau, fiscalité et outre-mer chez Marine Le Pen ; précisions de Dominique de Villepin et désaccords diplomatiques. Édition rétrospective fondée sur les sources disponibles au 28 novembre, avec 55 références et les 14 axes France 2040."
+    },
     {
       "title": "Veille hebdomadaire - 16 au 21 novembre 2026",
       "path": "./reports/veille%20presidentielle%202027%202026-11-21.pdf",
@@ -16,24 +30,473 @@
   ],
   "matrix": [
     {
+      "theme": "Démographie",
+      "analysis": "Ajout / modification — Insee ; David Lisnard. Projection régionale publiée le 24 ; seuil migratoire précisé le 27. Sources : Insee, 24 novembre 2026 ; carte corrigée le 25 ; Nouvelle Énergie / entretien au Figaro Magazine, 27 novembre 2026.",
+      "implication": "Projection conditionnelle ; titres de séjour et solde migratoire ne sont pas interchangeables. Tester population active et besoins locaux.",
+      "actor": "Insee ; David Lisnard",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "T1",
+          "title": "Projections de population à l’horizon 2070 — Une population de plus en plus âgée dans toutes les régions",
+          "publisher": "Insee",
+          "date": "24 novembre 2026 ; carte corrigée le 25",
+          "url": "https://www.insee.fr/fr/statistiques/9148164"
+        },
+        {
+          "id": "C6",
+          "title": "Sécurité, immigration… David Lisnard révèle son programme présidentiel au Figaro Magazine",
+          "publisher": "Nouvelle Énergie / entretien au Figaro Magazine",
+          "date": "27 novembre 2026",
+          "url": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/"
+        }
+      ]
+    },
+    {
+      "theme": "IA et emploi",
+      "analysis": "Suivi renforcé — Édouard Philippe. Plan d’IA en santé ; aucun gain d’emploi chiffré vérifié. Sources : Le Parisien, 2026-11-26 ; Dares et France Stratégie, 10 mars 2022.",
+      "implication": "Annonce établie ; effet incertain. Mesurer tâches évitées, formation, erreurs et consommation électrique avant tout gain budgétaire.",
+      "actor": "Édouard Philippe",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C2",
+          "title": "Présidentielle 2027 : vaccination obligatoire pour les soignants, solidarité, écrans… les mesures d’Édouard Philippe pour la santé",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vaccination-obligatoire-pour-les-soignants-solidarite-ecrans-les-mesures-dedouard-philippe-pour-la-sante-26-11-2026-6RGWN43CKNG65BJIBBWWC4BLNQ.php"
+        },
+        {
+          "id": "T2",
+          "title": "Les Métiers en 2030 — rapport national",
+          "publisher": "Dares et France Stratégie",
+          "date": "10 mars 2022",
+          "url": "https://dares.travail-emploi.gouv.fr/sites/default/files/b6da88427d918e6f0a79b1b3227d5e30/Dares_m%C3%A9tiers_en_2030.pdf"
+        }
+      ]
+    },
+    {
+      "theme": "Productivité",
+      "analysis": "Suivi renforcé — Marine Le Pen ; Édouard Philippe. Fiscalité des entreprises et IA médicale. Sources : Le Parisien, 2026-11-26 ; Eurostat, 7 septembre 2026.",
+      "implication": "Inférence : un impôt moindre ne garantit pas l’investissement ; suivre valeur ajoutée par heure, qualité des soins et effets de répartition.",
+      "actor": "Marine Le Pen ; Édouard Philippe",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C4",
+          "title": "Présidentielle 2027 : Marine Le Pen propose un barème progressif à cinq tranches pour l’impôt sur les sociétés",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-propose-un-bareme-progressif-a-cinq-tranches-pour-limpot-sur-les-societes-26-11-2026-6Y7VWED4SZB6PFPUCM37VYVOPA.php"
+        },
+        {
+          "id": "C2",
+          "title": "Présidentielle 2027 : vaccination obligatoire pour les soignants, solidarité, écrans… les mesures d’Édouard Philippe pour la santé",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vaccination-obligatoire-pour-les-soignants-solidarite-ecrans-les-mesures-dedouard-philippe-pour-la-sante-26-11-2026-6RGWN43CKNG65BJIBBWWC4BLNQ.php"
+        },
+        {
+          "id": "T18",
+          "title": "EU labour productivity increased in Q2 2026",
+          "publisher": "Eurostat",
+          "date": "7 septembre 2026",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260907-2"
+        }
+      ]
+    },
+    {
+      "theme": "Industrie",
+      "analysis": "Ajout / modification — Marine Le Pen. Barème d’IS ; ambition d’autonomie ultramarine. Sources : Le Parisien, 2026-11-26 ; LCP - Assemblée nationale, 2026-11-27.",
+      "implication": "Annonce, sans investissement industriel chiffré. Vérifier capacités, intrants, débouchés et effet sur les prix ; résultat 2040 non établi.",
+      "actor": "Marine Le Pen",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C4",
+          "title": "Présidentielle 2027 : Marine Le Pen propose un barème progressif à cinq tranches pour l’impôt sur les sociétés",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-propose-un-bareme-progressif-a-cinq-tranches-pour-limpot-sur-les-societes-26-11-2026-6Y7VWED4SZB6PFPUCM37VYVOPA.php"
+        },
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        }
+      ]
+    },
+    {
       "theme": "Finances publiques",
-      "analysis": "Dominique de Villepin propose une trajectoire pluriannuelle visant un déficit public inférieur à 3 % en 2031. Les hypothèses de recettes, d’économies et de croissance restent à documenter.",
-      "implication": "Comparer les trajectoires sur des hypothèses communes et détailler leur répartition par génération."
+      "analysis": "Ajout / modification — Marine Le Pen ; Bruno Retailleau ; Édouard Philippe ; Dominique de Villepin. Fiscalité, santé, droits universitaires ; précisions sur niches et successions. Sources : Le Parisien, 2026-11-26 ; LCP - Assemblée nationale, 2026-11-27 ; TV5MONDE / AFP, 27 novembre 2026 ; Le Parisien, 24 novembre 2026 (entretien du 23).",
+      "implication": "Chiffrages partiels de campagne ; solde consolidé absent. Coûts récurrents, compensation locale et calendrier à établir.",
+      "actor": "Marine Le Pen ; Bruno Retailleau ; Édouard Philippe ; Dominique de Villepin",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C2",
+          "title": "Présidentielle 2027 : vaccination obligatoire pour les soignants, solidarité, écrans… les mesures d’Édouard Philippe pour la santé",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vaccination-obligatoire-pour-les-soignants-solidarite-ecrans-les-mesures-dedouard-philippe-pour-la-sante-26-11-2026-6RGWN43CKNG65BJIBBWWC4BLNQ.php"
+        },
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "id": "C4",
+          "title": "Présidentielle 2027 : Marine Le Pen propose un barème progressif à cinq tranches pour l’impôt sur les sociétés",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-propose-un-bareme-progressif-a-cinq-tranches-pour-limpot-sur-les-societes-26-11-2026-6Y7VWED4SZB6PFPUCM37VYVOPA.php"
+        },
+        {
+          "id": "C5",
+          "title": "Suppression de Parcoursup, durcissement de la sélection : Retailleau dévoile son programme pour l’enseignement supérieur",
+          "publisher": "TV5MONDE / AFP",
+          "date": "27 novembre 2026",
+          "url": "https://information.tv5monde.com/france/suppression-de-parcoursup-durcissement-de-la-selection-retailleau-devoile-son-programme-pour-lenseignement-superieur-2847244"
+        },
+        {
+          "id": "C15",
+          "title": "Présidentielle 2027 : retraites, impôts, Ukraine… Dominique de Villepin dévoile les premières mesures de son programme",
+          "publisher": "Le Parisien",
+          "date": "24 novembre 2026 (entretien du 23)",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-ukraine-dominique-de-villepin-devoile-les-premieres-mesures-de-son-programme-24-11-2026-ZXD7QSOHAJHBHIQ6KOLADVAISU.php"
+        },
+        {
+          "id": "T3",
+          "title": "Avis n° 2026-5 relatif aux PLF et PLFSS pour 2027",
+          "publisher": "Haut Conseil des finances publiques",
+          "date": "25 septembre 2026 ; publié le 1er octobre",
+          "url": "https://www.hcfp.fr/liste-avis/avis-ndeg2026-5-lois-de-finances-2027"
+        },
+        {
+          "id": "T4",
+          "title": "La situation des finances publiques début 2026",
+          "publisher": "Cour des comptes",
+          "date": "19 février 2026",
+          "url": "https://www.ccomptes.fr/sites/default/files/2026-02/20260219-situation-des-finances-publiques-debut-2026_0.pdf"
+        }
+      ]
     },
     {
-      "theme": "Retraites et contrat intergénérationnel",
-      "analysis": "Le programme de Dominique de Villepin propose un processus de concertation et un référendum sur les retraites en avril 2028.",
-      "implication": "Préciser les paramètres soumis au vote et leurs effets sur financement, âge de départ et niveaux de pension."
+      "theme": "Éducation",
+      "analysis": "Ajout / modification — Bruno Retailleau ; David Lisnard. Accès au supérieur, frais, sélection ; propositions scolaires. Sources : TV5MONDE / AFP, 27 novembre 2026 ; Nouvelle Énergie / entretien au Figaro Magazine, 27 novembre 2026.",
+      "implication": "Annonce établie, effet non démontré. Tester réussite selon origine sociale, bourses, capacités et liberté de choix.",
+      "actor": "Bruno Retailleau ; David Lisnard",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C5",
+          "title": "Suppression de Parcoursup, durcissement de la sélection : Retailleau dévoile son programme pour l’enseignement supérieur",
+          "publisher": "TV5MONDE / AFP",
+          "date": "27 novembre 2026",
+          "url": "https://information.tv5monde.com/france/suppression-de-parcoursup-durcissement-de-la-selection-retailleau-devoile-son-programme-pour-lenseignement-superieur-2847244"
+        },
+        {
+          "id": "C6",
+          "title": "Sécurité, immigration… David Lisnard révèle son programme présidentiel au Figaro Magazine",
+          "publisher": "Nouvelle Énergie / entretien au Figaro Magazine",
+          "date": "27 novembre 2026",
+          "url": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/"
+        },
+        {
+          "id": "T5",
+          "title": "Projections d’effectifs scolaires à horizon 2035 — note n° 26.09",
+          "publisher": "DEPP",
+          "date": "7 avril 2026",
+          "url": "https://www.education.gouv.fr/sites/default/files/document/education-nationale-depp-ni-2026-09-pdf-508061.pdf"
+        },
+        {
+          "id": "T6",
+          "title": "Projections des effectifs d’étudiants de l’enseignement supérieur jusqu’en 2034 — note n° 2026-04",
+          "publisher": "SIES",
+          "date": "mai 2026",
+          "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-05/ni-sies-2026-04-40235.pdf"
+        }
+      ]
     },
     {
-      "theme": "Institutions et participation",
-      "analysis": "Le programme propose le droit de vote à 16 ans et une obligation de vote sans sanction. Ces propositions sont distinctes d’une réforme déjà adoptée.",
-      "implication": "Documenter les modalités pratiques, l’inscription électorale et les effets attendus sur la participation."
+      "theme": "Énergie",
+      "analysis": "Suivi renforcé — Marine Le Pen. Autosuffisance ultramarine annoncée, sans mix ni trajectoire. Sources : LCP - Assemblée nationale, 2026-11-27.",
+      "implication": "Scénario à construire par territoire. Réseaux, stockage et coûts doivent être étudiés ; RTE continental ne suffit pas.",
+      "actor": "Marine Le Pen",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "id": "T8",
+          "title": "Bilan prévisionnel 2025–2035 — résumé exécutif",
+          "publisher": "RTE",
+          "date": "9 décembre 2025",
+          "url": "https://assets.rte-france.com/prod/public/2025-12/2025-12-09-BP2025-resume-executif-synthese.pdf"
+        },
+        {
+          "id": "T9",
+          "title": "Transition(s) 2050 — synthèse, édition actualisée",
+          "publisher": "ADEME",
+          "date": "mars 2024",
+          "url": "https://librairie.ademe.fr/ged/6529/transitions2050-synthese-mars2024.pdf"
+        },
+        {
+          "id": "T10",
+          "title": "Chiffres clés de l’énergie — édition 2026",
+          "publisher": "SDES",
+          "date": "30 septembre 2026",
+          "url": "https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-de-lenergie-edition-2026"
+        }
+      ]
     },
     {
-      "theme": "Coalitions et candidatures",
-      "analysis": "François Ruffin retire sa candidature sans annoncer de ralliement. Marine Tondelier dit rester candidate tout en proposant de travailler à une coalition autour de Jean-Luc Mélenchon; les adhérents écologistes doivent voter du 10 au 13 décembre.",
-      "implication": "Suivre les décisions formelles, les accords de programme et les conséquences sur les candidatures."
+      "theme": "Eau",
+      "analysis": "Suivi renforcé — Marine Le Pen. Accès à l’eau présenté comme priorité ultramarine. Sources : LCP - Assemblée nationale, 2026-11-27.",
+      "implication": "Annonce établie ; réseau et ressource à distinguer. Besoin d’un état initial local, de travaux et de maintenance financés.",
+      "actor": "Marine Le Pen",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "id": "T12",
+          "title": "Observatoire des services publics d’eau et d’assainissement — panorama 2023",
+          "publisher": "OFB / Système d’information sur l’eau",
+          "date": "30 juin 2025",
+          "url": "https://economie.eaufrance.fr/sites/default/files/2025-07/rapport_sispea_2023_vf.pdf"
+        },
+        {
+          "id": "T13",
+          "title": "Explore2 : des clés pour la gestion de l’eau de demain",
+          "publisher": "BRGM / consortium Explore2",
+          "date": "28 juin 2024 (restitution)",
+          "url": "https://www.brgm.fr/fr/evenement/seminaire/explore2-cles-gestion-eau-demain-evenement"
+        }
+      ]
+    },
+    {
+      "theme": "Alimentation",
+      "analysis": "Suivi renforcé — Marine Le Pen. Ambition d’autosuffisance des outre-mer. Sources : LCP - Assemblée nationale, 2026-11-27.",
+      "implication": "Objectif sans bilan territorial. Tester terres, eau, intrants, alimentation disponible et prix ; production n’est pas consommation couverte.",
+      "actor": "Marine Le Pen",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "id": "T14",
+          "title": "Mémento de la statistique agricole — France, édition 2025",
+          "publisher": "Agreste / SSP",
+          "date": "janvier 2026",
+          "url": "https://www.agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/MemSta2025/M%C3%A9mento%20France_2025.pdf"
+        },
+        {
+          "id": "T15",
+          "title": "Souveraineté alimentaire : comprendre les enjeux",
+          "publisher": "SSP et FranceAgriMer",
+          "date": "25 février 2026",
+          "url": "https://www.franceagrimer.fr/chiffre-et-analyses-economiques/souverainete-alimentaire-comprendre-les-enjeux"
+        }
+      ]
+    },
+    {
+      "theme": "Adaptation climatique",
+      "analysis": "Inchangé — Candidatures du corpus ; contexte HCC. Aucun nouveau dispositif candidat d’adaptation suffisamment détaillé retenu. Sources : Haut Conseil pour le climat, 19 novembre 2026.",
+      "implication": "Absence dans le corpus, pas absence de parole. Tester résistance des hôpitaux et réseaux aux chaleurs, crues et cyclones.",
+      "actor": "Candidatures du corpus ; contexte HCC",
+      "decision": "Inchangé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "T11",
+          "title": "Rapport annuel grand public 2026",
+          "publisher": "Haut Conseil pour le climat",
+          "date": "19 novembre 2026",
+          "url": "https://www.hautconseilclimat.fr/publications/rapport-annuel-grand-public-2026/"
+        }
+      ]
+    },
+    {
+      "theme": "Politique de santé",
+      "analysis": "Ajout / modification — Édouard Philippe ; Marine Le Pen. Prévention et offre de soins ; infrastructures ultramarines. Sources : LCP, 2026-11-24 ; Le Parisien, 2026-11-26 ; LCP - Assemblée nationale, 2026-11-27.",
+      "implication": "Propositions établies ; bénéfices à démontrer. Couverture, consentement, effectifs en équivalent temps plein et accès local à suivre.",
+      "actor": "Édouard Philippe ; Marine Le Pen",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C1",
+          "title": "Éradiquer le cancer du col de l’utérus : Édouard Philippe veut rendre obligatoire la vaccination contre le papillomavirus",
+          "publisher": "LCP",
+          "date": "2026-11-24",
+          "url": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la"
+        },
+        {
+          "id": "C2",
+          "title": "Présidentielle 2027 : vaccination obligatoire pour les soignants, solidarité, écrans… les mesures d’Édouard Philippe pour la santé",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vaccination-obligatoire-pour-les-soignants-solidarite-ecrans-les-mesures-dedouard-philippe-pour-la-sante-26-11-2026-6RGWN43CKNG65BJIBBWWC4BLNQ.php"
+        },
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "id": "T7",
+          "title": "5 000 médecins supplémentaires en activité en France au 1er janvier 2026",
+          "publisher": "DREES",
+          "date": "2 juillet 2026",
+          "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260702-medecins-supplementaires-en-activite-en-France-au-1er-janvier-2026"
+        }
+      ]
+    },
+    {
+      "theme": "Défense",
+      "analysis": "Ajout / modification — Jean-Luc Mélenchon ; Teddy Riner ; Marine Le Pen. Chine, aide à l’Ukraine, base à Nouméa. Sources : LCP - Assemblée nationale, 2026-11-27 ; Le Parisien, 2026-11-26 ; TV5MONDE / AFP, 2026-11-27.",
+      "implication": "Déclarations ; aucun changement opérationnel établi. Confronter moyens, partenariats et protection des territoires au cadre stratégique.",
+      "actor": "Jean-Luc Mélenchon ; Teddy Riner ; Marine Le Pen",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C3",
+          "title": "Pouvoir d’achat, sécurité, aller-retour dans l’Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+          "publisher": "LCP - Assemblée nationale",
+          "date": "2026-11-27",
+          "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux"
+        },
+        {
+          "id": "C8",
+          "title": "Présidentielle 2027 : « Oui, on aide, mais au détriment de quoi ? » Teddy Riner tente de clarifier ses propos sur l’Ukraine",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-oui-on-aide-mais-au-detriment-de-quoi-teddy-riner-tente-de-clarifier-ses-propos-sur-lukraine-26-11-2026-PKPDMF6P3JAORDG47A3L52BDME.php"
+        },
+        {
+          "id": "C9",
+          "title": "À Berlin, Mélenchon promet de « ne pas aider les Américains à faire la guerre aux Chinois »",
+          "publisher": "TV5MONDE / AFP",
+          "date": "2026-11-27",
+          "url": "https://information.tv5monde.com/france/berlin-melenchon-promet-de-ne-pas-aider-les-americains-faire-la-guerre-aux-chinois-2847320"
+        },
+        {
+          "id": "T16",
+          "title": "Revue nationale stratégique 2025",
+          "publisher": "Ministère des Armées / SGDSN",
+          "date": "14 juillet 2025",
+          "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Revue%20nationale%20strat%C3%A9gique%202025.pdf"
+        }
+      ]
+    },
+    {
+      "theme": "Souveraineté européenne",
+      "analysis": "Suivi renforcé — Jean-Luc Mélenchon ; Teddy Riner ; Raphaël Glucksmann ; Gabriel Attal ; Dominique de Villepin. Aide extérieure et alliances ; soutien à Kiev réaffirmé par de Villepin. Sources : Le Parisien, 2026-11-26 ; TV5MONDE / AFP, 2026-11-27 ; Le Parisien, 24 novembre 2026 (entretien du 23).",
+      "implication": "Orientations sans scénario de sécurité partagé. Tester dépendances industrielles, solidarité et coût d’une crise ; pas de prédiction de conflit.",
+      "actor": "Jean-Luc Mélenchon ; Teddy Riner ; Raphaël Glucksmann ; Gabriel Attal ; Dominique de Villepin",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C8",
+          "title": "Présidentielle 2027 : « Oui, on aide, mais au détriment de quoi ? » Teddy Riner tente de clarifier ses propos sur l’Ukraine",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-oui-on-aide-mais-au-detriment-de-quoi-teddy-riner-tente-de-clarifier-ses-propos-sur-lukraine-26-11-2026-PKPDMF6P3JAORDG47A3L52BDME.php"
+        },
+        {
+          "id": "C9",
+          "title": "À Berlin, Mélenchon promet de « ne pas aider les Américains à faire la guerre aux Chinois »",
+          "publisher": "TV5MONDE / AFP",
+          "date": "2026-11-27",
+          "url": "https://information.tv5monde.com/france/berlin-melenchon-promet-de-ne-pas-aider-les-americains-faire-la-guerre-aux-chinois-2847320"
+        },
+        {
+          "id": "C15",
+          "title": "Présidentielle 2027 : retraites, impôts, Ukraine… Dominique de Villepin dévoile les premières mesures de son programme",
+          "publisher": "Le Parisien",
+          "date": "24 novembre 2026 (entretien du 23)",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-ukraine-dominique-de-villepin-devoile-les-premieres-mesures-de-son-programme-24-11-2026-ZXD7QSOHAJHBHIQ6KOLADVAISU.php"
+        },
+        {
+          "id": "T17",
+          "title": "Livre blanc pour la défense européenne — Readiness 2030",
+          "publisher": "Commission européenne / Haut représentant",
+          "date": "mars 2025 ; page de diffusion datée du 28",
+          "url": "https://commission.europa.eu/document/download/e6d5db69-e0ab-4bec-9dc0-3867b4373019_en?filename=White+paper+for+European+defence+%E2%80%93+Readiness+2030.pdf"
+        }
+      ]
+    },
+    {
+      "theme": "Contrat intergénérationnel",
+      "analysis": "Ajout / modification — Bruno Retailleau ; Édouard Philippe ; Dominique de Villepin. Frais d’études, prévention et précisions orales sur retraites et successions. Sources : LCP, 2026-11-24 ; Le Parisien, 2026-11-26 ; TV5MONDE / AFP, 27 novembre 2026 ; Le Parisien, 24 novembre 2026 (entretien du 23).",
+      "implication": "Propositions, sans effet net établi. Inférence : répartir coûts et bénéfices par revenu, territoire et cohorte ; financement de la transition à documenter.",
+      "actor": "Bruno Retailleau ; Édouard Philippe ; Dominique de Villepin",
+      "decision": "Ajout / modification",
+      "editionDate": "2026-11-28",
+      "sources": [
+        {
+          "id": "C1",
+          "title": "Éradiquer le cancer du col de l’utérus : Édouard Philippe veut rendre obligatoire la vaccination contre le papillomavirus",
+          "publisher": "LCP",
+          "date": "2026-11-24",
+          "url": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la"
+        },
+        {
+          "id": "C2",
+          "title": "Présidentielle 2027 : vaccination obligatoire pour les soignants, solidarité, écrans… les mesures d’Édouard Philippe pour la santé",
+          "publisher": "Le Parisien",
+          "date": "2026-11-26",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vaccination-obligatoire-pour-les-soignants-solidarite-ecrans-les-mesures-dedouard-philippe-pour-la-sante-26-11-2026-6RGWN43CKNG65BJIBBWWC4BLNQ.php"
+        },
+        {
+          "id": "C5",
+          "title": "Suppression de Parcoursup, durcissement de la sélection : Retailleau dévoile son programme pour l’enseignement supérieur",
+          "publisher": "TV5MONDE / AFP",
+          "date": "27 novembre 2026",
+          "url": "https://information.tv5monde.com/france/suppression-de-parcoursup-durcissement-de-la-selection-retailleau-devoile-son-programme-pour-lenseignement-superieur-2847244"
+        },
+        {
+          "id": "C15",
+          "title": "Présidentielle 2027 : retraites, impôts, Ukraine… Dominique de Villepin dévoile les premières mesures de son programme",
+          "publisher": "Le Parisien",
+          "date": "24 novembre 2026 (entretien du 23)",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-retraites-impots-ukraine-dominique-de-villepin-devoile-les-premieres-mesures-de-son-programme-24-11-2026-ZXD7QSOHAJHBHIQ6KOLADVAISU.php"
+        }
+      ]
     }
   ]
 }
