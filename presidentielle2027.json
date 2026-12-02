@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T20:08:12Z",
+  "updatedAt": "2026-12-02T20:05:05Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6317,6 +6317,19 @@
       "url": "https://www.debout-la-france.fr/actualite/communique-plan-de-sauvetage-pour-notre-agriculture/",
       "kind": "programme",
       "date": "2026-11-19"
+    },
+    "lemonde-2026-12-02-grand-oral-tourisme": {
+      "title": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html",
+      "kind": "presse",
+      "date": "2026-12-02"
+    },
+    "ecologistes-nd-accord-coalition-lfi-v2": {
+      "title": "Accord de coalition entre Les Écologistes et la France Insoumise",
+      "publisher": "Les Écologistes et La France insoumise",
+      "url": "https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -9760,6 +9773,29 @@
               "note": "Déclaration rapportée lors du débat LCI du 16 novembre 2026.",
               "sourceIds": [
                 "boursorama-2026-11-16-hausse-smic-urss-melenchon-le-pen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fin-ministere-tourisme",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Ministère du Tourisme",
+          "detail": "Ministère de plein exercice proposé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "lemonde-2026-12-02-grand-oral-tourisme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-02-grand-oral-tourisme"
               ]
             }
           ]
@@ -25241,6 +25277,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lepen-fin-ministere-tourisme",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Ministère du Tourisme",
+          "detail": "Ministère de plein exercice proposé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "lemonde-2026-12-02-grand-oral-tourisme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -29256,6 +29315,29 @@
               "type": "ajout",
               "sourceIds": [
                 "boursorama-2026-11-03-lisnard-gouvernement-commando"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fin-tourisme-interministeriel",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Pilotage interministériel du tourisme",
+          "detail": "Pilotage interministériel préféré à un ministère supplémentaire.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "lemonde-2026-12-02-grand-oral-tourisme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-02-grand-oral-tourisme"
               ]
             }
           ]
@@ -40407,6 +40489,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "philippe-fin-tourisme-interministeriel",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Pilotage interministériel du tourisme",
+          "detail": "Pilotage interministériel préféré à un ministère supplémentaire.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "lemonde-2026-12-02-grand-oral-tourisme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
         }
       ],
       "programmeUrl": "https://www.edouardphilippe.fr/programme"
@@ -47045,6 +47150,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "retailleau-fin-tourisme-interministeriel",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Pilotage interministériel du tourisme",
+          "detail": "Pilotage interministériel préféré à un ministère supplémentaire.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "lemonde-2026-12-02-grand-oral-tourisme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -50484,6 +50612,29 @@
               "type": "ajout",
               "sourceIds": [
                 "roussel-nd-logements-vacants-construction"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-fin-ministere-tourisme",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Ministère du Tourisme",
+          "detail": "Ministère de plein exercice proposé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "lemonde-2026-12-02-grand-oral-tourisme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-02-grand-oral-tourisme"
               ]
             }
           ]
@@ -83757,6 +83908,88 @@
           ]
         }
       ]
+    },
+    {
+      "id": "opinionway-rcf-lavie-2026-12-02-t1",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "RCF Notre Dame",
+        "La Vie"
+      ],
+      "fieldworkStart": "2026-11-25",
+      "fieldworkEnd": "2026-11-26",
+      "publishedAt": "2026-12-02",
+      "population": "Inscrits sur les listes électorales ; résultats publiés issus des certains d’aller voter (notes 9 et 10) exprimant un choix. Le rapport affiche la base globale de 912 inscrits ; la notice précise 632 certains d’aller voter, dont 578 exprimant un vote.",
+      "sampleSize": 912,
+      "method": "Questionnaire en ligne (CAWI), quotas de sexe, âge, catégorie socioprofessionnelle, catégorie d’agglomération et région. Échantillon initial : 1 020 adultes. Redressement sociodémographique et politique (premiers tours de la présidentielle 2022 et des législatives 2024). Colonne « Publié » de la notice, confirmée par les totaux du rapport.",
+      "margin": "À 95 % : ±1,4 à ±3,2 points pour 912 inscrits ; ±1,7 à ±3,9 points pour 632 certains d’aller voter (notice, p. 4). Le rapport donne ±1,4 à ±3,1 points pour une base indicative de 1 000 répondants.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-RCF-Notre-Dame-et-La-Vie-Barometre-election-presidentielle-Novembre-2026.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "hyp-1",
+          "label": "Hypothèse unique — résultats nationaux publiés",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 11
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -85367,7 +85600,8 @@
       "text": "Annonce un projet de coalition entre Les Écologistes et LFI autour de Jean-Luc Mélenchon, avec des candidatures législatives communes. L’accord reste soumis au vote des adhérents écologistes du 10 au 13 décembre.",
       "sourceIds": [
         "lfi-2026-11-30-projet-accord-ecologistes",
-        "lcp-2026-11-30-tondelier-accord-lfi"
+        "lcp-2026-11-30-tondelier-accord-lfi",
+        "ecologistes-nd-accord-coalition-lfi-v2"
       ]
     },
     {
@@ -85424,6 +85658,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-02",
+      "text": "Veille du 2 décembre depuis le journal du 1er décembre, avec recherche web en direct et ouverture des sources le jour même. Sondages : ajout d’OpinionWay pour RCF Notre Dame et La Vie, publié le 2 décembre, terrain des 25 et 26 novembre ; une hypothèse nationale de premier tour, reprise de la colonne « Publié » de la notice 10406 et recoupée avec le rapport complet de l’institut, téléchargé directement et également consultable chez La Vie. Les ventilations religieuses ne deviennent pas des hypothèses nationales et les résultats de 2022 ne deviennent pas des duels de 2027. Les bases de 912 inscrits, 632 certains d’aller voter et 578 exprimant un vote ainsi que les différences de présentation des marges sont explicitées. La notice Verian 10407 est un baromètre politique sans intentions de vote et n’est pas ajoutée. Tourisme : Attal, Le Pen et Roussel (ministère) ; Philippe, Lisnard et Retailleau (pilotage interministériel), soit six ajouts. Aucune mesure modifiée ni abandonnée. Vie de la campagne : document primaire de coalition Écologistes–LFI ajouté comme source de confirmation au fait d’alliance existant ; communiqué LFI du 30 novembre relu. Le vote des adhérents du 10 au 13 décembre reste à venir : aucun retrait ni ralliement définitif déduit, aucune réécriture des programmes personnels à partir d’un texte conditionnel. Aucune nouvelle déclaration ajoutée pour Marine Tondelier dans la semaine de celle déjà publiée. Larcher évoque des débats sans date arrêtée ; aucun accord de départage ni retrait déduit pour Attal, Philippe, Retailleau et Lisnard. Rotation documentaire : Nathalie Arthaud, François Asselineau, Anasse Kazib, Selma Labib, Clara Egger, Francis Lalanne ; revue de presse pour Gabriel Attal, Marine Le Pen, Fabien Roussel, Édouard Philippe, David Lisnard, Bruno Retailleau, Marine Tondelier et Jean-Luc Mélenchon ; repérage complémentaire pour Sébastien Bonnal, sans source nouvelle exploitable au-delà des agrégateurs. Aucun changement relevé pour ces six candidats dans les pages de campagne examinées : programme UPR 2027 annoncé en préparation, propositions de Kazib déjà suivies, réunion de Labib proposée en vidéos sans transcription vérifiable. Rotation de la banque : emploi, retraites, éducation, immigration, sécurité et numérique ; aucune position supplémentaire suffisamment justifiée, les positions explicites retrouvées étant déjà renseignées. Pouvoir d’achat et fiscalité également examinés dans les pages consultées ; pas de nouvelle proposition isolable retenue. Parrainages : aucun nouveau total vérifiable de promesses d’élus ; les soutiens citoyens de Lalanne, l’objectif de 500 et les formulaires d’intérêt d’Egger ne sont pas des signatures validées. Agenda : calendrier de Service Public et annonce du Grand Oral tourisme par ADN Tourisme contrôlés ; aucune nouvelle échéance électorale officielle ni nouveau débat daté ajouté. Limites : franceinfo inaccessible par la navigation ; les PDF OpinionWay ont nécessité un téléchargement direct, réussi pour le rapport et la notice. La revue reste circonscrite à ces documents et ne prétend pas achever la transcription intégrale des programmes ; les autres candidats et thèmes restent dans la rotation hebdomadaire. L’ancienne source TF1 Info devenue non référencée lors de la publication précédente est conservée pour stabilité."
+    },
     {
       "date": "2026-12-01",
       "text": "Veille du 1er décembre depuis le journal du 30 novembre : recherche web en direct et ouverture des sources le jour même. Candidatures : Bruno Le Maire passe de pressenti à retiré après avoir annoncé sur LCI ne pas être candidat ; historique conservé et fait de retrait ajouté, sans abandon déduit de ses mesures. Déclarations : maintien des candidatures de Raphaël Glucksmann (entretien LCI du 30 novembre rapporté par Le Parisien) et de Fabien Roussel (CNews/Europe 1 du 1er décembre, AFP), une déclaration par candidat sur la semaine. Le dîner Attal–Philippe–Retailleau–Lisnard du 30 novembre n’a pas produit d’accord de départage ; aucun ralliement ni retrait déduit. Le projet LFI–Écologistes demeure soumis au vote des adhérents : pas de retrait de Marine Tondelier anticipé, pas de deuxième déclaration dans la même semaine ; les propos sur l’Ukraine rapportés par Le Parisien ne sont pas transformés en changement personnel de Jean-Luc Mélenchon sans document complémentaire. Sondages : ajout de la vague 8 Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publiée le 1er décembre, terrain du 27 au 30 novembre : sept hypothèses de premier tour et six duels dans deux objets distincts. Notice 10405 et rapport intégral téléchargé depuis Sud Radio recoupés, colonnes de la vague actuelle reprises sans moyenne ; le tiret de Karim Bouamrane est signalé sans zéro inventé. L’en-tête des tableaux vise l’ensemble des inscrits et les notes de marge les certains d’aller voter exprimant un choix : cette différence est explicitée. Mesures : rattrapage de six propositions de logement de Fabien Roussel depuis une page officielle non datée, première observation au 1er décembre, et ajout de trois références de confirmation en défense sans modification des historiques. Pour Nicolas Dupont-Aignan, cinq mesures du plan agricole signé le 19 novembre sont ajoutées et la baisse supplémentaire de 10 centimes des taxes sur le GNR précise la mesure existante, avec une entrée de modification datée du jour. Questionnaire : quatre positions de la banque ajoutées pour Fabien Roussel (trois en logement et une sur le non-alignement) ; aucun énoncé modifié. Rotation de la banque : logement, agriculture, défense, Europe et politique étrangère ; aucune autre position déduite. Rotation des candidats : Gabriel Attal, Karim Bouamrane, Nicolas Dupont-Aignan, Sylvain Durif, Raphaël Glucksmann, François Hollande, Bruno Le Maire, David Lisnard, Florian Philippot, Gilles Platret, Bruno Retailleau, Rémi Revillon d’Apreval, Fabien Roussel, Éric Zemmour et Dominique de Villepin ; revue de presse complémentaire pour Marine Le Pen, Jean-Luc Mélenchon, Marine Tondelier et Teddy Riner. Aucun changement relevé pour les autres candidats dans le périmètre examiné ; cette passe ne constitue pas une transcription intégrale de leurs programmes. Limites : ELVITA en maintenance ; pages de Lisnard, Lyon Capitale, TF1 Info et du Conseil constitutionnel inaccessibles lors des tentatives ; aucun fait ajouté sur ces seuls accès en échec. Parrainages : pas de nouveau décompte chiffré de candidat vérifiable ; l’intention de parrainage d’Ary Chalus pour Teddy Riner, rapportée par ETV, n’est ni un total de promesses ni une signature validée. Agenda : calendrier officiel de Service Public contrôlé, aucune nouvelle échéance officielle ou débat vérifié ajouté. Les autres candidats et thèmes restent dans la rotation hebdomadaire. Avertissement du validateur examiné : l’ancienne source TF1 Info du statut pressenti de Bruno Le Maire devient non référencée après la mise à jour de ses sources de statut ; elle reste conservée, sans réécriture de l’historique publié."
