@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T20:05:05Z",
+  "updatedAt": "2026-12-03T20:08:12Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6330,6 +6330,47 @@
       "publisher": "Les Écologistes et La France insoumise",
       "url": "https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf",
       "kind": "programme"
+    },
+    "lemonde-2026-12-03-bouamrane-retrait-glucksmann": {
+      "title": "Présidentielle 2027 : Karim Bouamrane, le maire de Saint-Ouen, se retire et annonce son soutien à Raphaël Glucksmann",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-karim-bouamrane-le-maire-de-saint-ouen-se-retire-et-annonce-son-soutien-a-raphael-glucksmann_6817842_6205049.html",
+      "kind": "presse",
+      "date": "2026-12-03"
+    },
+    "lcp-2026-12-03-lepen-reconnaissance-palestine": {
+      "title": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+      "publisher": "LCP-Assemblée nationale",
+      "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+      "kind": "presse",
+      "date": "2026-12-03"
+    },
+    "lemonde-2026-12-03-lepen-politique-etrangere": {
+      "title": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html",
+      "kind": "presse",
+      "date": "2026-12-03"
+    },
+    "becht2027-nd-refondation-sante": {
+      "title": "La santé",
+      "publisher": "Olivier Becht — Le Projet France",
+      "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/",
+      "kind": "programme"
+    },
+    "becht2027-2026-11-24-cop31-projet-france": {
+      "title": "COP31 : Antalya a échoué. La France, elle, peut agir.",
+      "publisher": "Olivier Becht — Le Projet France",
+      "url": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
+      "kind": "programme",
+      "date": "2026-11-24"
+    },
+    "polony-2026-12-01-plan-handicap-v4": {
+      "title": "Plan Handicap : une France qui n’oublie personne — Version 4",
+      "publisher": "Natacha Polony",
+      "url": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf",
+      "kind": "programme",
+      "date": "2026-12-01"
     }
   },
   "candidates": [
@@ -10793,14 +10834,15 @@
           "id": "becht-ecol-carburants-synthese",
           "themeKey": "ecol",
           "subthemeKey": "ecol-transports",
-          "title": "Plan sur vingt ans fondé sur les carburants de synthèse",
-          "detail": "Olivier Becht propose un plan sur vingt ans fondé sur les carburants de synthèse. Rapporté par Entrevue lors de l'annonce de sa candidature, le 24 septembre 2026.",
+          "title": "Plan de 150 milliards d’euros sur vingt ans pour les carburants de synthèse",
+          "detail": "Olivier Becht précise un investissement de 150 milliards d’euros sur vingt ans pour développer les carburants de synthèse, avec une hausse de la production électrique nucléaire et renouvelable. Précision publiée sur son site le 24 novembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-09-24",
-          "lastChanged": "2026-09-24",
+          "lastChanged": "2026-12-03",
           "sourceIds": [
-            "entrevue-2026-09-24-presidentielle-2027-l-ancien-ministre-ol"
+            "entrevue-2026-09-24-presidentielle-2027-l-ancien-ministre-ol",
+            "becht2027-2026-11-24-cop31-projet-france"
           ],
           "history": [
             {
@@ -10808,6 +10850,16 @@
               "type": "ajout",
               "sourceIds": [
                 "entrevue-2026-09-24-presidentielle-2027-l-ancien-ministre-ol"
+              ]
+            },
+            {
+              "date": "2026-12-03",
+              "type": "modification",
+              "before": "Olivier Becht propose un plan sur vingt ans fondé sur les carburants de synthèse. Rapporté par Entrevue lors de l'annonce de sa candidature, le 24 septembre 2026.",
+              "after": "Olivier Becht précise un investissement de 150 milliards d’euros sur vingt ans pour développer les carburants de synthèse, avec une hausse de la production électrique nucléaire et renouvelable. Précision publiée sur son site le 24 novembre 2026.",
+              "note": "Ajout du montant et des conditions de production électrique publiés par la campagne.",
+              "sourceIds": [
+                "becht2027-2026-11-24-cop31-projet-france"
               ]
             }
           ]
@@ -11041,8 +11093,308 @@
               ]
             }
           ]
+        },
+        {
+          "id": "becht-san-secretariat-agences-sante",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Secrétariat d’État réunissant cinq agences sanitaires",
+          "detail": "Fusion sous un contrat d’objectifs commun ; les agences ne sont pas nommées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-education-hygiene-sante",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Cours d’hygiène et de santé dès l’enfance",
+          "detail": "Prévention des addictions et sensibilisation à l’alimentation et au sport.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-edu-sophrologie-meditation-ecole",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Sophrologie et méditation à l’école",
+          "detail": "Introduction pour le bien-être psychologique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-medecin-30-minutes-48-heures",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Médecin traitant à trente minutes, consultation sous 48 heures",
+          "detail": "Pharmacie également à moins de trente minutes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-specialiste-une-heure-trois-mois",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Spécialiste à moins d’une heure, rendez-vous sous trois mois",
+          "detail": "Objectif d’accès territorial aux spécialistes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-examens-moins-un-mois",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Examens, scanners et IRM sous un mois",
+          "detail": "Objectif national de délai.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-formation-soignants-quotas",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Hausse des quotas de formation des soignants",
+          "detail": "Exercice autorisé plus tôt dans le cursus.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-vitale-carte-identite",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Carte Vitale intégrée à la carte d’identité",
+          "detail": "Intégration au plan France Identité contre la fraude.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-pharmaciens-traitants",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Création de pharmaciens traitants",
+          "detail": "Renforcement des soins de proximité.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-financement-parcours-soins",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Financement hospitalier par parcours plutôt qu’à l’activité",
+          "detail": "Harmonisation des pratiques publiques et privées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-urgences-proximite-drones",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Hôpitaux de proximité et drones pour les urgences",
+          "detail": "Livraison de matériel et de médicaments.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-san-industrie-medicament-materiel",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Politique industrielle du médicament et du matériel médical",
+          "detail": "Production au service de la souveraineté sanitaire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "becht2027-nd-refondation-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-ecol-neutralite-carbone-2045",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Neutralité carbone dès 2045",
+          "detail": "Olivier Becht fixe cet objectif, soit cinq ans avant 2050, dans son texte du 24 novembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-24",
+          "lastChanged": "2026-11-24",
+          "sourceIds": [
+            "becht2027-2026-11-24-cop31-projet-france"
+          ],
+          "history": [
+            {
+              "date": "2026-11-24",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-2026-11-24-cop31-projet-france"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "websiteUrl": "https://becht2027.fr/"
     },
     {
       "id": "berger",
@@ -11586,11 +11938,10 @@
       "sortName": "bouamrane",
       "party": "La France humaine et forte",
       "partyShort": "FHuF",
-      "status": "declare",
-      "statusDate": "2026-06-09",
+      "status": "retire",
+      "statusDate": "2026-12-03",
       "statusSourceIds": [
-        "lcp-2026-06-09-presidentielle-2027-qui-est-karim-bouamrane",
-        "karimbouamrane2027-nd-karim-bouamrane-2027-la-france-humaine"
+        "lemonde-2026-12-03-bouamrane-retrait-glucksmann"
       ],
       "statusHistory": [
         {
@@ -11599,6 +11950,14 @@
           "note": "Candidature annoncée sur France Inter (« Moi, Karim Bouamrane, je suis candidat pour la prochaine élection présidentielle »).",
           "sourceIds": [
             "lcp-2026-06-09-presidentielle-2027-qui-est-karim-bouamrane"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "status": "retire",
+          "note": "Annonce sur BFMTV/RMC son retrait et son soutien à Raphaël Glucksmann, rapportés par Le Monde.",
+          "sourceIds": [
+            "lemonde-2026-12-03-bouamrane-retrait-glucksmann"
           ]
         }
       ],
@@ -25297,6 +25656,75 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-etr-annulation-reconnaissance-palestine",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Retour sur la reconnaissance française de l’État de Palestine",
+          "detail": "Marine Le Pen propose de revenir sur cette reconnaissance si elle est élue, en maintenant un objectif de deux États sous condition d’absence de contrôle du Hamas. Déclaration du 3 décembre rapportée par LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "lcp-2026-12-03-lepen-reconnaissance-palestine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-03-lepen-reconnaissance-palestine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-etr-conference-paix-paris",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Conférence de paix à Paris sur l’Ukraine",
+          "detail": "Propose d’inviter Vladimir Poutine et toutes les parties à Paris pour une conférence de paix, selon Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "lemonde-2026-12-03-lepen-politique-etrangere"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-03-lepen-politique-etrangere"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-def-securisation-ukraine-apres-guerre",
+          "themeKey": "def",
+          "subthemeKey": "def-otan",
+          "title": "Participation française à la sécurisation de l’Ukraine après la guerre",
+          "detail": "Se dit disposée à une participation française dans un déploiement de l’OTAN ou de l’ONU après le conflit, selon Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-03",
+          "lastChanged": "2026-12-03",
+          "sourceIds": [
+            "lemonde-2026-12-03-lepen-politique-etrangere"
+          ],
+          "history": [
+            {
+              "date": "2026-12-03",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-03-lepen-politique-etrangere"
               ]
             }
           ]
@@ -44020,6 +44448,397 @@
               ]
             }
           ]
+        },
+        {
+          "id": "polony-edu-handicap-scolarisation",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Scolarisation adaptée au handicap",
+          "detail": "Places ULIS et IME, accompagnants supplémentaires.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-aesh-fonctionnaires-b",
+          "themeKey": "edu",
+          "subthemeKey": "edu-enseignants",
+          "title": "AESH fonctionnaires de catégorie B",
+          "detail": "Création d’un corps dédié.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-aesh-ecole-nationale",
+          "themeKey": "edu",
+          "subthemeKey": "edu-enseignants",
+          "title": "École nationale des AESH",
+          "detail": "Formation rémunérée, stages et tutorat.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-aah-cumul-salaire",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Cumul salaire et part d’AAH",
+          "detail": "Complément selon les dépenses de handicap restantes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-conge-handicap-16-semaines",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Congé handicap de seize semaines",
+          "detail": "Parents et aidants ; indemnisation salariale, renouvellement possible.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-aides-depot-dossier",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Aides essentielles dès le dossier complet",
+          "detail": "Régularisation après décision.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-renouvellement-droits-automatique",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Prolongation automatique des droits",
+          "detail": "Pendant l’instruction d’un renouvellement déposé à temps.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-passeport-autonomie",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Création d’un passeport autonomie",
+          "detail": "Besoins, adaptations et droits regroupés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-san-bilans-depistage-100",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Bilans de dépistage remboursés intégralement",
+          "detail": "Dès suspicion d’un trouble, sans décision MDPH préalable.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-san-psychiatres-territoires",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Installation de psychiatres en zones déficitaires",
+          "detail": "Bourses, primes territoriales, postes garantis.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-san-transition-psychiatrie-16-25",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Transition psychiatrique de 16 à 25 ans",
+          "detail": "Consultations communes et référent personnel.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-equipements-delais-entretien",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Réduction des délais des aides techniques",
+          "detail": "Entretien préventif ; dépannage adapté à construire progressivement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ecol-accessibilite-gares-metros",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Gares et métros accessibles",
+          "detail": "Financement État, régions et agglomérations.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-fonds-national-handicap",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Fonds national handicap",
+          "detail": "Plusieurs centaines de millions d’euros pour l’accessibilité communale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-etablissements-handicap-vieillissant",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Places adaptées au handicap vieillissant",
+          "detail": "Établissements dédiés plutôt qu’EHPAD classiques.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-repit-aidants-finance",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Répit financé pour les aidants vieillissants",
+          "detail": "Droit garanti aux aidants familiaux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-loi-autonomie-dix-ans",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "Loi grand âge et autonomie",
+          "detail": "Première année du mandat ; moyens sur dix ans.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-01",
+          "lastChanged": "2026-12-01",
+          "sourceIds": [
+            "polony-2026-12-01-plan-handicap-v4"
+          ],
+          "history": [
+            {
+              "date": "2026-12-01",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
         }
       ],
       "sponsorships": [
@@ -44039,7 +44858,8 @@
             "leparisien-2026-11-06-course-parrainages"
           ]
         }
-      ]
+      ],
+      "websiteUrl": "https://www.npolony.fr/"
     },
     {
       "id": "poutou",
@@ -66355,6 +67175,16 @@
             "sourceIds": [
               "debout-la-france-2024-02-05-projet-sante"
             ]
+          },
+          "becht": {
+            "value": 1,
+            "note": "Demande davantage de soignants formés et une hausse des quotas, sans objectif numérique.",
+            "measureIds": [
+              "becht-san-formation-soignants-quotas"
+            ],
+            "sourceIds": [
+              "becht2027-nd-refondation-sante"
+            ]
           }
         }
       },
@@ -66529,6 +67359,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch15-s2-faire-passer-la-sante"
+            ]
+          },
+          "becht": {
+            "value": 2,
+            "note": "Privilégie le financement par parcours plutôt que selon l’activité.",
+            "measureIds": [
+              "becht-san-financement-parcours-soins"
+            ],
+            "sourceIds": [
+              "becht2027-nd-refondation-sante"
             ]
           }
         }
@@ -67997,6 +68837,16 @@
             ],
             "sourceIds": [
               "pcf-2026-08-26-universite-d-ete-2026-discours-de"
+            ]
+          },
+          "lepen": {
+            "value": 2,
+            "note": "Annonce vouloir revenir sur la reconnaissance française actuelle. Cette position est distincte de son objectif conditionnel de deux États.",
+            "measureIds": [
+              "lepen-etr-annulation-reconnaissance-palestine"
+            ],
+            "sourceIds": [
+              "lcp-2026-12-03-lepen-reconnaissance-palestine"
             ]
           }
         }
@@ -85655,9 +86505,51 @@
         "afp-2026-12-01-roussel-candidature"
       ],
       "quote": "« Je veux mener ce combat jusqu'au bout »"
+    },
+    {
+      "id": "evt-bouamrane-retrait-2026-12-03",
+      "date": "2026-12-03",
+      "type": "retrait",
+      "candidateIds": [
+        "bouamrane"
+      ],
+      "text": "Annonce sur BFMTV/RMC le retrait de sa candidature.",
+      "sourceIds": [
+        "lemonde-2026-12-03-bouamrane-retrait-glucksmann"
+      ]
+    },
+    {
+      "id": "evt-bouamrane-ralliement-2026-12-03",
+      "date": "2026-12-03",
+      "type": "ralliement",
+      "candidateIds": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "text": "Annonce sur BFMTV/RMC son soutien à Raphaël Glucksmann.",
+      "sourceIds": [
+        "lemonde-2026-12-03-bouamrane-retrait-glucksmann"
+      ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-12-03",
+      "date": "2026-12-03",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Devant l’Association de la presse diplomatique, annonce vouloir revenir sur la reconnaissance française de l’État de Palestine.",
+      "quote": "« Oui, je dénoncerai la reconnaissance »",
+      "sourceIds": [
+        "lcp-2026-12-03-lepen-reconnaissance-palestine"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-03",
+      "text": "Veille du 3 décembre depuis le journal du 2 décembre, avec recherche web en direct et ouverture des sources le jour même. Candidatures : retrait de Karim Bouamrane annoncé ce matin sur BFMTV/RMC, confirmé par Le Monde ; historique conservé, événements de retrait et de soutien à Raphaël Glucksmann ajoutés. Ses mesures et positions restent conservées ; aucun abandon programmatique déduit. Marine Le Pen : trois mesures ajoutées après son échange avec l’Association de la presse diplomatique (Palestine, conférence de paix, sécurisation après-guerre), une déclaration de la semaine et une position de banque sur la reconnaissance de la Palestine. L’aide financière à Kiev et le budget européen, déjà suivis, ne sont pas dupliqués ; aucune fin de la formation militaire n’est déduite. Olivier Becht : rattrapage de douze propositions sanitaires et scolaires de sa page officielle non datée, constatée aujourd’hui, et objectif climatique ajouté ; le chiffrage de son plan énergétique est précisé avec une entrée de modification datée du jour. Natacha Polony : dix-sept propositions du document handicap version 4 du 1er décembre intégrées ; les dix engagements principaux sont couverts, sans prétendre transcrire tous leurs développements. Coordonnées de campagne vérifiées pour ces deux candidats. Questionnaire : trois positions de banque ajoutées ; aucun énoncé ni historique antérieur modifié. Rotation de la banque : santé, écologie, institutions et politique étrangère ; pas de position générale sur le remboursement de tous les soins déduite du seul dépistage, ni de hausse chiffrée des études médicales inventée. Rotation documentaire complémentaire : Emmanuel Dubuisson (projet, dossier santé et actualités), Philippe Herlin (programme), Jean-François Legendre (page du mouvement), Mélody Delmur (site du parti). Aucun changement relevé dans les pages examinées pour ces quatre candidats ; les chapitres du programme d’As de Cœur et son communiqué n’ont pas pu être ouverts. Recherche complémentaire pour Sébastien Bonnal sans source primaire nouvelle exploitable. Repérage par recherche de presse pour Gabriel Attal, Édouard Philippe, David Lisnard, Bruno Retailleau, Marine Tondelier, Jean-Luc Mélenchon, Fabien Roussel et Teddy Riner ; aucun changement ajouté sur ces seuls résultats de recherche. Sondages : notice Elabe 10408 du 3 décembre ouverte et examinée, sans intentions de vote ; aucun objet ajouté, les dernières enquêtes présidentielles figurant déjà dans la base. Parrainages : aucun nouveau total vérifiable dans le périmètre examiné ; les objectifs et appels aux élus ne sont pas des signatures validées. Agenda : dates de Service Public et communiqué organisateur de Public Sénat sur le Grand Oral de la Jeunesse recoupés, événement déjà présent ; débat IA du 4 décembre repéré mais non ajouté faute de source organisatrice accessible. Limites : TF1 Info, BFMTV/RMC et le Conseil constitutionnel inaccessibles par la navigation ; l’article agricole Agra sur Polony n’expose pas ses propositions dans le texte accessible. Aucun ajout fondé sur un agrégateur ou un contenu inaccessible. La rotation se poursuit pour les autres candidats, les autres thèmes et les développements des programmes. Avertissement du validateur examiné : les anciennes sources TF1 Info et de campagne Bouamrane ne sont plus référencées après les changements de statut ; elles restent conservées pour stabilité."
+    },
     {
       "date": "2026-12-02",
       "text": "Veille du 2 décembre depuis le journal du 1er décembre, avec recherche web en direct et ouverture des sources le jour même. Sondages : ajout d’OpinionWay pour RCF Notre Dame et La Vie, publié le 2 décembre, terrain des 25 et 26 novembre ; une hypothèse nationale de premier tour, reprise de la colonne « Publié » de la notice 10406 et recoupée avec le rapport complet de l’institut, téléchargé directement et également consultable chez La Vie. Les ventilations religieuses ne deviennent pas des hypothèses nationales et les résultats de 2022 ne deviennent pas des duels de 2027. Les bases de 912 inscrits, 632 certains d’aller voter et 578 exprimant un vote ainsi que les différences de présentation des marges sont explicitées. La notice Verian 10407 est un baromètre politique sans intentions de vote et n’est pas ajoutée. Tourisme : Attal, Le Pen et Roussel (ministère) ; Philippe, Lisnard et Retailleau (pilotage interministériel), soit six ajouts. Aucune mesure modifiée ni abandonnée. Vie de la campagne : document primaire de coalition Écologistes–LFI ajouté comme source de confirmation au fait d’alliance existant ; communiqué LFI du 30 novembre relu. Le vote des adhérents du 10 au 13 décembre reste à venir : aucun retrait ni ralliement définitif déduit, aucune réécriture des programmes personnels à partir d’un texte conditionnel. Aucune nouvelle déclaration ajoutée pour Marine Tondelier dans la semaine de celle déjà publiée. Larcher évoque des débats sans date arrêtée ; aucun accord de départage ni retrait déduit pour Attal, Philippe, Retailleau et Lisnard. Rotation documentaire : Nathalie Arthaud, François Asselineau, Anasse Kazib, Selma Labib, Clara Egger, Francis Lalanne ; revue de presse pour Gabriel Attal, Marine Le Pen, Fabien Roussel, Édouard Philippe, David Lisnard, Bruno Retailleau, Marine Tondelier et Jean-Luc Mélenchon ; repérage complémentaire pour Sébastien Bonnal, sans source nouvelle exploitable au-delà des agrégateurs. Aucun changement relevé pour ces six candidats dans les pages de campagne examinées : programme UPR 2027 annoncé en préparation, propositions de Kazib déjà suivies, réunion de Labib proposée en vidéos sans transcription vérifiable. Rotation de la banque : emploi, retraites, éducation, immigration, sécurité et numérique ; aucune position supplémentaire suffisamment justifiée, les positions explicites retrouvées étant déjà renseignées. Pouvoir d’achat et fiscalité également examinés dans les pages consultées ; pas de nouvelle proposition isolable retenue. Parrainages : aucun nouveau total vérifiable de promesses d’élus ; les soutiens citoyens de Lalanne, l’objectif de 500 et les formulaires d’intérêt d’Egger ne sont pas des signatures validées. Agenda : calendrier de Service Public et annonce du Grand Oral tourisme par ADN Tourisme contrôlés ; aucune nouvelle échéance électorale officielle ni nouveau débat daté ajouté. Limites : franceinfo inaccessible par la navigation ; les PDF OpinionWay ont nécessité un téléchargement direct, réussi pour le rapport et la notice. La revue reste circonscrite à ces documents et ne prétend pas achever la transcription intégrale des programmes ; les autres candidats et thèmes restent dans la rotation hebdomadaire. L’ancienne source TF1 Info devenue non référencée lors de la publication précédente est conservée pour stabilité."
