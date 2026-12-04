@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:08:12Z",
+  "updatedAt": "2026-12-04T20:09:19Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6371,6 +6371,52 @@
       "url": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf",
       "kind": "programme",
       "date": "2026-12-01"
+    },
+    "lemonde-2026-12-04-debat-ia": {
+      "title": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+      "kind": "presse",
+      "date": "2026-12-04"
+    },
+    "frandroid-2026-12-04-debat-ia": {
+      "title": "Élection Présidentielle de 2027 : on a suivi le grand débat IA sur BFM TV et c’est impossible de débattre efficacement de l’IA pour le moment",
+      "publisher": "Frandroid",
+      "url": "https://www.frandroid.com/culture-tech/3353645_presidentielle-2027-on-a-suivi-le-grand-debat-ia-sur-bfm-tv-et-les-candidats-nont-rien-compris-aux-enjeux",
+      "kind": "presse",
+      "date": "2026-12-04"
+    },
+    "attalpresident-nd-ia-savoirs-fondamentaux": {
+      "title": "L’IA au socle des savoirs fondamentaux",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/ia-savoirs-fondamentaux",
+      "kind": "programme"
+    },
+    "edouardphilippe-2026-11-18-programme-ia": {
+      "title": "Intelligence artificielle — Le programme — Avec Édouard 2027",
+      "publisher": "Site de campagne d’Édouard Philippe",
+      "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+      "kind": "programme",
+      "date": "2026-11-18"
+    },
+    "benoitmathieu-nd-programme-transition": {
+      "title": "Programme de Benoit Mathieu · Démocratie et présidentielle 2027",
+      "publisher": "Site de campagne de Benoît Mathieu",
+      "url": "https://benoitmathieu2027.fr/programme",
+      "kind": "programme"
+    },
+    "equinoxe-nd-probite-elus": {
+      "title": "Probité des élus : rendre des comptes - Parti Équinoxe",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/des-elus-qui-rendent-des-comptes/",
+      "kind": "programme"
+    },
+    "ladepeche-2026-12-04-direct-presidentielle": {
+      "title": "DIRECT. Présidentielle 2027 : Jordan Bardella dénonce un \"guet-apens\" en Guadeloupe après l’encerclement de son véhicule, fustige la préfecture et pointe la responsabilité de LFI",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/04/direct-presidentielle-2027-le-depute-lfi-louis-boyard-va-deposer-une-proposition-de-loi-pour-instaurer-le-droit-de-vote-a-16-ans-13684553.php",
+      "kind": "presse",
+      "date": "2026-12-04"
     }
   },
   "candidates": [
@@ -9164,7 +9210,8 @@
           "sourceIds": [
             "attalpresident-2026-10-05-debat-blois-bourges",
             "attalpresident-2026-10-10-meeting-lyon-pacte-jeunesse",
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "lemonde-2026-12-04-debat-ia"
           ],
           "history": [
             {
@@ -9235,7 +9282,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "attalpresident-nd-programme-de-gabriel-attal-intelligence-ar"
+            "attalpresident-nd-programme-de-gabriel-attal-intelligence-ar",
+            "lemonde-2026-12-04-debat-ia"
           ],
           "history": [
             {
@@ -9837,6 +9885,56 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-ia-savoirs-fondamentaux",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Apprentissage de l’IA intégré aux savoirs fondamentaux",
+          "detail": "Gabriel Attal propose que l’usage des outils d’IA soit enseigné à l’école avec la lecture, l’écriture et le calcul. Page officielle non datée, constatée le 4 décembre 2026 ; proposition également rapportée lors du débat IA de ce jour.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "attalpresident-nd-ia-savoirs-fondamentaux",
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "attalpresident-nd-ia-savoirs-fondamentaux",
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-num-opposition-surtaxe-ia",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Opposition à une surtaxe de l’intelligence artificielle",
+          "detail": "Gabriel Attal s’oppose à une surtaxe de l’IA, qu’il estime susceptible d’en ralentir l’adoption. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Frandroid et Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "frandroid-2026-12-04-debat-ia",
+            "lemonde-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "frandroid-2026-12-04-debat-ia",
+                "lemonde-2026-12-04-debat-ia"
               ]
             }
           ]
@@ -20038,6 +20136,100 @@
               ]
             }
           ]
+        },
+        {
+          "id": "glucksmann-num-ia-taches-bureaucratiques",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "IA pour les tâches bureaucratiques sans suppression de postes publics",
+          "detail": "Raphaël Glucksmann propose de confier les tâches bureaucratiques à une IA française et européenne pour remettre les agents au contact des usagers, sans supprimer leurs postes. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-fis-financement-social-ia-robots",
+          "themeKey": "fis",
+          "subthemeKey": "fis-revenu",
+          "title": "Financement du modèle social étendu à l’IA et aux robots",
+          "detail": "Raphaël Glucksmann propose d’élargir à l’IA et aux robots l’assiette de financement du modèle social. Aucun taux n’est précisé. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde et Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia",
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia",
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-num-preference-europeenne-marches",
+          "themeKey": "num",
+          "subthemeKey": "num-souverainete",
+          "title": "Préférence européenne dans les marchés publics numériques",
+          "detail": "Raphaël Glucksmann défend une préférence européenne dans les marchés publics pour développer une IA souveraine. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-fis-hausse-taxe-gafam-ia",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Hausse de la taxe GAFAM pour financer une IA souveraine",
+          "detail": "Raphaël Glucksmann propose d’augmenter la taxe sur le chiffre d’affaires des grandes entreprises du numérique pour financer une IA souveraine, sans taux précisé. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://glucks2027.fr/"
@@ -25728,6 +25920,123 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lepen-edu-formation-ia-temps-travail",
+          "themeKey": "edu",
+          "subthemeKey": "edu-pro",
+          "title": "Formation des salariés à l’IA sur leur temps de travail",
+          "detail": "Marine Le Pen propose que les entreprises forment leurs salariés à l’IA sur le temps de travail, en s’appuyant sur la loi Astier. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-edu-filiere-robotique-ia",
+          "themeKey": "edu",
+          "subthemeKey": "edu-examens",
+          "title": "Création d’une filière Sciences et technologies de la robotique et de l’IA",
+          "detail": "Marine Le Pen propose une filière scolaire consacrée à la robotique et à l’intelligence artificielle. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-num-data-center-capacite-publique",
+          "themeKey": "num",
+          "subthemeKey": "num-souverainete",
+          "title": "Centre de 250 MW associé à tout nouveau centre de données de 1 GW",
+          "detail": "Marine Le Pen propose d’imposer aux entreprises construisant un centre de données de 1 GW de lui adjoindre un centre de 250 MW, louable par la Caisse des dépôts à des collectivités, chercheurs ou entreprises. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-num-ia-sans-suppression-agents",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "IA administrative sans suppression de postes de fonctionnaires",
+          "detail": "Marine Le Pen propose d’utiliser l’IA pour réduire les tâches administratives et réaffecter les agents au contact des usagers, sans supprimer leurs postes. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde et Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia",
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia",
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-num-derogation-regles-europeennes",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Soutien à des dérogations temporaires aux règles européennes de l’IA",
+          "detail": "Marine Le Pen soutient la proposition de Bruno Retailleau d’assouplir les règles européennes du numérique et d’accorder deux ou trois ans de dérogation aux entreprises locales d’IA. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde ; il ne s’agit pas d’une sortie de l’Union européenne.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -30211,8 +30520,102 @@
               ]
             }
           ]
+        },
+        {
+          "id": "mathieu-inst-constituante-500-citoyens",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Constitution rédigée par 500 citoyens en neuf mois",
+          "detail": "Benoît Mathieu propose 500 citoyens tirés au sort sous l’encadrement du CESE, réunis neuf mois en douze sessions de trois jours pour rédiger une Constitution. Page officielle non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "benoitmathieu-nd-programme-transition"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "benoitmathieu-nd-programme-transition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathieu-inst-referendums-processus-constitution",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendums au début et à la fin du processus constituant",
+          "detail": "Benoît Mathieu propose un référendum initial validant le processus, puis un vote sur le texte final, en invoquant l’article 11. La faisabilité juridique n’est pas tenue pour acquise. Page officielle non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "benoitmathieu-nd-programme-transition"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "benoitmathieu-nd-programme-transition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathieu-inst-participation-travaux-constituants",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Consultations territoriales et publicité des travaux constituants",
+          "detail": "Benoît Mathieu propose des consultations et rencontres territoriales, la publication des propositions, votes et opinions minoritaires, ainsi que l’indemnisation et l’accessibilité des participants. Page officielle non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "benoitmathieu-nd-programme-transition"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "benoitmathieu-nd-programme-transition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathieu-inst-presidence-transition",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Présidence de transition puis transmission des responsabilités",
+          "detail": "Benoît Mathieu propose de garantir la continuité de l’État pendant les travaux puis de transmettre les responsabilités selon les nouvelles règles approuvées. Page officielle non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "benoitmathieu-nd-programme-transition"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "benoitmathieu-nd-programme-transition"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "websiteUrl": "https://www.benoitmathieu2027.fr/",
+      "programmeUrl": "https://benoitmathieu2027.fr/programme"
     },
     {
       "id": "maurel",
@@ -37813,6 +38216,98 @@
               ]
             }
           ]
+        },
+        {
+          "id": "mikolajczak-inst-hatvp-renforcee",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Renforcement de la HATVP",
+          "detail": "Équinoxe propose de renforcer la HATVP pour prévenir et contrôler les atteintes à la probité publique et accroître la transparence des dépenses. Programme du parti dont Antoine Mikolajczak est le candidat ; page non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "equinoxe-nd-probite-elus"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-probite-elus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-deux-mandats-meme-fonction",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Limitation à deux mandats dans une même fonction",
+          "detail": "Équinoxe propose de limiter à deux les mandats dans une même fonction, à l’exception des maires des petites communes. Programme du parti dont Antoine Mikolajczak est le candidat ; page non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "equinoxe-nd-probite-elus"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-probite-elus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-inst-ineligibilite-definitive-probite",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Inéligibilité définitive pour les atteintes graves à la probité",
+          "detail": "Équinoxe propose l’inéligibilité définitive des élus pour détournement de fonds, corruption ou prise illégale d’intérêts dans leurs fonctions, dans le respect des garanties constitutionnelles. Programme du parti dont Antoine Mikolajczak est le candidat ; page non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "equinoxe-nd-probite-elus"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-probite-elus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-sec-parquet-independant",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Parquet indépendant du ministère de la Justice",
+          "detail": "Équinoxe propose de rendre les magistrats du parquet complètement indépendants du ministère de la Justice. Programme du parti dont Antoine Mikolajczak est le candidat ; page non datée, constatée le 4 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "equinoxe-nd-probite-elus"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-probite-elus"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://parti-equinoxe.fr/presidentielle-2027/",
@@ -39775,7 +40270,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "edouardphilippe-nd-pour-une-france-plus-conquerante"
+            "edouardphilippe-nd-pour-une-france-plus-conquerante",
+            "edouardphilippe-2026-11-18-programme-ia"
           ],
           "history": [
             {
@@ -39799,7 +40295,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "edouardphilippe-nd-pour-une-france-plus-conquerante"
+            "edouardphilippe-nd-pour-une-france-plus-conquerante",
+            "edouardphilippe-2026-11-18-programme-ia"
           ],
           "history": [
             {
@@ -40937,6 +41434,125 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-num-data-centers-petits-nombreux",
+          "themeKey": "num",
+          "subthemeKey": "num-souverainete",
+          "title": "Centres de données plus petits et plus nombreux",
+          "detail": "Édouard Philippe propose de multiplier des centres de données de taille plus réduite pour faciliter leur implantation en France. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde et Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia",
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia",
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-sec-reconnaissance-faciale-exceptionnelle",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Reconnaissance faciale autorisée dans des situations exceptionnelles",
+          "detail": "Édouard Philippe se prononce pour des usages exceptionnels de la reconnaissance faciale, notamment dans un quartier en état d’urgence contre le narcotrafic, et s’oppose à la surveillance généralisée. Déclaration au débat BFMTV–CNN du 4 décembre 2026 au sommet Adopt AI, rapportée par Le Monde et Frandroid.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "lemonde-2026-12-04-debat-ia",
+            "frandroid-2026-12-04-debat-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-04-debat-ia",
+                "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-edu-ia-ecole-par-paliers",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Usage de l’IA par les élèves à partir du collège",
+          "detail": "Édouard Philippe propose de réserver l’IA des élèves au collège puis de l’intégrer progressivement au lycée ; il encourage son emploi par les enseignants pour préparer les cours. Page officielle mise à jour le 18 novembre 2026, consultée le 4 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-18",
+          "lastChanged": "2026-11-18",
+          "sourceIds": [
+            "edouardphilippe-2026-11-18-programme-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-11-18",
+              "type": "ajout",
+              "sourceIds": [
+                "edouardphilippe-2026-11-18-programme-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-num-horizon-2050-investissement",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Plan Horizon 2050 : un euro public pour un euro privé",
+          "detail": "Édouard Philippe propose de remplacer France 2030 par Horizon 2050, avec un euro public pour un euro privé et une priorité aux fonds propres des acteurs technologiques critiques. Page officielle mise à jour le 18 novembre 2026, consultée le 4 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-18",
+          "lastChanged": "2026-11-18",
+          "sourceIds": [
+            "edouardphilippe-2026-11-18-programme-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-11-18",
+              "type": "ajout",
+              "sourceIds": [
+                "edouardphilippe-2026-11-18-programme-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-num-bouclier-cyber-administrations",
+          "themeKey": "num",
+          "subthemeKey": "num-souverainete",
+          "title": "Bouclier Cyber pour les administrations publiques",
+          "detail": "Édouard Philippe propose des centres de protection cyber pour les administrations et une lutte contre la désinformation et les ingérences étrangères. Page officielle mise à jour le 18 novembre 2026, consultée le 4 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-18",
+          "lastChanged": "2026-11-18",
+          "sourceIds": [
+            "edouardphilippe-2026-11-18-programme-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-11-18",
+              "type": "ajout",
+              "sourceIds": [
+                "edouardphilippe-2026-11-18-programme-ia"
               ]
             }
           ]
@@ -47481,15 +48097,16 @@
           "id": "retailleau-num-derogation-rgpd-ai-act",
           "themeKey": "num",
           "subthemeKey": "num-ia",
-          "title": "Régime dérogatoire au RGPD et à l'AI Act",
-          "detail": "Bruno Retailleau propose un régime dérogatoire au RGPD et au règlement européen sur l'IA (AI Act). Rapporté par Next le 16 juillet 2026.",
+          "title": "Dérogation expérimentale de trois ans au RGPD et à l’AI Act",
+          "detail": "Bruno Retailleau propose un régime expérimental de trois ans dérogeant au RGPD et à l’AI Act pour les projets stratégiques. Précision de sa FAQ officielle non datée, constatée le 4 décembre 2026 ; le débat de ce jour évoque deux ou trois ans pour les entreprises locales d’IA.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-07-16",
-          "lastChanged": "2026-07-16",
+          "lastChanged": "2026-12-04",
           "sourceIds": [
             "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
-            "next-2026-07-16-pour-bruno-retailleau-l-ia-n"
+            "next-2026-07-16-pour-bruno-retailleau-l-ia-n",
+            "lemonde-2026-12-04-debat-ia"
           ],
           "history": [
             {
@@ -47499,6 +48116,17 @@
                 "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
                 "next-2026-07-16-pour-bruno-retailleau-l-ia-n"
               ]
+            },
+            {
+              "date": "2026-12-04",
+              "type": "modification",
+              "before": "Régime dérogatoire au RGPD et à l'AI Act — Bruno Retailleau propose un régime dérogatoire au RGPD et au règlement européen sur l'IA (AI Act). Rapporté par Next le 16 juillet 2026.",
+              "after": "Dérogation expérimentale de trois ans au RGPD et à l’AI Act — Bruno Retailleau propose un régime expérimental de trois ans dérogeant au RGPD et à l’AI Act pour les projets stratégiques. Précision de sa FAQ officielle non datée, constatée le 4 décembre 2026 ; le débat de ce jour évoque deux ou trois ans pour les entreprises locales d’IA.",
+              "sourceIds": [
+                "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+                "lemonde-2026-12-04-debat-ia"
+              ],
+              "note": "Précision de la durée et du champ du régime dérogatoire à partir de la FAQ du candidat, sans effacer la déclaration antérieure."
             }
           ]
         },
@@ -47529,14 +48157,15 @@
           "id": "retailleau-num-ia-emplois-publics",
           "themeKey": "num",
           "subthemeKey": "num-etat",
-          "title": "Environ 250 000 emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032",
-          "detail": "Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet chiffre à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+          "title": "Équivalent de 300 000 emplois publics redéployés ou non remplacés grâce à l’IA d’ici 2032",
+          "detail": "Bruno Retailleau propose des gains équivalant à 300 000 emplois publics d’ici 2032 : 150 000 agents redéployés vers le contact, le soin, l’enquête et le contrôle, et 150 000 départs à la retraite non remplacés, sans licenciement. Chiffrage de la FAQ officielle non datée constaté le 4 décembre 2026 et recoupé avec le compte rendu du débat IA dans Le Monde.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-04",
           "sourceIds": [
-            "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+            "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+            "lemonde-2026-12-04-debat-ia"
           ],
           "history": [
             {
@@ -47545,6 +48174,17 @@
               "sourceIds": [
                 "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
               ]
+            },
+            {
+              "date": "2026-12-04",
+              "type": "modification",
+              "before": "Environ 250 000 emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032 — Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet chiffre à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+              "after": "Équivalent de 300 000 emplois publics redéployés ou non remplacés grâce à l’IA d’ici 2032 — Bruno Retailleau propose des gains équivalant à 300 000 emplois publics d’ici 2032 : 150 000 agents redéployés vers le contact, le soin, l’enquête et le contrôle, et 150 000 départs à la retraite non remplacés, sans licenciement. Chiffrage de la FAQ officielle non datée constaté le 4 décembre 2026 et recoupé avec le compte rendu du débat IA dans Le Monde.",
+              "sourceIds": [
+                "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+                "lemonde-2026-12-04-debat-ia"
+              ],
+              "note": "Actualisation du chiffrage publié : 300 000 emplois concernés au lieu de 250 000, répartis à parts égales entre redéploiements et départs non remplacés ; historique conservé."
             }
           ]
         },
@@ -58350,7 +58990,8 @@
           "firstSeen": "2026-11-20",
           "lastChanged": "2026-11-20",
           "sourceIds": [
-            "lafrancehumaniste-2026-11-20-programme-258"
+            "lafrancehumaniste-2026-11-20-programme-258",
+            "ladepeche-2026-12-04-direct-presidentielle"
           ],
           "history": [
             {
@@ -71825,6 +72466,16 @@
             "sourceIds": [
               "attalpresident-nd-programme-de-gabriel-attal-intelligence-ar"
             ]
+          },
+          "glucksmann": {
+            "value": 2,
+            "note": "Défend la préférence européenne dans les marchés publics pour développer une IA souveraine.",
+            "measureIds": [
+              "glucksmann-num-preference-europeenne-marches"
+            ],
+            "sourceIds": [
+              "lemonde-2026-12-04-debat-ia"
+            ]
           }
         }
       },
@@ -72057,6 +72708,16 @@
             "sourceIds": [
               "lafrancehumaniste-2026-06-13-ia-dire-non-au-monopole-americain"
             ]
+          },
+          "philippe": {
+            "value": 2,
+            "note": "Propose Horizon 2050, avec un euro public pour un euro privé dirigé vers les acteurs technologiques critiques et les infrastructures d’IA.",
+            "measureIds": [
+              "philippe-num-horizon-2050-investissement"
+            ],
+            "sourceIds": [
+              "edouardphilippe-2026-11-18-programme-ia"
+            ]
           }
         }
       },
@@ -72092,12 +72753,13 @@
         "stances": {
           "retailleau": {
             "value": 2,
-            "note": "Chiffre à environ 250 000 les emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032, sans licenciement.",
+            "note": "Chiffre à 300 000 les emplois publics concernés d’ici 2032 : 150 000 redéploiements et 150 000 départs non remplacés, sans licenciement.",
             "measureIds": [
               "retailleau-num-ia-emplois-publics"
             ],
             "sourceIds": [
-              "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+              "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+              "lemonde-2026-12-04-debat-ia"
             ]
           },
           "labib": {
@@ -72108,6 +72770,43 @@
             ],
             "sourceIds": [
               "npa-revolutionnaires-2026-09-12-intervention-de-selma-labib"
+            ]
+          },
+          "lepen": {
+            "value": -2,
+            "note": "Refuse de supprimer des postes et propose de réaffecter les agents au contact des usagers grâce à l’IA.",
+            "measureIds": [
+              "lepen-num-ia-sans-suppression-agents"
+            ],
+            "sourceIds": [
+              "lemonde-2026-12-04-debat-ia",
+              "frandroid-2026-12-04-debat-ia"
+            ]
+          },
+          "glucksmann": {
+            "value": -2,
+            "note": "Propose d’automatiser les tâches bureaucratiques sans supprimer les postes de fonctionnaires.",
+            "measureIds": [
+              "glucksmann-num-ia-taches-bureaucratiques"
+            ],
+            "sourceIds": [
+              "frandroid-2026-12-04-debat-ia"
+            ]
+          },
+          "philippe": {
+            "value": 2,
+            "note": "Défend une baisse des effectifs publics grâce aux gains de productivité de l’IA, selon le compte rendu de son débat du 4 décembre.",
+            "measureIds": [],
+            "sourceIds": [
+              "frandroid-2026-12-04-debat-ia"
+            ]
+          },
+          "attal": {
+            "value": 2,
+            "note": "Lie à l’IA un objectif de 100 000 postes publics en moins dans le débat du 4 décembre, selon Frandroid.",
+            "measureIds": [],
+            "sourceIds": [
+              "frandroid-2026-12-04-debat-ia"
             ]
           }
         }
@@ -72234,6 +72933,16 @@
             ],
             "sourceIds": [
               "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            ]
+          },
+          "philippe": {
+            "value": -1,
+            "note": "Réserve l’IA des élèves au collège puis au lycée, et encourage son usage par les enseignants pour préparer les cours.",
+            "measureIds": [
+              "philippe-edu-ia-ecole-par-paliers"
+            ],
+            "sourceIds": [
+              "edouardphilippe-2026-11-18-programme-ia"
             ]
           }
         }
@@ -86543,9 +87252,52 @@
       "sourceIds": [
         "lcp-2026-12-03-lepen-reconnaissance-palestine"
       ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-12-04",
+      "date": "2026-12-04",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "S’oppose à une surtaxe de l’IA lors du débat BFMTV–CNN au sommet Adopt AI le 4 décembre, selon Frandroid.",
+      "quote": "« On ne peut pas à la fois dire que l’IA sera bien pour les salariés et conduire à en ralentir l’adoption en la surtaxant »",
+      "sourceIds": [
+        "frandroid-2026-12-04-debat-ia"
+      ]
+    },
+    {
+      "id": "evt-philippe-declaration-2026-12-04",
+      "date": "2026-12-04",
+      "type": "declaration",
+      "candidateIds": [
+        "philippe"
+      ],
+      "text": "Défend l’adoption de l’IA face aux risques pour l’emploi lors du débat BFMTV–CNN au sommet Adopt AI le 4 décembre, selon Le Monde.",
+      "quote": "« Le danger pour l’emploi n’est pas l’IA, mais le retard dans l’IA »",
+      "sourceIds": [
+        "lemonde-2026-12-04-debat-ia"
+      ]
+    },
+    {
+      "id": "evt-retailleau-declaration-2026-12-04",
+      "date": "2026-12-04",
+      "type": "declaration",
+      "candidateIds": [
+        "retailleau"
+      ],
+      "text": "Se prononce sur l’adoption de l’IA lors du débat BFMTV–CNN au sommet Adopt AI le 4 décembre, selon Le Monde.",
+      "quote": "« On ne peut pas faire l’autruche »",
+      "sourceIds": [
+        "lemonde-2026-12-04-debat-ia"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-04",
+      "text": "Veille du 4 décembre depuis le journal du 3 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 24 ajouts (Gabriel Attal : 2, Marine Le Pen : 5, Raphaël Glucksmann : 4, Édouard Philippe : 5, Benoît Mathieu : 4, Antoine Mikolajczak : 4) et deux modifications pour Bruno Retailleau, aucune suppression ni mesure abandonnée. Débat IA BFMTV–CNN du 4 décembre : formation, fiscalité, emploi public, infrastructures et souveraineté numérique examinés pour Gabriel Attal, Marine Le Pen, Raphaël Glucksmann, Édouard Philippe et Bruno Retailleau. Le chiffrage de Retailleau passe de 250 000 à 300 000 emplois concernés en 2032 (150 000 redéployés, 150 000 départs non remplacés, sans licenciement) ; sa FAQ officielle précise trois ans de dérogation pour les projets stratégiques, tandis que le débat évoque deux ou trois ans. Historiques conservés. Rattrapages documentaires : programme IA de Philippe mis à jour le 18 novembre, projet constituant de Benoît Mathieu et chapitre probité d’Équinoxe. Les pages non datées prennent le 4 décembre comme première observation, sans date de publication supposée. Le projet de 500 citoyens de Mathieu est distinct des conventions générales de 150 personnes déjà suivies : aucune renonciation à celles-ci n’est déduite. Aucun contenu de la future Constitution n’est attribué au candidat. Son chiffrage préparatoire n’est pas repris comme coût des deux référendums, le total publié ne comptant qu’un référendum. Coordonnées de campagne vérifiées. Les garanties d’usage de la reconnaissance faciale restent limitées aux situations exceptionnelles décrites pour Philippe ; aucune surveillance de masse n’est déduite pour les autres participants à partir des comptes rendus. Questionnaire : 7 positions de banque ajoutées et une actualisée pour Retailleau, aucun énoncé modifié. Rotation de la banque : numérique, éducation, sécurité, institutions, fiscalité et finances publiques ; les autres thèmes restent dans la rotation. Vie de la campagne : trois déclarations de la semaine ajoutées (Attal, Philippe, Retailleau). Aucune deuxième déclaration pour Le Pen, Glucksmann et Roussel cette semaine. Candidatures : aucun changement de statut ; classement sans suite de l’enquête sur les statuettes de Villepin examiné dans Le Monde, sans conséquence constatée sur son statut. Son soutien au vote à 16 ans, rapporté par La Dépêche, confirme sa mesure existante. Rotation complémentaire : Antoine Mikolajczak, Benoît Mathieu, Mira Markovic, Manolo Mlekuz, Rémi Revillon d’Apreval, David Saforcada et Lydie Massard (UDB) ; pages de programme ou de campagne ouvertes. Aucun changement relevé pour Markovic, Mlekuz, Revillon d’Apreval et Saforcada dans le périmètre examiné. La page Trajectoire confirme le calendrier constituant déjà suivi ; elle n’est pas transformée en agenda électoral officiel. Recherche complémentaire pour Erwan Rohou et Sébastien Bonnal ; le site MEI est inaccessible et aucune source nouvelle exploitable trouvée pour Bonnal. Le retrait de Massard signalé par des agrégateurs demeure en attente d’une source primaire ou de presse vérifiable. Repérage de presse complémentaire : Jean-Luc Mélenchon, David Lisnard, Marine Tondelier, Fabien Roussel, Dominique de Villepin, François Hollande, Jean-Noël Barrot, Natacha Polony et Jordan Bardella ; pas de changement ajouté sur les seuls résultats de recherche. Parrainages : aucun relevé ajouté ; les 230 maires soutenant Mathieu affichés au 25 novembre sont des soutiens, sans promesse explicite de parrainage. Les 500 signatures visées par Markovic sont un objectif. Sondages : notices 10409 Odoxa, 10410 et 10411 Elabe ouvertes ; elles ne présentent pas d’intentions de vote présidentielles. Le baromètre du rejet de Cluster17 ne constitue pas non plus une enquête d’intentions de vote ; aucun objet ajouté. Agenda : calendrier Service Public contrôlé, pas de nouvelle échéance officielle ni débat ajouté faute de page organisatrice accessible. Limites : BFMTV inaccessible à la navigation, entretien Libération de Glucksmann non accessible ; aucun ajout fondé sur ces contenus inaccessibles ou sur un agrégateur. Cette passe documentée poursuit la rotation hebdomadaire, sans prétendre transcrire intégralement tous les programmes. Avertissement antérieur sur les sources non référencées examiné : les sources historiques TF1 Info et de campagne Bouamrane restent conservées pour stabilité."
+    },
     {
       "date": "2026-12-03",
       "text": "Veille du 3 décembre depuis le journal du 2 décembre, avec recherche web en direct et ouverture des sources le jour même. Candidatures : retrait de Karim Bouamrane annoncé ce matin sur BFMTV/RMC, confirmé par Le Monde ; historique conservé, événements de retrait et de soutien à Raphaël Glucksmann ajoutés. Ses mesures et positions restent conservées ; aucun abandon programmatique déduit. Marine Le Pen : trois mesures ajoutées après son échange avec l’Association de la presse diplomatique (Palestine, conférence de paix, sécurisation après-guerre), une déclaration de la semaine et une position de banque sur la reconnaissance de la Palestine. L’aide financière à Kiev et le budget européen, déjà suivis, ne sont pas dupliqués ; aucune fin de la formation militaire n’est déduite. Olivier Becht : rattrapage de douze propositions sanitaires et scolaires de sa page officielle non datée, constatée aujourd’hui, et objectif climatique ajouté ; le chiffrage de son plan énergétique est précisé avec une entrée de modification datée du jour. Natacha Polony : dix-sept propositions du document handicap version 4 du 1er décembre intégrées ; les dix engagements principaux sont couverts, sans prétendre transcrire tous leurs développements. Coordonnées de campagne vérifiées pour ces deux candidats. Questionnaire : trois positions de banque ajoutées ; aucun énoncé ni historique antérieur modifié. Rotation de la banque : santé, écologie, institutions et politique étrangère ; pas de position générale sur le remboursement de tous les soins déduite du seul dépistage, ni de hausse chiffrée des études médicales inventée. Rotation documentaire complémentaire : Emmanuel Dubuisson (projet, dossier santé et actualités), Philippe Herlin (programme), Jean-François Legendre (page du mouvement), Mélody Delmur (site du parti). Aucun changement relevé dans les pages examinées pour ces quatre candidats ; les chapitres du programme d’As de Cœur et son communiqué n’ont pas pu être ouverts. Recherche complémentaire pour Sébastien Bonnal sans source primaire nouvelle exploitable. Repérage par recherche de presse pour Gabriel Attal, Édouard Philippe, David Lisnard, Bruno Retailleau, Marine Tondelier, Jean-Luc Mélenchon, Fabien Roussel et Teddy Riner ; aucun changement ajouté sur ces seuls résultats de recherche. Sondages : notice Elabe 10408 du 3 décembre ouverte et examinée, sans intentions de vote ; aucun objet ajouté, les dernières enquêtes présidentielles figurant déjà dans la base. Parrainages : aucun nouveau total vérifiable dans le périmètre examiné ; les objectifs et appels aux élus ne sont pas des signatures validées. Agenda : dates de Service Public et communiqué organisateur de Public Sénat sur le Grand Oral de la Jeunesse recoupés, événement déjà présent ; débat IA du 4 décembre repéré mais non ajouté faute de source organisatrice accessible. Limites : TF1 Info, BFMTV/RMC et le Conseil constitutionnel inaccessibles par la navigation ; l’article agricole Agra sur Polony n’expose pas ses propositions dans le texte accessible. Aucun ajout fondé sur un agrégateur ou un contenu inaccessible. La rotation se poursuit pour les autres candidats, les autres thèmes et les développements des programmes. Avertissement du validateur examiné : les anciennes sources TF1 Info et de campagne Bouamrane ne sont plus référencées après les changements de statut ; elles restent conservées pour stabilité."
