@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T22:01:06Z",
+  "updatedAt": "2026-12-05T20:04:20Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6417,6 +6417,20 @@
       "url": "https://www.ladepeche.fr/2026/12/04/direct-presidentielle-2027-le-depute-lfi-louis-boyard-va-deposer-une-proposition-de-loi-pour-instaurer-le-droit-de-vote-a-16-ans-13684553.php",
       "kind": "presse",
       "date": "2026-12-04"
+    },
+    "leparisien-2026-12-05-retailleau-dates-scrutin": {
+      "title": "Présidentielle 2027 : Bruno Retailleau conteste les dates et saisit le Conseil constitutionnel",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-conteste-les-dates-et-saisit-le-conseil-constitutionnel-05-12-2026-O3YKYGVUNZH3JBUDCT5VAQ7Q3Q.php",
+      "date": "2026-12-05",
+      "kind": "presse"
+    },
+    "leparisien-2026-12-05-retailleau-calendrier": {
+      "title": "Présidentielle 2027 : « Nous verrons, mais les jeux ne sont pas faits », Bruno Retailleau n’exclut pas de se ranger derrière David Lisnard",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nous-verrons-mais-les-jeux-ne-sont-pas-faits-bruno-retailleau-nexclut-pas-de-se-ranger-derriere-david-lisnard-05-12-2026-7HYXFIIIWRFKFMY3ZXP27R2C2E.php",
+      "date": "2026-12-05",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -14155,11 +14169,11 @@
           "themeKey": "log",
           "subthemeKey": "log-locatif",
           "title": "Surtaxe sur les multipropriétaires",
-          "detail": "Juan Branco propose une surtaxe visant les 3 % de Français propriétaires de plusieurs logements (hors résidences principale et secondaire), affectée à la rénovation des logements par une agence d'État. Figure dans le projet « La Voie » publié par Les Ruches.",
+          "detail": "Juan Branco propose une surtaxe visant les 3 % de Français propriétaires de plusieurs logements (hors résidences principale et secondaire), affectée à la rénovation des logements par une agence d'État. Figure dans le projet « La Voie » publié par Les Ruches. La page prévoit un coefficient doublé pour les logements vacants et triplé pour les meublés touristiques en zone tendue ; elle exclut du décompte les logements loués comme résidence principale sous bail long à des résidents français et les logements à loyers encadrés ou conventionnés.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-05",
           "sourceIds": [
             "ruches-nd-le-projet-2027-programme-en-6"
           ],
@@ -14171,6 +14185,16 @@
                 "ruches-nd-le-projet-2027-programme-en-6"
               ],
               "note": "Source non datée : date d'entrée dans le fichier."
+            },
+            {
+              "date": "2026-12-05",
+              "type": "modification",
+              "before": "Juan Branco propose une surtaxe visant les 3 % de Français propriétaires de plusieurs logements (hors résidences principale et secondaire), affectée à la rénovation des logements par une agence d'État. Figure dans le projet « La Voie » publié par Les Ruches.",
+              "after": "Juan Branco propose une surtaxe visant les 3 % de Français propriétaires de plusieurs logements (hors résidences principale et secondaire), affectée à la rénovation des logements par une agence d'État. Figure dans le projet « La Voie » publié par Les Ruches. La page prévoit un coefficient doublé pour les logements vacants et triplé pour les meublés touristiques en zone tendue ; elle exclut du décompte les logements loués comme résidence principale sous bail long à des résidents français et les logements à loyers encadrés ou conventionnés.",
+              "note": "Précision documentaire constatée le 5 décembre sur une page non datée ; aucune date de changement du programme ni aucun taux de taxe ne sont supposés.",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
             }
           ]
         },
@@ -47516,14 +47540,15 @@
           "themeKey": "inst",
           "subthemeKey": "inst-referendum",
           "title": "Référendum ouvert à toutes les matières législatives",
-          "detail": "Bruno Retailleau propose d'ouvrir le référendum à toute la matière législative. Selon la FAQ de son site, la révision constitutionnelle serait soumise au peuple par référendum dès la rentrée 2027, puis un référendum législatif serait organisé à l'été 2028. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+          "detail": "Bruno Retailleau propose d'ouvrir le référendum à toute la matière législative. Selon la FAQ de son site, la révision constitutionnelle serait soumise au peuple par référendum dès la rentrée 2027, puis un référendum législatif serait organisé à l'été 2028. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026). Le 5 décembre sur franceinfo, selon Le Parisien, il précise un dépôt du projet de révision constitutionnelle au Sénat le 25 mai 2027 et un premier référendum le 3 octobre 2027, en cas d’élection.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-05",
           "sourceIds": [
             "avecretailleau-nd-projet-de-bruno-retailleau-institutions",
-            "avecretailleau-nd-projet-theme-institutions"
+            "avecretailleau-nd-projet-theme-institutions",
+            "leparisien-2026-12-05-retailleau-calendrier"
           ],
           "history": [
             {
@@ -47532,6 +47557,16 @@
               "sourceIds": [
                 "avecretailleau-nd-projet-de-bruno-retailleau-institutions",
                 "avecretailleau-nd-projet-theme-institutions"
+              ]
+            },
+            {
+              "date": "2026-12-05",
+              "type": "modification",
+              "before": "Bruno Retailleau propose d'ouvrir le référendum à toute la matière législative. Selon la FAQ de son site, la révision constitutionnelle serait soumise au peuple par référendum dès la rentrée 2027, puis un référendum législatif serait organisé à l'été 2028. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+              "after": "Bruno Retailleau propose d'ouvrir le référendum à toute la matière législative. Selon la FAQ de son site, la révision constitutionnelle serait soumise au peuple par référendum dès la rentrée 2027, puis un référendum législatif serait organisé à l'été 2028. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026). Le 5 décembre sur franceinfo, selon Le Parisien, il précise un dépôt du projet de révision constitutionnelle au Sénat le 25 mai 2027 et un premier référendum le 3 octobre 2027, en cas d’élection.",
+              "note": "Précision du calendrier annoncé, auparavant situé à la rentrée 2027, sans abandon déduit du référendum législatif prévu en 2028.",
+              "sourceIds": [
+                "leparisien-2026-12-05-retailleau-calendrier"
               ]
             }
           ]
@@ -48630,6 +48665,52 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-inst-avancer-dates-presidentielle",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Élection présidentielle avancée aux 11 et 25 avril 2027",
+          "detail": "Bruno Retailleau demande que les deux tours aient lieu les 11 et 25 avril 2027 pour éloigner le second tour des manifestations du 1er mai. Le Parisien avec AFP rapporte le 5 décembre un recours adressé au Conseil constitutionnel et daté du 4 décembre. Il s’agit d’une demande du candidat ; les dates officielles restent les 18 avril et 2 mai.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-05",
+          "lastChanged": "2026-12-05",
+          "sourceIds": [
+            "leparisien-2026-12-05-retailleau-dates-scrutin"
+          ],
+          "history": [
+            {
+              "date": "2026-12-05",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-12-05-retailleau-dates-scrutin"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-inst-dissolution-mai-legislatives-juin",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Dissolution le 15 mai et législatives les 6 et 13 juin 2027",
+          "detail": "Bruno Retailleau annonce, en cas d’élection, une dissolution de l’Assemblée nationale le 15 mai 2027, avec des élections législatives les 6 et 13 juin. Calendrier présenté sur franceinfo le 5 décembre, selon Le Parisien ; il ne constitue pas une échéance officielle.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-05",
+          "lastChanged": "2026-12-05",
+          "sourceIds": [
+            "leparisien-2026-12-05-retailleau-calendrier"
+          ],
+          "history": [
+            {
+              "date": "2026-12-05",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-12-05-retailleau-calendrier"
               ]
             }
           ]
@@ -74048,6 +74129,16 @@
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
             ]
+          },
+          "herlin": {
+            "value": -2,
+            "note": "Propose de supprimer les APL après une libéralisation du logement.",
+            "measureIds": [
+              "herlin-fin-deux-euros-economies"
+            ],
+            "sourceIds": [
+              "herlin27-nd-mon-deprogramme"
+            ]
           }
         }
       },
@@ -87345,6 +87436,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-05",
+      "text": "Veille du 5 décembre depuis le journal du 4 décembre, avec recherche web en direct et ouverture des sources le jour même. Bruno Retailleau : deux mesures ajoutées (demande d’avancer la présidentielle aux 11 et 25 avril ; dissolution en mai et législatives en juin en cas d’élection) et calendrier de la révision constitutionnelle précisé avec une entrée de modification. Les recours et calendriers proposés ne changent ni les dates officielles ni l’agenda : Service Public maintient les 18 avril et 2 mai. Ses propos conditionnels sur David Lisnard ne constituent ni un retrait ni un ralliement ; aucune seconde déclaration ajoutée cette semaine. Juan Branco : précision documentaire de la surtaxe immobilière (coefficients et exclusions), historique conservé, sans taux ni date de changement de programme inventés. Philippe Herlin : une position de banque ajoutée sur les APL à partir de son programme ; sa position sur la dissuasion avancée est déjà renseignée. Rotation documentaire : Retailleau, Branco, Herlin, Clara Egger, Xavier Bertrand et Bernard Cazeneuve ; aucun changement relevé pour ces trois derniers dans les pages ouvertes. Le site Nous France est examiné en tenant compte de son ancien bandeau de congrès, sans en déduire une investiture nouvelle. Rotation de la banque : institutions, logement, défense, Europe et agriculture ; pas d’autre position nouvelle suffisamment établie dans le périmètre examiné. Revue de presse : Jean-Luc Mélenchon, Marine Le Pen, Raphaël Glucksmann, Fabien Roussel, Édouard Philippe, David Lisnard, Éric Zemmour et Marine Tondelier ; les déplacements annoncés et les commentaires de campagne ne deviennent pas des mesures. Le projet de coalition écologiste reste soumis au vote des adhérents. Repérage complémentaire : François Hollande, Jean-Noël Barrot, Thierry Breton, Élisabeth Borne, Jean Lassalle, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau et Manuel Valls ; pas de statut modifié sur les seuls résultats de recherche. Le retrait de Massard et la candidature d’Augustin Billetdoux signalés par des agrégateurs restent à documenter par des sources primaires ou de presse vérifiables. Parrainages : aucun nouveau relevé chiffré vérifiable ; la page de mobilisation de Branco donne un objectif de 500, pas un total de promesses, et les formulaires d’intérêt d’Egger ne sont pas des signatures validées. Sondages : liste de la Commission contrôlée, pas de nouvelle notice depuis les documents déjà examinés le 4 décembre ; aucun sondage ajouté. Aucune échéance ni événement de campagne ajouté. Limites : entretien LCI de Hollande inaccessible ; articles sur les meetings partiellement accessibles ; pas d’ajout fondé sur leurs parties inaccessibles. Cette passe poursuit la rotation hebdomadaire et ne constitue pas une transcription intégrale des programmes. Les anciennes sources non référencées sont conservées pour stabilité."
+    },
     {
       "date": "2026-12-04",
       "text": "Le questionnaire de test passe de 34 à 85 affirmations, soit 5 par thème (dont 1 question centrale). 51 affirmations déjà publiées dans la banque ont été transférées au test sans modification de leur énoncé ; leurs contextes, positions et références de sources sont conservés. La version du questionnaire est mise à jour."
