@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:04:20Z",
+  "updatedAt": "2026-12-06T20:08:28Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6431,6 +6431,100 @@
       "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-nous-verrons-mais-les-jeux-ne-sont-pas-faits-bruno-retailleau-nexclut-pas-de-se-ranger-derriere-david-lisnard-05-12-2026-7HYXFIIIWRFKFMY3ZXP27R2C2E.php",
       "date": "2026-12-05",
       "kind": "presse"
+    },
+    "publicsenat-2026-12-06-glucksmann-meeting": {
+      "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+      "kind": "presse",
+      "date": "2026-12-06"
+    },
+    "parisien-2026-12-06-glucksmann-meeting": {
+      "title": "« Capitalisme algorithmique », attaques contre Mélenchon, proportionnelle… Ce qu’il faut retenir du premier grand meeting de Raphaël Glucksmann",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/capitalisme-algorithmique-attaques-contre-melenchon-proportionnelle-ce-quil-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-06-12-2026-HCNICXIUERESTI2SLLJWJ7FA4U.php",
+      "kind": "presse",
+      "date": "2026-12-06"
+    },
+    "parisien-afp-2026-12-06-lepen-rome": {
+      "title": "Présidentielle 2027 : à Rome, Marine Le Pen plaide pour une « alliance » entre la France, l’Italie et l’Espagne pour réformer l’UE",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-a-rome-marine-le-pen-plaide-pour-une-alliance-entre-la-france-litalie-et-lespagne-pour-reformer-lue-06-12-2026-UXATTFYMVFDD3FI3JRYXSRY3CI.php",
+      "kind": "presse",
+      "date": "2026-12-06"
+    },
+    "zemmour-nd-priorites-officielles": {
+      "title": "Nos priorités pour les Français · Éric Zemmour",
+      "publisher": "Éric Zemmour",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "kind": "programme"
+    },
+    "roussel-nd-indexation-salaires-pensions": {
+      "title": "Indexation des salaires et des retraites sur l'inflation — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation",
+      "kind": "programme"
+    },
+    "roussel-nd-300000-places-superieur": {
+      "title": "Création de 300 000 places dans l’enseignement supérieur — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/5IjXcQscIoaGp08b3hJgRF/creation-de-300-000-places-dans-l-enseignement-superieur",
+      "kind": "programme"
+    },
+    "roussel-nd-doublement-industrie": {
+      "title": "Doublement de la production industrielle — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/4d34JHC5hVtVk7qm5rShwk/doublement-de-la-production-industrielle",
+      "kind": "programme"
+    },
+    "roussel-nd-audiovisuel-public": {
+      "title": "Défendre l'audiovisuel public : sanctuariser les budgets et l'indépendance des médias publics — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics",
+      "kind": "programme"
+    },
+    "roussel-nd-100000-personnels-sante": {
+      "title": "Recrutement de 100 000 personnels de santé — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/4GXIWJ1tKQath0yOFZVBtj/recrutement-de-100-000-personnels-de-sante",
+      "kind": "programme"
+    },
+    "roussel-nd-police-proximite": {
+      "title": "Rétablissement de la police de proximité — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite",
+      "kind": "programme"
+    },
+    "roussel-nd-vehicules-electriques": {
+      "title": "Production d'un million de véhicules électriques en France, accessibles à 100 euros par mois — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/5QZdgWF4QsPVbUoUlYAAls/production-d-un-million-de-vehicules-electriques-en-france-accessibles-a-100-euros-par-mois",
+      "kind": "programme"
+    },
+    "roussel-nd-electricite-2050": {
+      "title": "Doublement de la production d'électricité décarbonée d'ici 2050 — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "kind": "programme"
+    },
+    "roussel-nd-smic-2200-brut": {
+      "title": "SMIC à 2 200 € brut par mois — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+      "kind": "programme"
+    },
+    "roussel-nd-egalite-femmes-hommes": {
+      "title": "Égalité professionnelle femmes-hommes — Fabien Roussel",
+      "publisher": "Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes",
+      "kind": "programme"
+    },
+    "lemonde-2026-12-05-melenchon-havre": {
+      "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+      "kind": "presse",
+      "date": "2026-12-05"
     }
   },
   "candidates": [
@@ -19040,14 +19134,15 @@
           "id": "glucksmann-eco-heritages-fiches-de-paie",
           "themeKey": "eco",
           "subthemeKey": "eco-salaires",
-          "title": "Hausse du salaire net financée par une taxe sur les 1 % des plus gros héritages",
-          "detail": "Raphaël Glucksmann propose d'augmenter la rémunération nette des travailleurs grâce à une taxe sur « les 1 % des plus gros héritages », qui rapporterait selon lui 15 Md€ transférés sur les fiches de paie, selon Public Sénat (24 août 2026).",
+          "title": "Hausse du salaire net de 85 à 150 € pour les salariés sous 4 000 € nets mensuels",
+          "detail": "Propose un gain de 85 à 150 € pour les salariés gagnant moins de 4 000 € nets mensuels, selon Public Sénat le 6 décembre 2026. En août, il proposait une taxe sur les 1 % des plus gros héritages pour financer les fiches de paie.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-24",
-          "lastChanged": "2026-08-24",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
-            "publicsenat-2026-08-24-fiscalite-ecole-immigration-ce-que-pr"
+            "publicsenat-2026-08-24-fiscalite-ecole-immigration-ce-que-pr",
+            "publicsenat-2026-12-06-glucksmann-meeting"
           ],
           "history": [
             {
@@ -19055,6 +19150,16 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-08-24-fiscalite-ecole-immigration-ce-que-pr"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Hausse du salaire net financée par une taxe sur les 1 % des plus gros héritages — Raphaël Glucksmann propose d'augmenter la rémunération nette des travailleurs grâce à une taxe sur « les 1 % des plus gros héritages », qui rapporterait selon lui 15 Md€ transférés sur les fiches de paie, selon Public Sénat (24 août 2026).",
+              "after": "Hausse du salaire net de 85 à 150 € pour les salariés sous 4 000 € nets mensuels — Propose un gain de 85 à 150 € pour les salariés gagnant moins de 4 000 € nets mensuels, selon Public Sénat le 6 décembre 2026. En août, il proposait une taxe sur les 1 % des plus gros héritages pour financer les fiches de paie.",
+              "note": "Précision du gain et du périmètre annoncés au meeting ; aucun lien de financement supplémentaire déduit.",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-meeting"
               ]
             }
           ]
@@ -19381,7 +19486,8 @@
           "firstSeen": "2026-05-26",
           "lastChanged": "2026-05-26",
           "sourceIds": [
-            "lcp-2026-05-26-presidentielle-raphael-glucksmann-devoile-les"
+            "lcp-2026-05-26-presidentielle-raphael-glucksmann-devoile-les",
+            "parisien-2026-12-06-glucksmann-meeting"
           ],
           "history": [
             {
@@ -20251,6 +20357,122 @@
               "type": "ajout",
               "sourceIds": [
                 "frandroid-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-proportionnelle-legislatives",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Élection des députés à la proportionnelle",
+          "detail": "Propose la proportionnelle aux législatives avant une dissolution, en cas d’élection. Meeting du 6 décembre 2026 à Paris, selon Public Sénat et Le Parisien.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-meeting",
+            "parisien-2026-12-06-glucksmann-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-suppression-49-3",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression de l’article 49.3",
+          "detail": "Propose de supprimer l’article 49.3. Meeting du 6 décembre 2026 à Paris, selon Public Sénat.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-dissolution-apres-proportionnelle",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Dissolution après l’adoption de la proportionnelle",
+          "detail": "Propose de dissoudre l’Assemblée nationale après avoir fait voter la proportionnelle, s’il est élu. Meeting du 6 décembre 2026, selon Le Parisien.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "parisien-2026-12-06-glucksmann-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-2026-12-06-glucksmann-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-fin-loi-pluriannuelle-finances-locales",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Loi pluriannuelle des finances locales",
+          "detail": "Propose une loi pluriannuelle des finances locales. Meeting du 6 décembre 2026, selon Public Sénat.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ent-etat-urgence-industrielle",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Mise en œuvre d’un « état d’urgence industrielle »",
+          "detail": "Propose de proclamer un « état d’urgence industrielle ». Meeting du 6 décembre 2026, selon Le Parisien ; aucun dispositif juridique détaillé dans cet article.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "parisien-2026-12-06-glucksmann-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-2026-12-06-glucksmann-meeting"
               ]
             }
           ]
@@ -26058,6 +26280,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-04-debat-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eur-alliance-france-italie-espagne",
+          "themeKey": "eur",
+          "subthemeKey": "eur-institutions",
+          "title": "Alliance France–Italie–Espagne pour réformer l’Union européenne",
+          "detail": "Propose une alliance entre la France, l’Italie et l’Espagne pour une réforme politique de l’Union européenne. Discours à Rome le 6 décembre 2026, selon l’AFP ; aucun accord conclu entre les trois États n’est établi.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "parisien-afp-2026-12-06-lepen-rome"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-06-lepen-rome"
               ]
             }
           ]
@@ -50349,12 +50594,12 @@
           "id": "roussel-def-refus-hausse-36-md",
           "themeKey": "def",
           "subthemeKey": "def-budget",
-          "title": "Opposition à la hausse de 36 Md€ du budget de la défense d'ici 2030",
-          "detail": "Fabien Roussel s'oppose à l'augmentation de 36 Md€ du budget de la défense d'ici 2030. Formulé lors de l'université d'été du PCF, le 26 août 2026. Le Plan « Jeunesse 2027-2032 » prévoit de transférer 3,5 Md€ par an du budget de la défense vers l'école.",
+          "title": "Gel des budgets militaires",
+          "detail": "Propose de geler les budgets militaires. Cette page précise son opposition, déjà suivie, à la hausse des dépenses de défense. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-26",
-          "lastChanged": "2026-08-26",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
             "pcf-2026-08-26-universite-d-ete-2026-discours-de",
             "fabienroussel2027-2026-10-06-plan-jeunesse-2027-2032",
@@ -50367,6 +50612,16 @@
               "sourceIds": [
                 "pcf-2026-08-26-universite-d-ete-2026-discours-de",
                 "fabienroussel2027-2026-10-06-plan-jeunesse-2027-2032"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Opposition à la hausse de 36 Md€ du budget de la défense d'ici 2030 — Fabien Roussel s'oppose à l'augmentation de 36 Md€ du budget de la défense d'ici 2030. Formulé lors de l'université d'été du PCF, le 26 août 2026. Le Plan « Jeunesse 2027-2032 » prévoit de transférer 3,5 Md€ par an du budget de la défense vers l'école.",
+              "after": "Gel des budgets militaires — Propose de geler les budgets militaires. Cette page précise son opposition, déjà suivie, à la hausse des dépenses de défense. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Précision de la position budgétaire par le gel proposé au programme, sans création d’un doublon.",
+              "sourceIds": [
+                "roussel-nd-gel-budgets-militaires"
               ]
             }
           ]
@@ -50452,7 +50707,8 @@
           "firstSeen": "2026-08-26",
           "lastChanged": "2026-08-26",
           "sourceIds": [
-            "pcf-2026-08-26-universite-d-ete-2026-discours-de"
+            "pcf-2026-08-26-universite-d-ete-2026-discours-de",
+            "roussel-nd-indexation-salaires-pensions"
           ],
           "history": [
             {
@@ -50468,14 +50724,15 @@
           "id": "roussel-eco-egalite-salariale",
           "themeKey": "eco",
           "subthemeKey": "eco-salaires",
-          "title": "Égalité salariale entre femmes et hommes",
-          "detail": "Fabien Roussel propose l'égalité salariale entre les femmes et les hommes. Formulé lors de son discours à la Fête de l'Humanité 2026, sans mécanisme précisé.",
+          "title": "Égalité salariale femmes-hommes imposée aux entreprises en un an",
+          "detail": "Propose de contraindre les entreprises à assurer l’égalité salariale entre femmes et hommes en un an, l’État devant montrer l’exemple dans la fonction publique. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-09-15",
-          "lastChanged": "2026-09-15",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
-            "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+            "pcf-2026-09-15-fete-de-l-humanite-2026-discours",
+            "roussel-nd-egalite-femmes-hommes"
           ],
           "history": [
             {
@@ -50483,6 +50740,16 @@
               "type": "ajout",
               "sourceIds": [
                 "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Égalité salariale entre femmes et hommes — Fabien Roussel propose l'égalité salariale entre les femmes et les hommes. Formulé lors de son discours à la Fête de l'Humanité 2026, sans mécanisme précisé.",
+              "after": "Égalité salariale femmes-hommes imposée aux entreprises en un an — Propose de contraindre les entreprises à assurer l’égalité salariale entre femmes et hommes en un an, l’État devant montrer l’exemple dans la fonction publique. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Précision de la contrainte et du délai figurant au programme.",
+              "sourceIds": [
+                "roussel-nd-egalite-femmes-hommes"
               ]
             }
           ]
@@ -50596,15 +50863,16 @@
           "id": "roussel-eco-smic-1700",
           "themeKey": "eco",
           "subthemeKey": "eco-salaires",
-          "title": "SMIC porté à 1 700 € nets",
-          "detail": "Fabien Roussel propose de porter le salaire minimum à 1 700 € nets. Formulé lors de l'université d'été du PCF, le 26 août 2026. Les propositions du PCF sur le budget 2027 mentionnent un SMIC à 2 200 € bruts.",
+          "title": "SMIC porté à 2 200 € brut par mois",
+          "detail": "Propose un SMIC à 2 200 € brut mensuels sur son site de campagne. Le discours du 26 août évoquait 1 700 € nets ; le montant brut figurait déjà dans les propositions budgétaires du PCF de septembre. Aucune conversion brut/net n’est effectuée. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-26",
-          "lastChanged": "2026-08-26",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
             "pcf-2026-08-26-universite-d-ete-2026-discours-de",
-            "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee"
+            "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee",
+            "roussel-nd-smic-2200-brut"
           ],
           "history": [
             {
@@ -50613,6 +50881,16 @@
               "sourceIds": [
                 "pcf-2026-08-26-universite-d-ete-2026-discours-de",
                 "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "SMIC porté à 1 700 € nets — Fabien Roussel propose de porter le salaire minimum à 1 700 € nets. Formulé lors de l'université d'été du PCF, le 26 août 2026. Les propositions du PCF sur le budget 2027 mentionnent un SMIC à 2 200 € bruts.",
+              "after": "SMIC porté à 2 200 € brut par mois — Propose un SMIC à 2 200 € brut mensuels sur son site de campagne. Le discours du 26 août évoquait 1 700 € nets ; le montant brut figurait déjà dans les propositions budgétaires du PCF de septembre. Aucune conversion brut/net n’est effectuée. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Mise en cohérence du titre avec le montant brut du programme, déjà mentionné dans le détail ; aucun changement de montant net déduit.",
+              "sourceIds": [
+                "roussel-nd-smic-2200-brut"
               ]
             }
           ]
@@ -50644,14 +50922,15 @@
           "id": "roussel-ecol-doublement-electricite-decarbonee",
           "themeKey": "ecol",
           "subthemeKey": "ecol-climat",
-          "title": "Doublement de la production d'électricité décarbonée",
-          "detail": "Fabien Roussel propose de doubler la production d'électricité décarbonée, nucléaire et renouvelable. Formulé lors de son discours à la Fête de l'Humanité 2026.",
+          "title": "Doublement de la production d’électricité décarbonée d’ici 2050",
+          "detail": "Propose de doubler la production d’électricité stable et décarbonée d’ici 2050, en combinant renouvelables et nucléaire. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-09-15",
-          "lastChanged": "2026-09-15",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
-            "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+            "pcf-2026-09-15-fete-de-l-humanite-2026-discours",
+            "roussel-nd-electricite-2050"
           ],
           "history": [
             {
@@ -50659,6 +50938,16 @@
               "type": "ajout",
               "sourceIds": [
                 "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Doublement de la production d'électricité décarbonée — Fabien Roussel propose de doubler la production d'électricité décarbonée, nucléaire et renouvelable. Formulé lors de son discours à la Fête de l'Humanité 2026.",
+              "after": "Doublement de la production d’électricité décarbonée d’ici 2050 — Propose de doubler la production d’électricité stable et décarbonée d’ici 2050, en combinant renouvelables et nucléaire. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Précision de l’horizon figurant au programme.",
+              "sourceIds": [
+                "roussel-nd-electricite-2050"
               ]
             }
           ]
@@ -50692,14 +50981,15 @@
           "id": "roussel-ecol-nucleaire-et-renouvelables",
           "themeKey": "ecol",
           "subthemeKey": "ecol-nucleaire",
-          "title": "Développement conjoint du nucléaire et des renouvelables",
-          "detail": "Fabien Roussel propose de s'appuyer à la fois sur le nucléaire et sur les énergies renouvelables pour produire l'électricité. Formulé lors de son discours à la Fête de l'Humanité 2026.",
+          "title": "Développement du nucléaire et des renouvelables, avec 20 EPR2 et 12 petits réacteurs",
+          "detail": "Propose de développer conjointement nucléaire et renouvelables, avec 20 EPR2 et 12 petits réacteurs d’ici 2050. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-09-15",
-          "lastChanged": "2026-09-15",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
-            "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+            "pcf-2026-09-15-fete-de-l-humanite-2026-discours",
+            "roussel-nd-electricite-2050"
           ],
           "history": [
             {
@@ -50707,6 +50997,16 @@
               "type": "ajout",
               "sourceIds": [
                 "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Développement conjoint du nucléaire et des renouvelables — Fabien Roussel propose de s'appuyer à la fois sur le nucléaire et sur les énergies renouvelables pour produire l'électricité. Formulé lors de son discours à la Fête de l'Humanité 2026.",
+              "after": "Développement du nucléaire et des renouvelables, avec 20 EPR2 et 12 petits réacteurs — Propose de développer conjointement nucléaire et renouvelables, avec 20 EPR2 et 12 petits réacteurs d’ici 2050. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Précision des capacités et de l’horizon figurant au programme, sans abandon déduit des autres énergies.",
+              "sourceIds": [
+                "roussel-nd-electricite-2050"
               ]
             }
           ]
@@ -50807,15 +51107,16 @@
           "id": "roussel-ecol-voitures-electriques-10000",
           "themeKey": "ecol",
           "subthemeKey": "ecol-transports",
-          "title": "Un million de véhicules électriques à moins de 10 000 €",
-          "detail": "Fabien Roussel propose de vendre un million de véhicules électriques à moins de 10 000 € à l'achat, produits en France. Formulé lors de l'université d'été du PCF, le 26 août 2026.",
+          "title": "Un million de véhicules électriques à moins de 10 000 € ou 100 € par mois",
+          "detail": "Propose un million de véhicules électriques produits en France, à moins de 10 000 € à l’achat ou moins de 100 € par mois, pour les catégories populaires et moyennes. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-26",
-          "lastChanged": "2026-08-26",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
             "pcf-2026-08-26-universite-d-ete-2026-discours-de",
-            "infosyvelines-2026-10-13-roussel-poissy-stellantis"
+            "infosyvelines-2026-10-13-roussel-poissy-stellantis",
+            "roussel-nd-vehicules-electriques"
           ],
           "history": [
             {
@@ -50823,6 +51124,16 @@
               "type": "ajout",
               "sourceIds": [
                 "pcf-2026-08-26-universite-d-ete-2026-discours-de"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Un million de véhicules électriques à moins de 10 000 € — Fabien Roussel propose de vendre un million de véhicules électriques à moins de 10 000 € à l'achat, produits en France. Formulé lors de l'université d'été du PCF, le 26 août 2026.",
+              "after": "Un million de véhicules électriques à moins de 10 000 € ou 100 € par mois — Propose un million de véhicules électriques produits en France, à moins de 10 000 € à l’achat ou moins de 100 € par mois, pour les catégories populaires et moyennes. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Ajout de la modalité mensuelle figurant sur la page officielle ; aucune date de changement de programme supposée.",
+              "sourceIds": [
+                "roussel-nd-vehicules-electriques"
               ]
             }
           ]
@@ -52176,6 +52487,213 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-02-grand-oral-tourisme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-ret-indexation-inflation",
+          "themeKey": "ret",
+          "subthemeKey": "ret-pensions",
+          "title": "Indexation des pensions sur l’inflation",
+          "detail": "Propose d’augmenter les pensions au rythme des prix et s’oppose à leur gel. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-indexation-salaires-pensions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-indexation-salaires-pensions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-edu-300000-places-superieur",
+          "themeKey": "edu",
+          "subthemeKey": "edu-sup",
+          "title": "Création de 300 000 places dans l’enseignement supérieur public",
+          "detail": "Propose 300 000 places supplémentaires dans l’enseignement supérieur public. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-300000-places-superieur"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-300000-places-superieur"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-ent-doublement-production-industrielle",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Doublement de la production industrielle",
+          "detail": "Propose de doubler la production industrielle, avec un fonds public de 500 Md€ sur cinq ans alimenté par des prêts à taux zéro et la nationalisation de banques et d’industries stratégiques. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-doublement-industrie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-doublement-industrie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-ent-interdiction-delocalisations-aides",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Interdiction de délocaliser pour les entreprises aidées par l’État",
+          "detail": "Propose d’interdire les délocalisations aux entreprises recevant de l’argent public. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-doublement-industrie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-doublement-industrie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-inst-financement-audiovisuel-public",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Financement accru et durable de l’audiovisuel public",
+          "detail": "Propose un financement plus important de France Télévisions et Radio France, garanti dans la durée. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-audiovisuel-public"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-audiovisuel-public"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-inst-independance-journalistes-publics",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Indépendance des journalistes de l’audiovisuel public",
+          "detail": "Propose de garantir la liberté des journalistes face au pouvoir politique et aux intérêts privés. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-audiovisuel-public"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-audiovisuel-public"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-san-100000-emplois-hopital",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Création de 100 000 emplois à l’hôpital public",
+          "detail": "Propose un plan de développement de l’hôpital public comprenant 100 000 emplois. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-100000-personnels-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-100000-personnels-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-sec-retablissement-police-proximite",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Rétablissement de la police de proximité",
+          "detail": "Propose une police de proximité avec une direction dédiée et des effectifs associant jeunes recrues et agents expérimentés. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-police-proximite"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-police-proximite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-ecol-aides-vehicules-produits-france",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Aides automobiles réservées aux véhicules produits en France",
+          "detail": "Propose de réserver toutes les aides publiques de l’État aux véhicules produits en France. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "roussel-nd-vehicules-electriques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-vehicules-electriques"
               ]
             }
           ]
@@ -59381,14 +59899,15 @@
           "id": "zemmour-eco-baisse-fiscalite-carburants",
           "themeKey": "eco",
           "subthemeKey": "eco-prix",
-          "title": "Baisse de la fiscalité sur les carburants",
-          "detail": "Proposition portée par Sarah Knafo lors du lancement de campagne de Reconquête en septembre 2026 : abaisser la fiscalité sur les carburants, selon Boulevard Voltaire.",
+          "title": "Baisse de 40 centimes des taxes sur les carburants",
+          "detail": "Propose une baisse de 40 centimes des taxes sur les carburants. Page officielle non datée, consultée le 6 décembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-09-13",
-          "lastChanged": "2026-09-13",
+          "lastChanged": "2026-12-06",
           "sourceIds": [
-            "bvoltaire-2026-09-13-nous-sommes-en-train-de-manquer"
+            "bvoltaire-2026-09-13-nous-sommes-en-train-de-manquer",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -59396,6 +59915,16 @@
               "type": "ajout",
               "sourceIds": [
                 "bvoltaire-2026-09-13-nous-sommes-en-train-de-manquer"
+              ]
+            },
+            {
+              "date": "2026-12-06",
+              "type": "modification",
+              "before": "Baisse de la fiscalité sur les carburants — Proposition portée par Sarah Knafo lors du lancement de campagne de Reconquête en septembre 2026 : abaisser la fiscalité sur les carburants, selon Boulevard Voltaire.",
+              "after": "Baisse de 40 centimes des taxes sur les carburants — Propose une baisse de 40 centimes des taxes sur les carburants. Page officielle non datée, consultée le 6 décembre 2026.",
+              "note": "Précision chiffrée du programme officiel ; date de modification du programme non connue.",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
               ]
             }
           ]
@@ -59564,7 +60093,8 @@
           "firstSeen": "2026-10-07",
           "lastChanged": "2026-10-07",
           "sourceIds": [
-            "agra-2026-10-07-eric-zemmour-et-la-production"
+            "agra-2026-10-07-eric-zemmour-et-la-production",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -59660,7 +60190,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "budget2027-nd-140-milliards-d-economies-par-an"
+            "budget2027-nd-140-milliards-d-economies-par-an",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -59799,7 +60330,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "budget2027-nd-140-milliards-d-economies-par-an"
+            "budget2027-nd-140-milliards-d-economies-par-an",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -59943,7 +60475,8 @@
           "firstSeen": "2026-11-12",
           "lastChanged": "2026-11-12",
           "sourceIds": [
-            "publicsenat-2026-11-12-grand-oral-services-publics"
+            "publicsenat-2026-11-12-grand-oral-services-publics",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -60058,7 +60591,8 @@
           "firstSeen": "2026-11-12",
           "lastChanged": "2026-11-12",
           "sourceIds": [
-            "publicsenat-2026-11-12-grand-oral-services-publics"
+            "publicsenat-2026-11-12-grand-oral-services-publics",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -60081,7 +60615,8 @@
           "firstSeen": "2026-11-12",
           "lastChanged": "2026-11-12",
           "sourceIds": [
-            "publicsenat-2026-11-12-grand-oral-services-publics"
+            "publicsenat-2026-11-12-grand-oral-services-publics",
+            "zemmour-nd-priorites-officielles"
           ],
           "history": [
             {
@@ -60089,6 +60624,167 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-12-grand-oral-services-publics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-imm-arret-immigration-legale",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Arrêt de l’immigration légale",
+          "detail": "Propose d’arrêter l’immigration légale et illégale. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-sec-suppression-excuse-minorite",
+          "themeKey": "sec",
+          "subthemeKey": "sec-mineurs",
+          "title": "Suppression de l’excuse de minorité",
+          "detail": "Propose de supprimer l’excuse de minorité. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-sec-amendes-prelevees-salaires-aides",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Prélèvement des amendes sur les salaires et les aides sociales",
+          "detail": "Propose de prélever les amendes sur les salaires et les aides sociales. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-sec-100000-places-24-mois",
+          "themeKey": "sec",
+          "subthemeKey": "sec-prisons",
+          "title": "Construction de 100 000 places de prison en 24 mois",
+          "detail": "Propose de construire 100 000 places de prison en 24 mois. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-fis-suppression-csg-actifs",
+          "themeKey": "fis",
+          "subthemeKey": "fis-revenu",
+          "title": "Suppression de la CSG pour augmenter les revenus des actifs",
+          "detail": "Propose de supprimer la CSG, avec un objectif annoncé de hausse de 10 % des revenus des actifs. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-fis-fin-impot-fortune",
+          "themeKey": "fis",
+          "subthemeKey": "fis-patrimoine",
+          "title": "Suppression de l’impôt sur la fortune",
+          "detail": "Propose de mettre fin à « l’impôt sur la fortune », sans préciser ici le dispositif fiscal visé. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-edu-examens-chaque-cycle",
+          "themeKey": "edu",
+          "subthemeKey": "edu-examens",
+          "title": "Examens à chaque cycle scolaire",
+          "detail": "Propose des examens à chaque cycle scolaire. Page officielle non datée, consultée le 6 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "zemmour-nd-priorites-officielles"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "zemmour-nd-priorites-officielles"
               ]
             }
           ]
@@ -60443,6 +61139,16 @@
               "lafrancehumaniste-2026-08-28-big-bang-la-regle-republicaine",
               "lcp-2026-08-28-villepin-nouvelle-abolition-des-privileges",
               "lafrancehumaniste-nd-programme-economique-20-propositions"
+            ]
+          },
+          "zemmour": {
+            "value": 2,
+            "note": "Propose de supprimer la CSG pour augmenter les revenus des actifs.",
+            "measureIds": [
+              "zemmour-fis-suppression-csg-actifs"
+            ],
+            "sourceIds": [
+              "zemmour-nd-priorites-officielles"
             ]
           }
         },
@@ -62307,6 +63013,16 @@
             ],
             "sourceIds": [
               "lagazettefrance-2026-08-23-le-maire-manifeste-autre-france"
+            ]
+          },
+          "roussel": {
+            "value": 2,
+            "note": "Propose que les pensions augmentent au rythme des prix.",
+            "measureIds": [
+              "roussel-ret-indexation-inflation"
+            ],
+            "sourceIds": [
+              "roussel-nd-indexation-salaires-pensions"
             ]
           }
         },
@@ -65122,6 +65838,16 @@
             "sourceIds": [
               "edouardphilippe-2026-11-18-programme-justice"
             ]
+          },
+          "zemmour": {
+            "value": 2,
+            "note": "Propose de construire 100 000 places de prison en 24 mois.",
+            "measureIds": [
+              "zemmour-sec-100000-places-24-mois"
+            ],
+            "sourceIds": [
+              "zemmour-nd-priorites-officielles"
+            ]
           }
         },
         "core": false
@@ -65174,6 +65900,16 @@
             ],
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
+            ]
+          },
+          "roussel": {
+            "value": 2,
+            "note": "Propose de rétablir la police de proximité avec une direction dédiée.",
+            "measureIds": [
+              "roussel-sec-retablissement-police-proximite"
+            ],
+            "sourceIds": [
+              "roussel-nd-police-proximite"
             ]
           }
         },
@@ -66079,6 +66815,16 @@
             ],
             "sourceIds": [
               "equinoxe-nd-montesquieu-partage-pouvoir"
+            ]
+          },
+          "glucksmann": {
+            "value": 2,
+            "note": "Propose la proportionnelle aux élections législatives.",
+            "measureIds": [
+              "glucksmann-inst-proportionnelle-legislatives"
+            ],
+            "sourceIds": [
+              "publicsenat-2026-12-06-glucksmann-meeting"
             ]
           }
         }
@@ -72779,6 +73525,16 @@
             "sourceIds": [
               "la-convention-2026-07-15-lettre-aux-francais"
             ]
+          },
+          "glucksmann": {
+            "value": 2,
+            "note": "Propose de supprimer l’article 49.3.",
+            "measureIds": [
+              "glucksmann-inst-suppression-49-3"
+            ],
+            "sourceIds": [
+              "publicsenat-2026-12-06-glucksmann-meeting"
+            ]
           }
         }
       },
@@ -73095,6 +73851,16 @@
             ],
             "sourceIds": [
               "rassemblementnational-2025-10-23-contre-budget-2026"
+            ]
+          },
+          "roussel": {
+            "value": -2,
+            "note": "Propose un financement accru de France Télévisions et Radio France, garanti dans la durée.",
+            "measureIds": [
+              "roussel-inst-financement-audiovisuel-public"
+            ],
+            "sourceIds": [
+              "roussel-nd-audiovisuel-public"
             ]
           }
         }
@@ -85691,6 +86457,723 @@
           ]
         }
       ]
+    },
+    {
+      "id": "toluna-harris-2026-12-06-t1",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "sampleSize": 2103,
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "reportUrl": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf",
+      "population": "2 103 inscrits issus de 2 435 adultes représentatifs de la population française ; résultats parmi les certains d’aller voter exprimant un choix.",
+      "method": "Questionnaire en ligne sur le panel Toluna Harris Interactive ; quotas et redressements selon sexe, âge, catégorie socioprofessionnelle, région et comportement électoral antérieur. Notice datée du 6 décembre ; rapport de l’institut portant la date du 7 décembre mais déjà consultable le 6, publication confirmée par RTL le 6. Bases H1–H6 : 1 415, 1 414, 1 409, 1 402, 1 407 et 1 393 personnes. Les récapitulatifs mentionnent les inscrits ; les pages détaillées précisent ces bases de votants certains exprimés.",
+      "margin": "Entre ±1,4 et ±2,9 points selon le score (notice, pages 40 à 54).",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Gabriel Attal, Édouard Philippe et Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 9
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Gabriel Attal et Édouard Philippe, sans Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Édouard Philippe seul candidat du centre, avec Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Édouard Philippe seul candidat du centre, sans Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Gabriel Attal seul candidat du centre, avec Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h6",
+          "label": "Gabriel Attal seul candidat du centre, sans Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toluna-harris-2026-12-06-t2",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "sampleSize": 2103,
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "reportUrl": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026.pdf",
+      "population": "2 103 inscrits issus de 2 435 adultes représentatifs de la population française ; résultats parmi les certains d’aller voter exprimant un choix.",
+      "method": "Questionnaire en ligne sur le panel Toluna Harris Interactive ; quotas et redressements selon sexe, âge, catégorie socioprofessionnelle, région et comportement électoral antérieur. Notice datée du 6 décembre ; rapport de l’institut portant la date du 7 décembre mais déjà consultable le 6, publication confirmée par RTL le 6. Bases : 1 175 personnes pour Le Pen–Mélenchon ; 1 169 pour Le Pen–Lisnard. Les résultats sont des intentions de vote, pas des prévisions.",
+      "margin": "±2,9 points pour Le Pen–Mélenchon ; ±3,1 points pour Le Pen–Lisnard (notice, pages 60 et 63).",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Marine Le Pen contre Jean-Luc Mélenchon",
+          "results": [
+            {
+              "candidateId": "lepen",
+              "value": 69
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 31
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Marine Le Pen contre David Lisnard",
+          "results": [
+            {
+              "candidateId": "lepen",
+              "value": 50
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipsos-bva-enef-2026-12-06-t1",
+      "institute": "Ipsos bva-CESI École d’ingénieurs",
+      "sponsors": [
+        "CEVIPOF",
+        "Fondation Jean-Jaurès",
+        "Le Monde",
+        "Institut Montaigne"
+      ],
+      "fieldworkStart": "2026-11-26",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "sampleSize": 12490,
+      "population": "12 490 inscrits sur les listes électorales, représentatifs de la population française âgée de 18 ans et plus ; résultats parmi les certains d’aller voter exprimant un choix.",
+      "method": "Enquête électorale française, vague 4 : Access Panel Online d’Ipsos, interrogé par Internet ; quotas selon sexe, âge, profession, région et catégorie d’agglomération. Bases H1–H5 : 9 376, 9 265, 9 247, 9 165 et 9 102 personnes. Résultats nationaux du récapitulatif page 27 et pages détaillées, sans les ventilations ni les rappels de septembre. Publication du 6 décembre confirmée par le CEVIPOF ; aucune notice correspondante repérée dans la liste de la Commission consultée ce jour, à compléter après publication.",
+      "margin": "Marges par résultat dans le rapport : de ±0,1 à ±0,9 point pour H1–H3 ; jusqu’à ±1 point pour H4–H5 (pages 28, 32, 36, 40 et 44 du rapport CEVIPOF).",
+      "reportUrl": "https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/ENEF2026vague4_CEVIPOF_FJJ_LeMonde_IM_IpsosBvaCESI_dec26.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            },
+            {
+              "candidateId": "riner",
+              "value": 1.5
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 13.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 29.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Édouard Philippe et David Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Gabriel Attal et David Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Édouard Philippe et Bruno Retailleau",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "riner",
+              "value": 2.5
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 12
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 7
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Gabriel Attal et Bruno Retailleau",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "riner",
+              "value": 3
+            },
+            {
+              "candidateId": "villepin",
+              "value": 4
+            },
+            {
+              "candidateId": "attal",
+              "value": 7.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 9
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -87433,9 +88916,26 @@
       "sourceIds": [
         "lemonde-2026-12-04-debat-ia"
       ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-05",
+      "date": "2026-12-05",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Au meeting du Havre du 5 décembre, appelle ses partisans à élargir sa base électorale.",
+      "quote": "« Je vous appelle à entrer en état d’alerte électorale. »",
+      "sourceIds": [
+        "lemonde-2026-12-05-melenchon-havre"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-06",
+      "text": "Veille du 6 décembre depuis le journal du 5 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 22 ajouts (Raphaël Glucksmann : 5 ; Marine Le Pen : 1 ; Éric Zemmour : 7 ; Fabien Roussel : 9), 8 précisions documentées et aucune suppression ni mesure abandonnée. Glucksmann : proportionnelle, suppression du 49.3, dissolution après la proportionnelle, loi pluriannuelle des finances locales et état d’urgence industrielle ; gain salarial et bénéficiaires précisés. Le financement déjà sourcé est conservé sans lui attribuer de nouveau mécanisme. Le Pen : alliance souhaitée avec l’Italie et l’Espagne pour réformer l’UE, sans accord interétatique conclu déduit. Zemmour : rattrapage des priorités officielles en immigration, fiscalité, sécurité et examens scolaires ; baisse des taxes sur les carburants précisée à 40 centimes. La formule « impôt sur la fortune » n’est pas transformée en suppression explicite de l’IFI. Roussel : rattrapage du programme officiel en pensions, université, industrie, audiovisuel public, hôpital, police de proximité et aides automobiles ; précisions sur le SMIC brut, l’égalité salariale en un an, l’électricité en 2050, les réacteurs, les véhicules électriques et le gel des budgets militaires. Le montant de 2 200 € brut était déjà mentionné dans le détail historique : aucune hausse nette ni conversion brut/net déduite. Le fonds industriel de 500 Md€ n’est pas additionné au plan climatique déjà suivi. Les pages de programme non datées prennent le 6 décembre comme première observation, sans date de mise en ligne supposée. Identifiants, sources et historiques publiés conservés. Questionnaire : 7 positions ajoutées ; aucun énoncé modifié. Rotation de la banque : institutions, économie et pouvoir d’achat, fiscalité, retraites, sécurité, santé, éducation et entreprises ; aucune position déduite d’une étiquette ou d’une formule générale. Sondages : deux enquêtes publiées le 6 décembre, dans trois objets : Toluna Harris Interactive pour M6–RTL–L’Express (six hypothèses de premier tour, deux duels de second tour, notice 10414) et Ipsos bva-CESI/ENEF vague 4 (cinq hypothèses de premier tour). Bases, marges et scénarios conservés distincts. La notice Harris du 6 et RTL confirment la publication du jour ; le rapport Harris déjà accessible porte la date du 7 décembre, différence signalée dans la méthode. Le rapport ENEF est téléchargé chez le CEVIPOF après un refus de téléchargement direct chez Ipsos ; sa notice n’est pas encore repérée, à compléter. Notices 10412 YouGov et 10413 CSA examinées : popularité et pression des proches, sans intention de vote présidentielle à ajouter. Vie de la campagne : une déclaration de Jean-Luc Mélenchon au Havre le 5 décembre ajoutée, première de la semaine ; aucune deuxième déclaration hebdomadaire pour Glucksmann, Le Pen, Roussel, Attal, Philippe, Retailleau ou Tondelier. Aucun statut modifié. La coalition Écologistes–LFI reste soumise au vote des adhérents du 10 au 13 décembre ; les soutiens de personnes non candidates ne deviennent pas des retraits de candidats. Rotation documentaire complémentaire : Delphine Batho (priorités et réaction du 1er décembre), Teddy Riner (site de campagne), Dominique de Villepin (présentation de Projet France 2027), Florian Philippot (page du projet) et Erwan Rohou (site du MEI). Aucun changement relevé pour ces candidats dans les pages exploitables examinées ; cette passe ne constitue pas une transcription intégrale de leurs programmes. Repérage complémentaire de presse : Gabriel Attal, Édouard Philippe, David Lisnard, Bruno Retailleau, Marine Tondelier, Natacha Polony et Gilles Platret ; pas d’ajout fondé sur les seuls résultats de recherche. Parrainages : aucun nouveau total chiffré vérifiable dans ce périmètre ; soutiens, objectifs et appels aux élus ne sont pas des promesses chiffrées ni des parrainages validés. Agenda : calendrier Service Public contrôlé, dates des 18 avril et 2 mai maintenues ; aucune échéance officielle ni débat daté ajouté. Limites : TF1 Info et Conseil constitutionnel inaccessibles à la navigation ; lecture détaillée du projet MEI en échec après l’ouverture initiale. Aucun ajout fondé sur ces accès en échec ou sur un agrégateur. Les autres candidats et développements restent dans la rotation ; les sources historiques non référencées sont conservées pour stabilité."
+    },
     {
       "date": "2026-12-05",
       "text": "Veille du 5 décembre depuis le journal du 4 décembre, avec recherche web en direct et ouverture des sources le jour même. Bruno Retailleau : deux mesures ajoutées (demande d’avancer la présidentielle aux 11 et 25 avril ; dissolution en mai et législatives en juin en cas d’élection) et calendrier de la révision constitutionnelle précisé avec une entrée de modification. Les recours et calendriers proposés ne changent ni les dates officielles ni l’agenda : Service Public maintient les 18 avril et 2 mai. Ses propos conditionnels sur David Lisnard ne constituent ni un retrait ni un ralliement ; aucune seconde déclaration ajoutée cette semaine. Juan Branco : précision documentaire de la surtaxe immobilière (coefficients et exclusions), historique conservé, sans taux ni date de changement de programme inventés. Philippe Herlin : une position de banque ajoutée sur les APL à partir de son programme ; sa position sur la dissuasion avancée est déjà renseignée. Rotation documentaire : Retailleau, Branco, Herlin, Clara Egger, Xavier Bertrand et Bernard Cazeneuve ; aucun changement relevé pour ces trois derniers dans les pages ouvertes. Le site Nous France est examiné en tenant compte de son ancien bandeau de congrès, sans en déduire une investiture nouvelle. Rotation de la banque : institutions, logement, défense, Europe et agriculture ; pas d’autre position nouvelle suffisamment établie dans le périmètre examiné. Revue de presse : Jean-Luc Mélenchon, Marine Le Pen, Raphaël Glucksmann, Fabien Roussel, Édouard Philippe, David Lisnard, Éric Zemmour et Marine Tondelier ; les déplacements annoncés et les commentaires de campagne ne deviennent pas des mesures. Le projet de coalition écologiste reste soumis au vote des adhérents. Repérage complémentaire : François Hollande, Jean-Noël Barrot, Thierry Breton, Élisabeth Borne, Jean Lassalle, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau et Manuel Valls ; pas de statut modifié sur les seuls résultats de recherche. Le retrait de Massard et la candidature d’Augustin Billetdoux signalés par des agrégateurs restent à documenter par des sources primaires ou de presse vérifiables. Parrainages : aucun nouveau relevé chiffré vérifiable ; la page de mobilisation de Branco donne un objectif de 500, pas un total de promesses, et les formulaires d’intérêt d’Egger ne sont pas des signatures validées. Sondages : liste de la Commission contrôlée, pas de nouvelle notice depuis les documents déjà examinés le 4 décembre ; aucun sondage ajouté. Aucune échéance ni événement de campagne ajouté. Limites : entretien LCI de Hollande inaccessible ; articles sur les meetings partiellement accessibles ; pas d’ajout fondé sur leurs parties inaccessibles. Cette passe poursuit la rotation hebdomadaire et ne constitue pas une transcription intégrale des programmes. Les anciennes sources non référencées sont conservées pour stabilité."
