@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:08:28Z",
+  "updatedAt": "2026-12-07T20:06:34Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6525,6 +6525,32 @@
       "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
       "kind": "presse",
       "date": "2026-12-05"
+    },
+    "publicsenat-2026-12-07-grand-oral-liberte-informer": {
+      "title": "Présidentielle 2027 : ce qu’il faut retenir du grand oral des candidats sur la liberté d’informer",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+      "date": "2026-12-07",
+      "kind": "presse"
+    },
+    "becht-nd-projet-france-partie-8": {
+      "title": "Partie 8 Un nouveau modèle d’organisation de la République et des Libertés",
+      "publisher": "Campagne d’Olivier Becht",
+      "url": "https://becht2027.fr/chapitre/partie-8/",
+      "kind": "programme"
+    },
+    "grand-oral-jeunesse-report-2027-01-15": {
+      "title": "Post de Le Grand Oral de La Jeunesse",
+      "publisher": "Le Grand Oral de La Jeunesse",
+      "url": "https://fr.linkedin.com/posts/le-grand-oral-de-la-jeunesse_grandoraldelajeunesse-pr%C3%A9sidentielle2027-activity-7534570740260491264-445_",
+      "kind": "reseau-social"
+    },
+    "lcp-2026-12-07-candidats-presse-presidentielle": {
+      "title": "Événements - Présidentielle 2027, les candidats face aux journalistes de la presse présidentielle - 07/12/2026",
+      "publisher": "LCP - Assemblée nationale",
+      "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
+      "date": "2026-12-07",
+      "kind": "officiel"
     }
   },
   "candidates": [
@@ -10046,6 +10072,75 @@
               ]
             }
           ]
+        },
+        {
+          "id": "attal-inst-interview-presidentielle-14-juillet",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Rétablissement de l’interview présidentielle du 14 juillet",
+          "detail": "Propose de rétablir ce rendez-vous.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-inst-conferences-presse-regulieres",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conférences de presse présidentielles régulières",
+          "detail": "Prévoit des échanges contradictoires avec les journalistes.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-education-medias-fondamentale",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Éducation aux médias comme enseignement fondamental",
+          "detail": "Propose de renforcer cet enseignement.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -11595,6 +11690,144 @@
               "type": "ajout",
               "sourceIds": [
                 "becht2027-2026-11-24-cop31-projet-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-inst-ric-deux-pourcent",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum d’initiative citoyenne à partir de 2 % des électeurs",
+          "detail": "Pétition recueillie en six mois sur le domaine de l’article 34 ; contrôle des droits fondamentaux par le Conseil constitutionnel. Deux sujets annuels, débat de six mois et adoption à la majorité avec au moins 50 % de participation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "becht-nd-projet-france-partie-8"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-projet-france-partie-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-inst-vote-blanc-annulation",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Annulation du scrutin si le vote blanc atteint 50 %",
+          "detail": "Nouvelle élection dans les trois mois ; maintien du sortant entre-temps.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "becht-nd-projet-france-partie-8"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-projet-france-partie-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-inst-agence-verification-information",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Agence indépendante de vérification de l’information",
+          "detail": "Saisine citoyenne ou médiatique ; financement par un euro annuel par abonné téléphonique ou internet et contrôle citoyen tiré au sort.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "becht-nd-projet-france-partie-8"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-projet-france-partie-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-fin-commission-controle-citoyens",
+          "themeKey": "fin",
+          "subthemeKey": "fin-economies",
+          "title": "Commission de contrôle citoyen de la gestion publique",
+          "detail": "Cinquante citoyens tirés au sort pour deux ans évalueraient dépenses et engagements avec la Cour des comptes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "becht-nd-projet-france-partie-8"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-projet-france-partie-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-fin-hauts-fonctionnaires-terrain-cinq-ans",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Cinq ans sur le terrain pour les hauts fonctionnaires",
+          "detail": "Avant les grands corps ou l’administration centrale, passage en services déconcentrés ou collectivités.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "becht-nd-projet-france-partie-8"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-projet-france-partie-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-inst-publication-factures-publiques",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Publication des factures publiques en ligne",
+          "detail": "Prévoit leur mise en ligne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "becht-nd-projet-france-partie-8"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-projet-france-partie-8"
               ]
             }
           ]
@@ -20476,6 +20709,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "glucksmann-inst-conferences-presse-regulieres",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conférences de presse régulières à l’Élysée",
+          "detail": "Propose de rétablir ces échanges.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://glucks2027.fr/"
@@ -26063,7 +26319,8 @@
           "firstSeen": "2026-11-28",
           "lastChanged": "2026-11-28",
           "sourceIds": [
-            "lemonde-2026-11-27-lepen-secret-instruction"
+            "lemonde-2026-11-27-lepen-secret-instruction",
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
           ],
           "history": [
             {
@@ -37905,6 +38162,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "melenchon-inst-conseil-deontologie-medias",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conseil de déontologie des médias doté de pouvoirs",
+          "detail": "Propose sa création.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-inst-conferences-elysee-createurs-contenu",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conférences de presse élyséennes ouvertes aux créateurs de contenu",
+          "detail": "Prévoit leur accès.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -41822,6 +42125,52 @@
               "type": "ajout",
               "sourceIds": [
                 "edouardphilippe-2026-11-18-programme-ia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-inst-conferences-presse-regulieres",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conférences de presse régulières à l’Élysée",
+          "detail": "Soutient leur retour.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-inst-maintien-audiovisuel-public",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Maintien d’un service public de l’information",
+          "detail": "S’oppose à sa suppression.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
               ]
             }
           ]
@@ -59762,6 +60111,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "villepin-inst-bureau-presse-proche-elysee",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Bureau de la presse présidentielle rapproché de l’Élysée",
+          "detail": "Propose de le rapprocher géographiquement.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-inst-conferences-presse-recurrentes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conférences de presse présidentielles plus fréquentes",
+          "detail": "Propose de les rendre plus récurrentes.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://lafrancehumaniste.fr/",
@@ -60785,6 +61180,98 @@
               "type": "ajout",
               "sourceIds": [
                 "zemmour-nd-priorites-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-inst-privatisation-audiovisuel-public",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Privatisation totale de l’audiovisuel public",
+          "detail": "Propose sa privatisation.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-inst-suppression-arcom",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Suppression de l’Arcom",
+          "detail": "Propose de supprimer le régulateur.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-inst-suppression-regles-temps-parole",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Suppression des règles de répartition des temps de parole",
+          "detail": "Propose leur suppression.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-inst-acces-influenceurs-elysee",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Accès des influenceurs à l’Élysée",
+          "detail": "Prévoit les mêmes droits d’accès que pour les journalistes.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-informer"
               ]
             }
           ]
@@ -66741,6 +67228,16 @@
             ],
             "sourceIds": [
               "odanie2027-nd-le-manifeste-illustre"
+            ]
+          },
+          "becht": {
+            "value": 2,
+            "note": "Pétition de 2 % du corps électoral ; contrôle constitutionnel.",
+            "measureIds": [
+              "becht-inst-ric-deux-pourcent"
+            ],
+            "sourceIds": [
+              "becht-nd-projet-france-partie-8"
             ]
           }
         }
@@ -73861,6 +74358,16 @@
             ],
             "sourceIds": [
               "roussel-nd-audiovisuel-public"
+            ]
+          },
+          "zemmour": {
+            "value": 2,
+            "note": "Défend une privatisation totale.",
+            "measureIds": [
+              "zemmour-inst-privatisation-audiovisuel-public"
+            ],
+            "sourceIds": [
+              "publicsenat-2026-12-07-grand-oral-liberte-informer"
             ]
           }
         }
@@ -86886,7 +87393,7 @@
       "publishedAt": "2026-12-06",
       "sampleSize": 12490,
       "population": "12 490 inscrits sur les listes électorales, représentatifs de la population française âgée de 18 ans et plus ; résultats parmi les certains d’aller voter exprimant un choix.",
-      "method": "Enquête électorale française, vague 4 : Access Panel Online d’Ipsos, interrogé par Internet ; quotas selon sexe, âge, profession, région et catégorie d’agglomération. Bases H1–H5 : 9 376, 9 265, 9 247, 9 165 et 9 102 personnes. Résultats nationaux du récapitulatif page 27 et pages détaillées, sans les ventilations ni les rappels de septembre. Publication du 6 décembre confirmée par le CEVIPOF ; aucune notice correspondante repérée dans la liste de la Commission consultée ce jour, à compléter après publication.",
+      "method": "Enquête électorale française, vague 4 : Access Panel Online d’Ipsos, interrogé par Internet ; quotas selon sexe, âge, profession, région et catégorie d’agglomération. Bases H1–H5 : 9 376, 9 265, 9 247, 9 165 et 9 102 personnes. Résultats nationaux du récapitulatif page 27 et pages détaillées, sans les ventilations ni les rappels de septembre. Publication du 6 décembre confirmée par le CEVIPOF ; notice technique 10415 de la Commission des sondages ouverte le 7 décembre, confirmant le terrain, les bases et la diffusion du 6 décembre à 18 h.",
       "margin": "Marges par résultat dans le rapport : de ±0,1 à ±0,9 point pour H1–H3 ; jusqu’à ±1 point pour H4–H5 (pages 28, 32, 36, 40 et 44 du rapport CEVIPOF).",
       "reportUrl": "https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/ENEF2026vague4_CEVIPOF_FJJ_LeMonde_IM_IpsosBvaCESI_dec26.pdf",
       "round": 1,
@@ -87173,7 +87680,8 @@
             }
           ]
         }
-      ]
+      ],
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
     }
   ],
   "agenda": [
@@ -87303,12 +87811,23 @@
     },
     {
       "id": "grand-oral-jeunesse-2026-12-07",
-      "date": "2026-12-07",
+      "date": "2027-01-15",
       "title": "Grand Oral de la Jeunesse",
-      "description": "Débat annoncé à 19 h à la Cité des sciences et de l’industrie, en direct sur LCP et Public Sénat. Huit candidats sont attendus selon le communiqué des organisateurs.",
+      "description": "Initialement annoncé le 7 décembre 2026, le débat est reporté par l’organisateur au vendredi 15 janvier 2027 à 19 h, à la Cité des sciences et de l’industrie. Les billets du 7 décembre restent valables. La liste des participants au rendez-vous reporté n’est pas confirmée dans cette annonce.",
       "kind": "debat",
       "sourceIds": [
-        "lcp-2026-11-17-grand-oral-jeunesse"
+        "lcp-2026-11-17-grand-oral-jeunesse",
+        "grand-oral-jeunesse-report-2027-01-15"
+      ]
+    },
+    {
+      "id": "grand-oral-presse-presidentielle-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Grand oral des candidats sur la liberté d’informer",
+      "description": "Échanges organisés par l’Association de la presse présidentielle, retransmis sur LCP et Public Sénat à partir de 9 h 30 : Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon.",
+      "kind": "debat",
+      "sourceIds": [
+        "lcp-2026-12-07-candidats-presse-presidentielle"
       ]
     }
   ],
@@ -88932,6 +89451,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-07",
+      "text": "Veille du 7 décembre depuis le journal du 6 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 20 ajouts (Gabriel Attal : 3 ; Raphaël Glucksmann : 1 ; Édouard Philippe : 2 ; Dominique de Villepin : 2 ; Éric Zemmour : 4 ; Jean-Luc Mélenchon : 2 ; Olivier Becht : 6), aucune mesure supprimée ni abandonnée et aucun texte historique réécrit. Le grand oral de l’Association de la presse présidentielle est dépouillé pour ses huit participants ; les propositions sont attribuées au compte rendu de Public Sénat. Une source de confirmation est ajoutée à la mesure existante de Marine Le Pen sur le secret de l’instruction. Le complément Becht porte sur le chapitre institutionnel du Projet France, page non datée observée aujourd’hui ; il ne suppose pas une publication ou un changement de position daté du jour. Questionnaire : une position du test et une de la banque ajoutées ; aucun énoncé ni version modifié. Rotation de la banque : institutions, agriculture, immigration et politique étrangère, avec examen des mesures disponibles ; les orientations générales ne deviennent pas des positions précises. Agenda : report du Grand Oral de la jeunesse au 15 janvier 2027 à 19 h, confirmé par le compte LinkedIn de l’organisateur, dont la date de publication exacte n’est pas déduite de l’indication relative. L’identifiant publié est conservé malgré son suffixe portant l’ancienne date ; la liste des invités n’est pas présentée comme confirmée pour janvier. Le grand oral APP du 7 décembre est ajouté. L’appel à un débat le 12 janvier entre Attal, Philippe, Retailleau et Lisnard ne devient pas un rendez-vous confirmé ni une alliance : la réponse de Lisnard reste réservée. Les dates officielles des 18 avril et 2 mai sont contrôlées sur Service Public et maintenues. Sondages : notice Ipsos 10415 ajoutée à l’enquête ENEF du 6 décembre déjà enregistrée, sans nouvelle enquête ni modification des scores. Notices 10416 et 10417 examinées : rapports entre présidence et presse, et alimentation ; aucune nouvelle intention de vote à ajouter. Rotation documentaire complémentaire : Nathalie Arthaud, François Asselineau, Anasse Kazib, Selma Labib, Nicolas Dupont-Aignan et Emmanuel Dubuisson ; sites officiels, documents de campagne et dossier agricole consultés. Aucun changement relevé pour eux dans les pages examinées ; le programme 2022 de Kazib n’est pas traité comme un nouveau programme 2027, la représentation de Labib au congrès RESF ne devient pas une présence personnelle. Revue complémentaire des parrainages : article RTL du 26 novembre, notamment Jean Lassalle, Natacha Polony, Teddy Riner et Francis Lalanne. Aucun relevé ajouté : objectifs, soutiens et élus rencontrés ne sont pas des promesses chiffrées ; les chiffres historiques sans jour d’annonce explicite restent à documenter. Aucun statut ni fait de campagne ajouté. Repérage complémentaire pour Mélody Delmur, Sylvain Durif et Francis Lalanne, sans ajout fondé sur les seuls résultats de recherche. Limites : communiqué LCP sur la jeunesse et page du Conseil constitutionnel inaccessibles ; confirmation du report obtenue chez l’organisateur. Cette passe poursuit la rotation hebdomadaire, sans transcription intégrale de tous les programmes. Les sources historiques non référencées sont conservées pour stabilité."
+    },
     {
       "date": "2026-12-06",
       "text": "Veille du 6 décembre depuis le journal du 5 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 22 ajouts (Raphaël Glucksmann : 5 ; Marine Le Pen : 1 ; Éric Zemmour : 7 ; Fabien Roussel : 9), 8 précisions documentées et aucune suppression ni mesure abandonnée. Glucksmann : proportionnelle, suppression du 49.3, dissolution après la proportionnelle, loi pluriannuelle des finances locales et état d’urgence industrielle ; gain salarial et bénéficiaires précisés. Le financement déjà sourcé est conservé sans lui attribuer de nouveau mécanisme. Le Pen : alliance souhaitée avec l’Italie et l’Espagne pour réformer l’UE, sans accord interétatique conclu déduit. Zemmour : rattrapage des priorités officielles en immigration, fiscalité, sécurité et examens scolaires ; baisse des taxes sur les carburants précisée à 40 centimes. La formule « impôt sur la fortune » n’est pas transformée en suppression explicite de l’IFI. Roussel : rattrapage du programme officiel en pensions, université, industrie, audiovisuel public, hôpital, police de proximité et aides automobiles ; précisions sur le SMIC brut, l’égalité salariale en un an, l’électricité en 2050, les réacteurs, les véhicules électriques et le gel des budgets militaires. Le montant de 2 200 € brut était déjà mentionné dans le détail historique : aucune hausse nette ni conversion brut/net déduite. Le fonds industriel de 500 Md€ n’est pas additionné au plan climatique déjà suivi. Les pages de programme non datées prennent le 6 décembre comme première observation, sans date de mise en ligne supposée. Identifiants, sources et historiques publiés conservés. Questionnaire : 7 positions ajoutées ; aucun énoncé modifié. Rotation de la banque : institutions, économie et pouvoir d’achat, fiscalité, retraites, sécurité, santé, éducation et entreprises ; aucune position déduite d’une étiquette ou d’une formule générale. Sondages : deux enquêtes publiées le 6 décembre, dans trois objets : Toluna Harris Interactive pour M6–RTL–L’Express (six hypothèses de premier tour, deux duels de second tour, notice 10414) et Ipsos bva-CESI/ENEF vague 4 (cinq hypothèses de premier tour). Bases, marges et scénarios conservés distincts. La notice Harris du 6 et RTL confirment la publication du jour ; le rapport Harris déjà accessible porte la date du 7 décembre, différence signalée dans la méthode. Le rapport ENEF est téléchargé chez le CEVIPOF après un refus de téléchargement direct chez Ipsos ; sa notice n’est pas encore repérée, à compléter. Notices 10412 YouGov et 10413 CSA examinées : popularité et pression des proches, sans intention de vote présidentielle à ajouter. Vie de la campagne : une déclaration de Jean-Luc Mélenchon au Havre le 5 décembre ajoutée, première de la semaine ; aucune deuxième déclaration hebdomadaire pour Glucksmann, Le Pen, Roussel, Attal, Philippe, Retailleau ou Tondelier. Aucun statut modifié. La coalition Écologistes–LFI reste soumise au vote des adhérents du 10 au 13 décembre ; les soutiens de personnes non candidates ne deviennent pas des retraits de candidats. Rotation documentaire complémentaire : Delphine Batho (priorités et réaction du 1er décembre), Teddy Riner (site de campagne), Dominique de Villepin (présentation de Projet France 2027), Florian Philippot (page du projet) et Erwan Rohou (site du MEI). Aucun changement relevé pour ces candidats dans les pages exploitables examinées ; cette passe ne constitue pas une transcription intégrale de leurs programmes. Repérage complémentaire de presse : Gabriel Attal, Édouard Philippe, David Lisnard, Bruno Retailleau, Marine Tondelier, Natacha Polony et Gilles Platret ; pas d’ajout fondé sur les seuls résultats de recherche. Parrainages : aucun nouveau total chiffré vérifiable dans ce périmètre ; soutiens, objectifs et appels aux élus ne sont pas des promesses chiffrées ni des parrainages validés. Agenda : calendrier Service Public contrôlé, dates des 18 avril et 2 mai maintenues ; aucune échéance officielle ni débat daté ajouté. Limites : TF1 Info et Conseil constitutionnel inaccessibles à la navigation ; lecture détaillée du projet MEI en échec après l’ouverture initiale. Aucun ajout fondé sur ces accès en échec ou sur un agrégateur. Les autres candidats et développements restent dans la rotation ; les sources historiques non référencées sont conservées pour stabilité."
