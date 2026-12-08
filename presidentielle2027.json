@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:06:34Z",
+  "updatedAt": "2026-12-08T20:06:57Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6551,6 +6551,45 @@
       "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
       "date": "2026-12-07",
       "kind": "officiel"
+    },
+    "roussel-nd-accueil-grand-oral-batiment": {
+      "title": "Fabien Roussel 2027",
+      "publisher": "Site de campagne de Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/",
+      "kind": "programme"
+    },
+    "roussel-nd-actualites-campagne": {
+      "title": "Les actualités de la campagne – Fabien Roussel 2027",
+      "publisher": "Site de campagne de Fabien Roussel",
+      "url": "https://www.fabienroussel2027.fr/posts",
+      "kind": "programme"
+    },
+    "equinoxe-nd-souverainete-production": {
+      "title": "Souveraineté industrielle : notre production - Parti Équinoxe",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+      "kind": "programme"
+    },
+    "fnaim-2026-11-02-programme-immo2026": {
+      "title": "Présidentielle 2027, le logement au cœur des débats, « IMMO — Le Congrès Immobilier FNAIM 2026 » dévoile son programme, à un mois de l’événement",
+      "publisher": "FNAIM",
+      "url": "https://www.fnaim.fr/cms_viewFile.php?idtf=6996&path=cc/6996_578_CP-FNAIM_programme-IMMO-2026_Vokk.pdf",
+      "kind": "officiel",
+      "date": "2026-11-02"
+    },
+    "leparisien-afp-2026-12-08-lepen-banques": {
+      "title": "Présidentielle 2027 : Marine Le Pen veut « interdire les frais abusifs » des banques et « rémunérer les comptes courants »",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-interdire-les-frais-abusifs-des-banques-et-remunerer-les-comptes-courants-08-12-2026-VSYMYPUXEBB4LF3Z3PRTNNZM7E.php",
+      "date": "2026-12-08",
+      "kind": "presse"
+    },
+    "leparisien-2026-12-08-direct-campagne": {
+      "title": "Présidentielle 2027 : Sébastien Lecornu accuse LFI d’être prête à « couvrir le chaos sur les marchés financiers »",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
+      "date": "2026-12-08",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -26563,6 +26602,190 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lepen-eco-services-bancaires-gratuits",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Gratuité des services bancaires essentiels",
+          "detail": "Propose, après six mois de concertation, un compte, une carte à autorisation systématique, retraits, virements et prélèvements gratuits.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-afp-2026-12-08-lepen-banques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-interdiction-frais-incidents-mineurs",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Interdiction des frais abusifs sur les incidents bancaires mineurs",
+          "detail": "Proposition rapportée par Le Parisien avec AFP à partir d’une vidéo de campagne.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-afp-2026-12-08-lepen-banques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-encadrement-tarifs-bancaires-2012",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Encadrement annuel des tarifs bancaires sur une base de 2012",
+          "detail": "Propose une réglementation stricte de leur évolution annuelle à partir du niveau de 2012.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-2026-12-08-direct-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-12-08-direct-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-amendes-frais-bancaires-indus",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Amendes de 100 % à 200 % des frais bancaires indus",
+          "detail": "Propose ces amendes contre les établissements qui facturent indûment des frais.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-afp-2026-12-08-lepen-banques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-droit-decouvert-200-euros",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Rétablissement du droit aux petits découverts de 200 €",
+          "detail": "Proposition rapportée par Le Parisien avec AFP ; aucune gratuité générale des découverts déduite.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-afp-2026-12-08-lepen-banques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-versements-sociaux-premier-jour-ouvre",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Versement des pensions et prestations CAF le premier jour ouvré du mois",
+          "detail": "Propose d’aligner ces versements pour réduire les découverts subis.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-2026-12-08-direct-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-12-08-direct-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-remuneration-comptes-courants",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Rémunération obligatoire des comptes courants",
+          "detail": "Propose d’imposer cette rémunération aux banques, sans taux précisé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-afp-2026-12-08-lepen-banques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eco-proposition-automatique-lep",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Proposition automatique d’un Livret d’épargne populaire aux personnes éligibles",
+          "detail": "Propose d’obliger les banques à présenter ce livret aux personnes qui remplissent ses conditions.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-afp-2026-12-08-lepen-banques"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -31132,6 +31355,29 @@
           "history": [
             {
               "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "benoitmathieu-nd-programme-transition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mathieu-fin-transparence-budget-constituante",
+          "themeKey": "fin",
+          "subthemeKey": "fin-economies",
+          "title": "Publication et contrôle indépendant du budget du processus constituant",
+          "detail": "Propose de publier dépenses, contrats et indemnisations, avec rapports réguliers, contrôle financier et évaluation indépendante. Page non datée observée aujourd’hui.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "benoitmathieu-nd-programme-transition"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
               "type": "ajout",
               "sourceIds": [
                 "benoitmathieu-nd-programme-transition"
@@ -38880,6 +39126,121 @@
               ]
             }
           ]
+        },
+        {
+          "id": "mikolajczak-ent-commande-publique-souverainete",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Commande publique orientée vers les secteurs stratégiques",
+          "detail": "Propose une commande publique française et européenne privilégiant la souveraineté, notamment dans la défense, l’énergie et le numérique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "equinoxe-nd-souverainete-production"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-souverainete-production"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ent-aides-entreprises-conditionnelles",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Aides aux entreprises soumises à des conditions préalables et de résultats",
+          "detail": "Propose des conditions environnementales, fiscales et d’activité en France avant l’aide, puis des objectifs d’emploi, d’activité ou de brevets.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "equinoxe-nd-souverainete-production"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-souverainete-production"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ent-controle-investissements-etrangers",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Contrôle des investissements étrangers étendu à trois secteurs",
+          "detail": "Propose de l’étendre au numérique, à l’agroalimentaire et aux médias.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "equinoxe-nd-souverainete-production"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-souverainete-production"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-eco-livret-developpement-durable-industrie",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Livret Développement durable réorienté vers la réindustrialisation écologique",
+          "detail": "Propose une capacité de placement accrue et des critères révisés pour financer les secteurs stratégiques.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "equinoxe-nd-souverainete-production"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-souverainete-production"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-eur-prix-minimum-importations",
+          "themeKey": "eur",
+          "subthemeKey": "eur-commerce",
+          "title": "Prix minimaux d’importation liés aux coûts de production européens",
+          "detail": "Propose de les instaurer par des droits de douane calculés sur les coûts européens.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "equinoxe-nd-souverainete-production"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-souverainete-production"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://parti-equinoxe.fr/presidentielle-2027/",
@@ -38918,11 +39279,11 @@
           "themeKey": "inst",
           "subthemeKey": "inst-constitution",
           "title": "Assemblée constituante tirée au sort et nouvelle Constitution soumise à référendum",
-          "detail": "Manolo Mlekuz propose de convoquer une assemblée constituante composée d'un échantillon représentatif de la population, chargée de rédiger en deux ans une nouvelle Constitution soumise ensuite à référendum ; en cas de rejet, la Constitution de 1958 serait conservée. Mesure rapportée par Journal Info le 27 mai 2026 et détaillée sur le site de Trajectoire.",
+          "detail": "Manolo Mlekuz propose de convoquer une assemblée constituante composée d'un échantillon représentatif de la population, chargée de rédiger en deux ans une nouvelle Constitution soumise ensuite à référendum ; en cas de rejet, la Constitution de 1958 serait conservée. Mesure rapportée par Journal Info le 27 mai 2026 et détaillée sur le site de Trajectoire. Le calendrier officiel consulté le 8 décembre 2026 prévoit les travaux de novembre 2027 à l’été ou l’automne 2028, puis un référendum en décembre 2028 ; la promulgation au 1er janvier 2029 est présentée sous réserve de l’adoption du texte. Page non datée : précision documentaire, sans date de changement de position établie.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-05-27",
-          "lastChanged": "2026-05-27",
+          "lastChanged": "2026-12-08",
           "sourceIds": [
             "journal-info-2026-05-27-a-20-ans-manolo-mlekuz-veut",
             "trajectoire2027-nd-programme"
@@ -38933,6 +39294,16 @@
               "type": "ajout",
               "sourceIds": [
                 "journal-info-2026-05-27-a-20-ans-manolo-mlekuz-veut"
+              ]
+            },
+            {
+              "date": "2026-12-08",
+              "type": "modification",
+              "before": "Manolo Mlekuz propose de convoquer une assemblée constituante composée d'un échantillon représentatif de la population, chargée de rédiger en deux ans une nouvelle Constitution soumise ensuite à référendum ; en cas de rejet, la Constitution de 1958 serait conservée. Mesure rapportée par Journal Info le 27 mai 2026 et détaillée sur le site de Trajectoire.",
+              "after": "Manolo Mlekuz propose de convoquer une assemblée constituante composée d'un échantillon représentatif de la population, chargée de rédiger en deux ans une nouvelle Constitution soumise ensuite à référendum ; en cas de rejet, la Constitution de 1958 serait conservée. Mesure rapportée par Journal Info le 27 mai 2026 et détaillée sur le site de Trajectoire. Le calendrier officiel consulté le 8 décembre 2026 prévoit les travaux de novembre 2027 à l’été ou l’automne 2028, puis un référendum en décembre 2028 ; la promulgation au 1er janvier 2029 est présentée sous réserve de l’adoption du texte. Page non datée : précision documentaire, sans date de changement de position établie.",
+              "note": "Précision du calendrier proposé sur la page officielle, observée aujourd’hui ; les échéances conditionnelles ne sont pas inscrites à l’agenda officiel.",
+              "sourceIds": [
+                "trajectoire2027-nd-programme"
               ]
             }
           ]
@@ -49308,6 +49679,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "retailleau-fin-correctif-budgetaire-ete-2027",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Correctif budgétaire à l’été 2027 en cas d’élection",
+          "detail": "Annonce ce calendrier le 8 décembre, selon Le Parisien, sans montant précisé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "leparisien-2026-12-08-direct-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-12-08-direct-campagne"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -51057,7 +51451,8 @@
           "lastChanged": "2026-08-26",
           "sourceIds": [
             "pcf-2026-08-26-universite-d-ete-2026-discours-de",
-            "roussel-nd-indexation-salaires-pensions"
+            "roussel-nd-indexation-salaires-pensions",
+            "roussel-nd-actualites-campagne"
           ],
           "history": [
             {
@@ -51114,7 +51509,8 @@
           "firstSeen": "2026-09-18",
           "lastChanged": "2026-09-18",
           "sourceIds": [
-            "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee"
+            "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee",
+            "roussel-nd-actualites-campagne"
           ],
           "history": [
             {
@@ -51221,7 +51617,8 @@
           "sourceIds": [
             "pcf-2026-08-26-universite-d-ete-2026-discours-de",
             "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee",
-            "roussel-nd-smic-2200-brut"
+            "roussel-nd-smic-2200-brut",
+            "roussel-nd-actualites-campagne"
           ],
           "history": [
             {
@@ -53043,6 +53440,98 @@
               "type": "ajout",
               "sourceIds": [
                 "roussel-nd-vehicules-electriques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-log-renovation-million-logements-an",
+          "themeKey": "log",
+          "subthemeKey": "log-construction",
+          "title": "Rénovation d’un million de logements par an",
+          "detail": "Propose cet objectif au grand oral de la Fédération française du bâtiment du 19 novembre 2026, selon son site de campagne.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-19",
+          "lastChanged": "2026-11-19",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-11-19",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-log-cinq-milliards-batiments-publics",
+          "themeKey": "log",
+          "subthemeKey": "log-construction",
+          "title": "5 Md€ supplémentaires aux collectivités pour rénover les bâtiments publics",
+          "detail": "Propose ce financement au grand oral du bâtiment du 19 novembre 2026. Le compte rendu ne précise pas sa périodicité.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-19",
+          "lastChanged": "2026-11-19",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-11-19",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-log-cinq-milliards-bailleurs-sociaux",
+          "themeKey": "log",
+          "subthemeKey": "log-social",
+          "title": "5 Md€ aux bailleurs sociaux pour construire et réhabiliter",
+          "detail": "Propose ce financement au grand oral du bâtiment du 19 novembre 2026, sans périodicité précisée dans le compte rendu.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-19",
+          "lastChanged": "2026-11-19",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-11-19",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-eco-tva-gaz-electricite-5-5",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "TVA du gaz et de l’électricité ramenée à 5,5 %",
+          "detail": "Propose de ramener cette TVA de 20 % à 5,5 % dans la matinale BFMTV–RMC du 7 décembre, selon son site de campagne.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "roussel-nd-actualites-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-actualites-campagne"
               ]
             }
           ]
@@ -87682,6 +88171,246 @@
         }
       ],
       "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
+    },
+    {
+      "institute": "Odoxa",
+      "sponsors": [
+        "Public Sénat",
+        "Presse régionale",
+        "Le Nouvel Obs"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-08",
+      "sampleSize": 1202,
+      "reportUrl": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "id": "odoxa-2026-12-08-t1",
+      "round": 1,
+      "population": "1 202 inscrits parmi 1 302 adultes représentatifs ; votants déclarés exprimant un choix. Bases H1/H2/H3 : 929/881/889.",
+      "method": "Internet, quotas de sexe, âge et profession, stratification région et agglomération ; redressements électoraux 2022. Trois configurations distinctes ; tableaux nationaux pages 12, 16 et 18 du rapport. Intentions de vote, pas prévisions.",
+      "margin": "Rapport : ±1,4 à ±3,3 points selon le score ; notice 10419 : ±1,4 à ±3,1 points. Différence conservée sans recalcul.",
+      "hypotheses": [
+        {
+          "id": "odoxa-20261208-t1-h1",
+          "label": "Édouard Philippe et David Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            },
+            {
+              "candidateId": "riner",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "odoxa-20261208-t1-h2",
+          "label": "Édouard Philippe seul candidat de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 37
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "riner",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "odoxa-20261208-t1-h3",
+          "label": "David Lisnard seul candidat de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 20
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4.5
+            },
+            {
+              "candidateId": "riner",
+              "value": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "Odoxa",
+      "sponsors": [
+        "Public Sénat",
+        "Presse régionale",
+        "Le Nouvel Obs"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-08",
+      "sampleSize": 1202,
+      "reportUrl": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "id": "odoxa-2026-12-08-t2",
+      "round": 2,
+      "population": "1 202 inscrits parmi 1 302 adultes ; votants déclarés exprimant un choix. Bases Philippe/Lisnard/Glucksmann/Mélenchon : 841/774/868/770.",
+      "method": "Internet et quotas ; mêmes redressements que le premier tour. Duels distincts, dans l’ordre des questions de la notice ; scores nationaux des pages 21, 22, 24 et 25 du rapport.",
+      "margin": "Rapport : ±1,4 à ±3,3 points selon le score ; notice 10419 : ±1,4 à ±3,1 points. Différence conservée sans recalcul.",
+      "hypotheses": [
+        {
+          "id": "odoxa-20261208-t2-h1",
+          "label": "Édouard Philippe contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 46.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 53.5
+            }
+          ]
+        },
+        {
+          "id": "odoxa-20261208-t2-h2",
+          "label": "David Lisnard contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 53
+            },
+            {
+              "candidateId": "lepen",
+              "value": 47
+            }
+          ]
+        },
+        {
+          "id": "odoxa-20261208-t2-h3",
+          "label": "Raphaël Glucksmann contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 46
+            },
+            {
+              "candidateId": "lepen",
+              "value": 54
+            }
+          ]
+        },
+        {
+          "id": "odoxa-20261208-t2-h4",
+          "label": "Jean-Luc Mélenchon contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 36
+            },
+            {
+              "candidateId": "lepen",
+              "value": 64
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -87828,6 +88557,16 @@
       "kind": "debat",
       "sourceIds": [
         "lcp-2026-12-07-candidats-presse-presidentielle"
+      ]
+    },
+    {
+      "id": "debat-logement-fnaim-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Grand débat présidentiel sur le logement au congrès FNAIM",
+      "description": "Débat annoncé par la FNAIM le mardi matin au Palais des Congrès de Paris. La liste des présences et les propositions de la fédération ne sont pas attribuées aux candidats.",
+      "kind": "debat",
+      "sourceIds": [
+        "fnaim-2026-11-02-programme-immo2026"
       ]
     }
   ],
@@ -89448,9 +90187,65 @@
       "sourceIds": [
         "lemonde-2026-12-05-melenchon-havre"
       ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-08",
+      "date": "2026-12-08",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "S’oppose sur X à l’annonce de nouveaux réacteurs nucléaires, le 8 décembre, selon Le Parisien.",
+      "quote": "« Le pays paiera très cher et très longtemps les années Macron »",
+      "sourceIds": [
+        "leparisien-2026-12-08-direct-campagne"
+      ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-12-08",
+      "date": "2026-12-08",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Présente dans une vidéo du 8 décembre ses propositions sur les services bancaires, selon Le Parisien avec AFP.",
+      "quote": "« les banques auront l’obligation de rémunérer les comptes courants »",
+      "sourceIds": [
+        "leparisien-afp-2026-12-08-lepen-banques"
+      ]
+    },
+    {
+      "id": "evt-philippe-declaration-2026-12-08",
+      "date": "2026-12-08",
+      "type": "declaration",
+      "candidateIds": [
+        "philippe"
+      ],
+      "text": "Estime sur RTL, le 8 décembre, que la décision sur les candidatures doit intervenir fin février, selon Le Parisien.",
+      "quote": "« à la fin du mois de février »",
+      "sourceIds": [
+        "leparisien-2026-12-08-direct-campagne"
+      ]
+    },
+    {
+      "id": "evt-retailleau-declaration-2026-12-08",
+      "date": "2026-12-08",
+      "type": "declaration",
+      "candidateIds": [
+        "retailleau"
+      ],
+      "text": "Critique le 8 décembre les annonces du gouvernement pour les lycéens et étudiants, selon Le Parisien.",
+      "quote": "« C’est une capitulation. »",
+      "sourceIds": [
+        "leparisien-2026-12-08-direct-campagne"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-08",
+      "text": "Veille du 8 décembre depuis le journal du 7 décembre, par recherche web en direct et ouverture des documents le jour même. Sondages : enquête Odoxa du 8 décembre ajoutée dans deux objets, avec trois hypothèses de premier tour et quatre duels de second tour, sans fusion ni moyenne. Rapport intégral téléchargé directement chez Odoxa et dépouillé après échec de son lecteur PDF dans la navigation ; notice 10419 ouverte à la Commission. Échantillon : 1 202 inscrits parmi 1 302 adultes, bases propres à chaque scénario conservées ; divergence des bornes de marge entre rapport (3,3 points) et notice (3,1 points) explicitée. Les rappels d’octobre et reports de voix ne deviennent pas des résultats nationaux supplémentaires. Mesures : dix-neuf ajouts (Marine Le Pen : huit ; Bruno Retailleau : un ; Fabien Roussel : quatre ; Antoine Mikolajczak : cinq ; Benoît Mathieu : un) ; une précision documentaire du calendrier de Manolo Mlekuz, avec historique conservé. Roussel : TVA gaz et électricité de l’entretien BFMTV–RMC du 7 décembre et rattrapage de trois engagements du grand oral du bâtiment du 19 novembre (rénovations, collectivités, bailleurs). Les deux enveloppes de 5 Md€ ne sont pas qualifiées d’annuelles ni additionnées au plan de 15 Md€ déjà suivi. Le volet construction de 400 000 à 500 000 logements par an est déjà couvert par la mesure sur deux millions en cinq ans et n’est pas dupliqué. Trois mesures reçoivent une source de confirmation sans changement de texte. Équinoxe : complément du chapitre production, page non datée observée aujourd’hui ; aucune date de publication ni changement de position supposé. Mathieu : publication et contrôle du budget constituant ; les coûts préparatoires d’un référendum ne sont pas extrapolés aux deux votes envisagés. Mlekuz : calendrier de travail et référendum précisés, sans transformer la promulgation conditionnelle en résultat acquis. Questionnaire : aucun énoncé, aucune version ni position modifiés ; rotation des thèmes numérique, écologie, logement et institutions. L’objectif automobile de Roussel ne suffit pas à établir un financement public précis du leasing ; la méthode constituante de Mathieu ne vaut pas engagement pour un référendum sur toute révision constitutionnelle. Agenda : débat logement FNAIM du 8 décembre ajouté sur le communiqué de l’organisateur ; dates des 18 avril et 2 mai contrôlées sur Service Public et maintenues. Revue documentaire : Roussel, Mikolajczak, Mathieu, Mlekuz, Mira Markovic, Jean-François Legendre, Rémi Revillon d’Apreval et David Saforcada. Aucun changement relevé pour ces quatre derniers dans les pages examinées ; pas de transcription intégrale de leurs programmes. Revue du direct du Parisien et de son article AFP consacré aux banques : huit mesures de Le Pen sur les frais, services, découverts, versements et épargne ; un calendrier de correctif budgétaire pour Retailleau. Quatre déclarations de campagne ajoutées pour Le Pen, Mélenchon, Philippe et Retailleau, premières de la semaine du 7 décembre ; les citations restent attribuées à la presse, les publications X étant inaccessibles. La décision évoquée pour fin février par Philippe ne constitue pas un retrait. Aucun statut modifié. Repérages complémentaires sur Attal, Glucksmann, Philippot, Asselineau, Batho, Kazib, Labib, Gilles Platret et Sébastien Bonnal sans ajout fondé sur les seuls résultats de recherche. Parrainages : le site de Trajectoire affiche trois promesses mais aucune date d’annonce vérifiable ; pas de relevé ajouté. Les 500 signatures demandées par le Parti animaliste sont un objectif. Limites : Conseil constitutionnel inaccessible ; aucun nouveau décompte officiel déclaré vérifié. Les propositions de Réussir Ensemble, signées Philippe Agnelli, ne sont attribuées à aucun candidat recensé sans lien documenté. Cette passe poursuit la rotation hebdomadaire ; aucun candidat ni mesure supprimés, sources et historiques publiés préservés."
+    },
     {
       "date": "2026-12-07",
       "text": "Veille du 7 décembre depuis le journal du 6 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 20 ajouts (Gabriel Attal : 3 ; Raphaël Glucksmann : 1 ; Édouard Philippe : 2 ; Dominique de Villepin : 2 ; Éric Zemmour : 4 ; Jean-Luc Mélenchon : 2 ; Olivier Becht : 6), aucune mesure supprimée ni abandonnée et aucun texte historique réécrit. Le grand oral de l’Association de la presse présidentielle est dépouillé pour ses huit participants ; les propositions sont attribuées au compte rendu de Public Sénat. Une source de confirmation est ajoutée à la mesure existante de Marine Le Pen sur le secret de l’instruction. Le complément Becht porte sur le chapitre institutionnel du Projet France, page non datée observée aujourd’hui ; il ne suppose pas une publication ou un changement de position daté du jour. Questionnaire : une position du test et une de la banque ajoutées ; aucun énoncé ni version modifié. Rotation de la banque : institutions, agriculture, immigration et politique étrangère, avec examen des mesures disponibles ; les orientations générales ne deviennent pas des positions précises. Agenda : report du Grand Oral de la jeunesse au 15 janvier 2027 à 19 h, confirmé par le compte LinkedIn de l’organisateur, dont la date de publication exacte n’est pas déduite de l’indication relative. L’identifiant publié est conservé malgré son suffixe portant l’ancienne date ; la liste des invités n’est pas présentée comme confirmée pour janvier. Le grand oral APP du 7 décembre est ajouté. L’appel à un débat le 12 janvier entre Attal, Philippe, Retailleau et Lisnard ne devient pas un rendez-vous confirmé ni une alliance : la réponse de Lisnard reste réservée. Les dates officielles des 18 avril et 2 mai sont contrôlées sur Service Public et maintenues. Sondages : notice Ipsos 10415 ajoutée à l’enquête ENEF du 6 décembre déjà enregistrée, sans nouvelle enquête ni modification des scores. Notices 10416 et 10417 examinées : rapports entre présidence et presse, et alimentation ; aucune nouvelle intention de vote à ajouter. Rotation documentaire complémentaire : Nathalie Arthaud, François Asselineau, Anasse Kazib, Selma Labib, Nicolas Dupont-Aignan et Emmanuel Dubuisson ; sites officiels, documents de campagne et dossier agricole consultés. Aucun changement relevé pour eux dans les pages examinées ; le programme 2022 de Kazib n’est pas traité comme un nouveau programme 2027, la représentation de Labib au congrès RESF ne devient pas une présence personnelle. Revue complémentaire des parrainages : article RTL du 26 novembre, notamment Jean Lassalle, Natacha Polony, Teddy Riner et Francis Lalanne. Aucun relevé ajouté : objectifs, soutiens et élus rencontrés ne sont pas des promesses chiffrées ; les chiffres historiques sans jour d’annonce explicite restent à documenter. Aucun statut ni fait de campagne ajouté. Repérage complémentaire pour Mélody Delmur, Sylvain Durif et Francis Lalanne, sans ajout fondé sur les seuls résultats de recherche. Limites : communiqué LCP sur la jeunesse et page du Conseil constitutionnel inaccessibles ; confirmation du report obtenue chez l’organisateur. Cette passe poursuit la rotation hebdomadaire, sans transcription intégrale de tous les programmes. Les sources historiques non référencées sont conservées pour stabilité."
