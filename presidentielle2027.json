@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:06:57Z",
+  "updatedAt": "2026-12-09T20:07:59Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -8,7 +8,8 @@
     "round1Overseas": "2027-04-17",
     "round2Overseas": "2027-05-01",
     "sourceIds": [
-      "service-public-gouv-2026-07-02-les-dates-de-l-election-presi"
+      "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
+      "info-gouv-2026-11-24-participer-vote"
     ]
   },
   "themes": [
@@ -6590,6 +6591,79 @@
       "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-donne-gagnant-au-second-tour-pour-la-premiere-fois-plusieurs-candidats-debattent-sur-le-logement-ce-matin-08-12-2026-3DFEANBAXZH5PL5MJSJQ7YSRHU.php",
       "date": "2026-12-08",
       "kind": "presse"
+    },
+    "grandcontinent-2026-12-09-lepen-institutions": {
+      "title": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+      "publisher": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "kind": "entretien",
+      "date": "2026-12-09"
+    },
+    "parisien-afp-2026-12-09-lepen-referendum": {
+      "title": "Présidentielle 2027 : Marine Le Pen toujours pour le « référendum d’initiative populaire », mais à partir de deux millions de signatures",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-toujours-pour-le-referendum-dinitiative-populaire-mais-a-partir-de-deux-millions-de-signatures-09-12-2026-57BDOF5L5JCUJGDZRCYCI5LJWQ.php",
+      "kind": "presse",
+      "date": "2026-12-09"
+    },
+    "parisien-2026-12-09-lepen-septennat": {
+      "title": "Présidentielle 2027 : Marine Le Pen veut rétablir le septennat, sans trancher sur la limite des mandats",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-veut-retablir-le-septennat-sans-trancher-sur-la-limite-des-mandats-09-12-2026-WCMC3OKSQJFU7HSWPJUYSE4AUY.php",
+      "kind": "presse",
+      "date": "2026-12-09"
+    },
+    "parisien-afp-2026-12-09-retailleau-palestine": {
+      "title": "Présidentielle 2027 : Bruno Retailleau ne remettra pas en cause la reconnaissance de l’État palestinien s’il est élu président",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-ne-remettra-pas-en-cause-la-reconnaissance-de-letat-palestinien-sil-est-elu-president-09-12-2026-Z7I66I7ERBDILBMHEVKNZIRMOY.php",
+      "kind": "presse",
+      "date": "2026-12-09"
+    },
+    "parisien-2026-12-09-tondelier-49-3": {
+      "title": "« Ça ne fonctionne plus » : Marine Tondelier appelle à mettre fin au 49.3 et à la « monarchie présidentielle »",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/ca-ne-fonctionne-plus-marine-tondelier-appelle-a-mettre-fin-au-493-et-a-la-monarchie-presidentielle-09-12-2026-GIX7RS2AG5FGTJVZCMMXQHBJ3U.php",
+      "kind": "presse",
+      "date": "2026-12-09"
+    },
+    "asdecoeur-nd-programme-2027-livret": {
+      "title": "AS DE CŒUR | PROGRAMME 2027",
+      "publisher": "Parti As de Cœur — Mélody Delmur",
+      "url": "https://parti-asdecoeur.fr/wp-content/uploads/2026/11/Programme-As-de-Coeur-2027-livret-1111-illustrations-grand-format.pdf",
+      "kind": "programme"
+    },
+    "asdecoeur-nd-chapitres-programme": {
+      "title": "Les chapitres du programme",
+      "publisher": "Parti As de Cœur",
+      "url": "https://parti-asdecoeur.fr/les-chapitres-du-programme/",
+      "kind": "programme"
+    },
+    "polony-nd-medecin-equipe-traitante": {
+      "title": "Arrêter de laisser chaque patient chercher seul sa solution",
+      "publisher": "Natacha Polony",
+      "url": "https://www.npolony.fr/projet/medecin",
+      "kind": "programme"
+    },
+    "polony-nd-ecoliers": {
+      "title": "Ton avenir n’est pas écrit à ta naissance",
+      "publisher": "Natacha Polony",
+      "url": "https://www.npolony.fr/projet/ecoliers",
+      "kind": "programme"
+    },
+    "librinova-2026-10-05-bonnal-un-chemin": {
+      "title": "Un chemin — Manifeste du parti NRV",
+      "publisher": "Librinova — Sébastien Bonnal",
+      "url": "https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2",
+      "kind": "programme",
+      "date": "2026-10-05"
+    },
+    "info-gouv-2026-11-24-participer-vote": {
+      "title": "Présidentielle : comment voter ?",
+      "publisher": "Service d’information du Gouvernement",
+      "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
+      "kind": "officiel",
+      "date": "2026-11-24"
     }
   },
   "candidates": [
@@ -12378,7 +12452,31 @@
       ],
       "bio": "Sébastien Bonnal se présente comme candidat à l'élection présidentielle de 2027. Il a commandé et acheté un sondage d'intentions de vote réalisé par OpinionWay du 2 au 4 septembre 2026, dans lequel son nom figure parmi onze candidats testés.",
       "currentRoles": [],
-      "measures": []
+      "measures": [
+        {
+          "id": "bonnal-inst-autorisation-vetements-musulmans",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Autorisation des vêtements musulmans partout",
+          "detail": "Propose cette autorisation dans le résumé de son manifeste publié par Librinova.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-10-05",
+          "lastChanged": "2026-10-05",
+          "sourceIds": [
+            "librinova-2026-10-05-bonnal-un-chemin"
+          ],
+          "history": [
+            {
+              "date": "2026-10-05",
+              "type": "ajout",
+              "sourceIds": [
+                "librinova-2026-10-05-bonnal-un-chemin"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "borne",
@@ -16449,8 +16547,332 @@
               ]
             }
           ]
+        },
+        {
+          "id": "delmur-edu-cours-matinees",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Cours limités aux matinées",
+          "detail": "Réserve les après-midi aux activités culturelles et sportives ; réduit les vacances d’été.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-edu-fin-devoirs-obligatoires",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Suppression des devoirs obligatoires",
+          "detail": "Interdit les devoirs à rendre à domicile dans le primaire et le secondaire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-controles-mentaux-semestriels",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Contrôles semestriels de santé mentale",
+          "detail": "Prévoit deux contrôles de santé mentale par an.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-remboursement-suivis-psychologiques",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Remboursement des suivis psychologiques",
+          "detail": "Propose leur remboursement, sans taux précisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-ret-minimum-1800-euros",
+          "themeKey": "ret",
+          "subthemeKey": "ret-pensions",
+          "title": "Retraite minimale à 1 800 euros",
+          "detail": "Pour les personnes ne pouvant plus travailler, sauf fraudes au travail déclaré, à l’invalidité ou à France Travail.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-ret-depart-penibilite",
+          "themeKey": "ret",
+          "subthemeKey": "ret-age",
+          "title": "Départ anticipé pour pénibilité",
+          "detail": "Prévoit un départ adapté aux métiers pénibles, dangereux ou à risque.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-maison-sante-canton",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Maison de santé dans chaque canton",
+          "detail": "Propose ce maillage et des incitations à l’installation médicale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-bilan-gratuit-bisannuel",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Bilan de santé gratuit tous les deux ans",
+          "detail": "Prévoit un examen complet avec suivi personnalisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-edu-uniforme-obligatoire",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Uniforme scolaire obligatoire",
+          "detail": "Propose d’imposer l’uniforme pour lutter contre le harcèlement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-chapitres-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-chapitres-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-edu-materiel-scolaire-pris-charge",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Prise en charge du matériel scolaire",
+          "detail": "Prévoit de financer le matériel des élèves.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-chapitres-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-chapitres-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-edu-separation-filles-garcons",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Séparation des filles et des garçons à l’école",
+          "detail": "Prévoit des établissements séparés et des enseignants du même sexe que les élèves.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-chapitres-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-chapitres-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-fin-remboursement-transitions",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Suppression du remboursement des transitions de genre",
+          "detail": "Exclut leur prise en charge par l’Assurance maladie et les mutuelles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-chapitres-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-chapitres-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-ret-opposition-mariage-homosexuel",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Opposition au mariage civil des couples homosexuels",
+          "detail": "Se prononce contre ce mariage civil.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-chapitres-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-chapitres-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-ret-opposition-adoption-homosexuelle",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Opposition à l’adoption par les couples homosexuels",
+          "detail": "Se prononce contre l’adoption par ces couples.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "asdecoeur-nd-chapitres-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-chapitres-programme"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "websiteUrl": "https://parti-asdecoeur.fr/",
+      "programmeUrl": "https://parti-asdecoeur.fr/wp-content/uploads/2026/11/Programme-As-de-Coeur-2027-livret-1111-illustrations-grand-format.pdf"
     },
     {
       "id": "dubuisson",
@@ -26030,7 +26452,8 @@
           "firstSeen": "2026-10-25",
           "lastChanged": "2026-10-25",
           "sourceIds": [
-            "europe1-2026-10-25-congres-du-rn-a-orleans-ce-qu-il-faut-retenir"
+            "europe1-2026-10-25-congres-du-rn-a-orleans-ce-qu-il-faut-retenir",
+            "grandcontinent-2026-12-09-lepen-institutions"
           ],
           "history": [
             {
@@ -26783,6 +27206,305 @@
               "type": "ajout",
               "sourceIds": [
                 "leparisien-afp-2026-12-08-lepen-banques"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-referendum-populaire-deux-millions",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum populaire à deux millions de signatures",
+          "detail": "Propose un déclenchement citoyen dans le domaine législatif, excluant toute révision ou violation de la Constitution.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-lepen-referendum"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-lepen-referendum"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-revision-exclusivement-article-11",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Révision constitutionnelle exclusivement par référendum",
+          "detail": "Propose de réserver toute révision à l’initiative présidentielle, par l’article 11, et de supprimer la voie du Congrès.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-lepen-referendum"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-lepen-referendum"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-referendum-apres-censure",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum après une censure constitutionnelle",
+          "detail": "Propose une consultation populaire permettant de reprendre un texte censuré et d’en trancher l’interprétation.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-lepen-referendum"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-lepen-referendum"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-president-garant-patrimoine",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Président garant du patrimoine national",
+          "detail": "Propose de protéger constitutionnellement la langue, les attributs de souveraineté et le patrimoine naturel, culturel et maritime.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-lepen-referendum"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-lepen-referendum"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-retour-septennat",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Retour au septennat présidentiel",
+          "detail": "Défend un mandat de sept ans ; son caractère unique ou renouvelable reste en discussion au RN.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-2026-12-09-lepen-septennat"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-2026-12-09-lepen-septennat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-temps-legislatif-budget",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Temps législatif programmé pour le budget",
+          "detail": "Propose un temps de discussion réparti entre les groupes pour éviter le dépassement des délais budgétaires.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-expertise-annuelle-cour-comptes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Chiffrage annuel par la Cour des comptes",
+          "detail": "Propose que chaque groupe puisse demander une fois par an le chiffrage d’une réforme.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-suppression-rejet-niches",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression des motions de rejet en niche parlementaire",
+          "detail": "Propose d’en empêcher l’usage pendant les journées réservées aux groupes.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-fin-maintien-annualite",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Maintien de l’annualité budgétaire",
+          "detail": "Conserve le vote annuel du budget, avec des financements pluriannuels possibles.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-maintien-49-3-ordonnances",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Maintien du 49.3 et des ordonnances",
+          "detail": "Défend leur conservation comme instruments exceptionnels de gouvernement.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-opposition-conventions-tirees-sort",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Opposition aux conventions citoyennes tirées au sort",
+          "detail": "Refuse d’intégrer ces dispositifs à son projet institutionnel.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-inst-competences-propres-collectivites",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Compétences propres aux collectivités",
+          "detail": "Propose des compétences strictement délimitées, avec une capacité d’intervention plus large pour les communes.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-ret-protection-enfance-etat",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Protection de l’enfance confiée à l’État",
+          "detail": "Propose de transférer cette compétence départementale à l’État, sous l’autorité des préfets.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "grandcontinent-2026-12-09-lepen-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
               ]
             }
           ]
@@ -45996,7 +46718,8 @@
           "firstSeen": "2026-10-14",
           "lastChanged": "2026-10-14",
           "sourceIds": [
-            "sudradio-2026-10-14-polony-propositions-lycees-education"
+            "sudradio-2026-10-14-polony-propositions-lycees-education",
+            "polony-nd-ecoliers"
           ],
           "history": [
             {
@@ -46441,6 +47164,167 @@
               "type": "ajout",
               "sourceIds": [
                 "polony-2026-12-01-plan-handicap-v4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-san-equipe-traitante-six-mois",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Médecin ou équipe traitante sous six mois",
+          "detail": "Garantit ce délai aux patients les plus fragiles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-medecin-equipe-traitante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-medecin-equipe-traitante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-san-500-maisons-sante",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Création ou labellisation de 500 maisons de santé",
+          "detail": "Propose cinq cents maisons créées ou labellisées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-medecin-equipe-traitante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-medecin-equipe-traitante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-enseignement-explicite",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Enseignement explicite",
+          "detail": "Propose des apprentissages structurés et l’évaluation des méthodes pédagogiques.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-ecoliers"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-ecoliers"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-lecture-syllabique",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Méthode syllabique pour la lecture",
+          "detail": "Propose cette méthode d’apprentissage.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-ecoliers"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-ecoliers"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-ecoles-normales",
+          "themeKey": "edu",
+          "subthemeKey": "edu-enseignants",
+          "title": "Création d’écoles normales",
+          "detail": "Propose des écoles de formation des professeurs associant maîtrise disciplinaire et pédagogie.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-ecoliers"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-ecoliers"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-certifications-anonymes",
+          "themeKey": "edu",
+          "subthemeKey": "edu-examens",
+          "title": "Certifications anonymes",
+          "detail": "Propose des certifications pour évaluer objectivement le niveau des élèves.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-ecoliers"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-ecoliers"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-moratoire-fermetures-rurales",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Moratoire sur les fermetures d’écoles rurales",
+          "detail": "Suspend ces fermetures pendant la réorganisation de la carte scolaire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "polony-nd-ecoliers"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-ecoliers"
               ]
             }
           ]
@@ -49699,6 +50583,75 @@
               "type": "ajout",
               "sourceIds": [
                 "leparisien-2026-12-08-direct-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-etr-maintien-reconnaissance-palestine",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Maintien de la reconnaissance de la Palestine",
+          "detail": "Annonce ne pas revenir sur la reconnaissance française, au nom de la continuité de l’État. Propos à l’APDF le 9 décembre, rapportés par l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-retailleau-palestine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-retailleau-palestine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-etr-solution-deux-etats-conditions",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Solution à deux États sous conditions",
+          "detail": "Défend des institutions palestiniennes démocratisées et légitimes, la condamnation du 7 octobre, la démilitarisation du Hamas et l’arrêt de la colonisation israélienne. Propos à l’APDF rapportés par l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-retailleau-palestine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-retailleau-palestine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-etr-opposition-sanctions-immediates-israel",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Opposition à des sanctions immédiates contre Israël",
+          "detail": "Préfère attendre l’évolution politique israélienne et encourager un changement de politique, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-afp-2026-12-09-retailleau-palestine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-afp-2026-12-09-retailleau-palestine"
               ]
             }
           ]
@@ -58784,6 +59737,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "tondelier-inst-suppression-49-3",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression de l’article 49.3",
+          "detail": "Défend cette suppression et un renforcement du parlementarisme sur LCI le 9 décembre, selon Le Parisien.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "parisien-2026-12-09-tondelier-49-3"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "parisien-2026-12-09-tondelier-49-3"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://lesecologistes.fr/",
@@ -67728,6 +68704,16 @@
             "sourceIds": [
               "becht-nd-projet-france-partie-8"
             ]
+          },
+          "lepen": {
+            "value": 2,
+            "note": "Propose un référendum législatif déclenché par deux millions de signatures citoyennes.",
+            "measureIds": [
+              "lepen-inst-referendum-populaire-deux-millions"
+            ],
+            "sourceIds": [
+              "parisien-afp-2026-12-09-lepen-referendum"
+            ]
           }
         }
       },
@@ -71503,6 +72489,16 @@
             "sourceIds": [
               "fabienroussel2027-2026-10-06-plan-jeunesse-2027-2032"
             ]
+          },
+          "polony": {
+            "value": 2,
+            "note": "Propose un corps de fonctionnaires de catégorie B pour les AESH.",
+            "measureIds": [
+              "polony-edu-aesh-fonctionnaires-b"
+            ],
+            "sourceIds": [
+              "polony-2026-12-01-plan-handicap-v4"
+            ]
           }
         }
       },
@@ -71699,6 +72695,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch5-s3-reconstruire-une-ecole"
+            ]
+          },
+          "delmur": {
+            "value": 2,
+            "note": "Propose de rendre obligatoire l’uniforme scolaire.",
+            "measureIds": [
+              "delmur-edu-uniforme-obligatoire"
+            ],
+            "sourceIds": [
+              "asdecoeur-nd-chapitres-programme"
             ]
           }
         }
@@ -72944,6 +73950,16 @@
             ],
             "sourceIds": [
               "lcp-2026-12-03-lepen-reconnaissance-palestine"
+            ]
+          },
+          "retailleau": {
+            "value": -2,
+            "note": "Annonce maintenir la reconnaissance française existante.",
+            "measureIds": [
+              "retailleau-etr-maintien-reconnaissance-palestine"
+            ],
+            "sourceIds": [
+              "parisien-afp-2026-12-09-retailleau-palestine"
             ]
           }
         }
@@ -74521,6 +75537,26 @@
             "sourceIds": [
               "publicsenat-2026-12-06-glucksmann-meeting"
             ]
+          },
+          "lepen": {
+            "value": -2,
+            "note": "Défend le maintien de cet instrument pour un usage exceptionnel.",
+            "measureIds": [
+              "lepen-inst-maintien-49-3-ordonnances"
+            ],
+            "sourceIds": [
+              "grandcontinent-2026-12-09-lepen-institutions"
+            ]
+          },
+          "tondelier": {
+            "value": 2,
+            "note": "Défend la suppression du 49.3.",
+            "measureIds": [
+              "tondelier-inst-suppression-49-3"
+            ],
+            "sourceIds": [
+              "parisien-2026-12-09-tondelier-49-3"
+            ]
           }
         }
       },
@@ -74721,6 +75757,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant"
             ]
+          },
+          "lepen": {
+            "value": 2,
+            "note": "Réserve les révisions au référendum présidentiel et exclut le Congrès.",
+            "measureIds": [
+              "lepen-inst-revision-exclusivement-article-11"
+            ],
+            "sourceIds": [
+              "parisien-afp-2026-12-09-lepen-referendum"
+            ]
           }
         }
       },
@@ -74751,6 +75797,16 @@
             ],
             "sourceIds": [
               "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            ]
+          },
+          "lepen": {
+            "value": 2,
+            "note": "Propose de soumettre un texte censuré à une consultation populaire.",
+            "measureIds": [
+              "lepen-inst-referendum-apres-censure"
+            ],
+            "sourceIds": [
+              "parisien-afp-2026-12-09-lepen-referendum"
             ]
           }
         }
@@ -88503,7 +89559,8 @@
       "sourceIds": [
         "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
         "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres",
-        "info-gouv-2026-09-02-presidentielle-2027-dates-a-retenir-et"
+        "info-gouv-2026-09-02-presidentielle-2027-dates-a-retenir-et",
+        "info-gouv-2026-11-24-participer-vote"
       ]
     },
     {
@@ -88525,7 +89582,8 @@
       "kind": "scrutin",
       "sourceIds": [
         "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres"
+        "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres",
+        "info-gouv-2026-11-24-participer-vote"
       ]
     },
     {
@@ -90239,9 +91297,26 @@
       "sourceIds": [
         "leparisien-2026-12-08-direct-campagne"
       ]
+    },
+    {
+      "id": "evt-tondelier-declaration-2026-12-09",
+      "date": "2026-12-09",
+      "type": "declaration",
+      "candidateIds": [
+        "tondelier"
+      ],
+      "text": "Défend le parlementarisme sur LCI le 9 décembre, selon Le Parisien.",
+      "quote": "« Il faut remettre le parlementarisme au cœur de cette monarchie présidentielle »",
+      "sourceIds": [
+        "parisien-2026-12-09-tondelier-49-3"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-09",
+      "text": "Veille du 9 décembre depuis le journal du 8 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 39 ajouts (Marine Le Pen : 13 ; Bruno Retailleau : 3 ; Marine Tondelier : 1 ; Mélody Delmur : 14 ; Natacha Polony : 7 ; Sébastien Bonnal : 1). Le Pen : entretien institutionnel au Grand Continent, recoupé avec les articles du Parisien ; le seuil citoyen de deux millions est un ajout au recensement, aucune ancienne mesure du fichier ne donnant 500 000. Le caractère renouvelable du septennat reste indécis. Les mécanismes constitutionnels sont présentés comme ses propositions, sans validation juridique de leur application. Retailleau : positions sur la Palestine et les sanctions, issues de ses propos à l’APDF rapportés par l’AFP. Tondelier : suppression du 49.3, entretien LCI rapporté par Le Parisien. Rattrapage documentaire : chapitres santé, retraites, éducation et famille d’As de Cœur ; programme porté par sa présidente et candidate Delmur, sans date de publication déduite du chemin du PDF. Le livret est téléchargé directement après échec du lecteur de navigation. Aucune position précise sur un âge légal de retraite ou sur l’abrogation de la loi de fin de vie n’est déduite de ses formulations. Les versions incompatibles du remboursement des médecines complémentaires ne sont pas arbitrées. Polony : fiches officielles soins et école ; pages non datées observées aujourd’hui, sans supposer une annonce nouvelle. Bonnal : autorisation vestimentaire dans le résumé du manifeste chez Librinova, daté du 5 octobre ; les réponses par courriel rapportées seulement par des comparateurs ne sont pas reprises. Deux sources de confirmation ajoutées à des mesures existantes (proportionnelle de Le Pen, programmation scolaire de Polony) ; aucun texte de mesure existante modifié, aucune mesure abandonnée ou supprimée. Questionnaire : une position du test et sept de la banque ajoutées, sans changer les énoncés ni la version. Rotation des thèmes institutions, politique étrangère, éducation, santé et retraites. Vie de la campagne : une déclaration de Tondelier, première de la semaine du 7 décembre. Pas de seconde déclaration pour Le Pen, Retailleau ou Philippe, déjà suivis cette semaine. Aucun statut modifié ; le vote interne des Écologistes reste à venir. Les soutiens de personnes non candidates ne sont pas des retraits de candidats. Revue complémentaire : Philippe et Lisnard dans la presse, Attal sur ses déclarations budgétaires et d’alliance, Philippot sur la page et le PDF officiels de son projet ; aucun changement relevé dans ce périmètre pour eux. Repérage Platret, Durif, Bonnal et Delmur par recherche nominative ; le site de Durif est en maintenance, aucune absence de proposition n’en est déduite. Sondages : index de la Commission contrôlé ; dernière intention de vote, Odoxa du 8 décembre, déjà intégrée. Notice 10418 sur la défense examinée : jugements thématiques, aucun sondage d’intention de vote supplémentaire. Parrainages : revue de LCP du 25 novembre et recherche des annonces récentes ; aucun relevé ajouté. La centaine annoncée par Riner le 25 novembre précède le relevé déjà publié du 29 novembre : pas d’insertion rétrospective dans le suivi. Le chiffre de Zemmour est attribué au mois d’octobre sans jour précis ; la moitié évoquée par Polony n’est pas transformée en nombre annoncé. Objectifs et soutiens citoyens ne sont pas des promesses d’élus. Agenda : info.gouv.fr confirme les dates des 18 avril et 2 mai ; source de confirmation ajoutée. Les consultations annoncées par l’exécutif ne valent pas modification officielle. Aucune nouvelle échéance ni débat daté ajouté. Limites : Service Public et le site de Durif en maintenance ; Conseil constitutionnel inaccessible ; aucune donnée officielle nouvelle de parrainage déclarée vérifiée. La rotation hebdomadaire se poursuit ; cette passe n’est pas une transcription intégrale des programmes. Les sources et historiques publiés sont conservés."
+    },
     {
       "date": "2026-12-08",
       "text": "Veille du 8 décembre depuis le journal du 7 décembre, par recherche web en direct et ouverture des documents le jour même. Sondages : enquête Odoxa du 8 décembre ajoutée dans deux objets, avec trois hypothèses de premier tour et quatre duels de second tour, sans fusion ni moyenne. Rapport intégral téléchargé directement chez Odoxa et dépouillé après échec de son lecteur PDF dans la navigation ; notice 10419 ouverte à la Commission. Échantillon : 1 202 inscrits parmi 1 302 adultes, bases propres à chaque scénario conservées ; divergence des bornes de marge entre rapport (3,3 points) et notice (3,1 points) explicitée. Les rappels d’octobre et reports de voix ne deviennent pas des résultats nationaux supplémentaires. Mesures : dix-neuf ajouts (Marine Le Pen : huit ; Bruno Retailleau : un ; Fabien Roussel : quatre ; Antoine Mikolajczak : cinq ; Benoît Mathieu : un) ; une précision documentaire du calendrier de Manolo Mlekuz, avec historique conservé. Roussel : TVA gaz et électricité de l’entretien BFMTV–RMC du 7 décembre et rattrapage de trois engagements du grand oral du bâtiment du 19 novembre (rénovations, collectivités, bailleurs). Les deux enveloppes de 5 Md€ ne sont pas qualifiées d’annuelles ni additionnées au plan de 15 Md€ déjà suivi. Le volet construction de 400 000 à 500 000 logements par an est déjà couvert par la mesure sur deux millions en cinq ans et n’est pas dupliqué. Trois mesures reçoivent une source de confirmation sans changement de texte. Équinoxe : complément du chapitre production, page non datée observée aujourd’hui ; aucune date de publication ni changement de position supposé. Mathieu : publication et contrôle du budget constituant ; les coûts préparatoires d’un référendum ne sont pas extrapolés aux deux votes envisagés. Mlekuz : calendrier de travail et référendum précisés, sans transformer la promulgation conditionnelle en résultat acquis. Questionnaire : aucun énoncé, aucune version ni position modifiés ; rotation des thèmes numérique, écologie, logement et institutions. L’objectif automobile de Roussel ne suffit pas à établir un financement public précis du leasing ; la méthode constituante de Mathieu ne vaut pas engagement pour un référendum sur toute révision constitutionnelle. Agenda : débat logement FNAIM du 8 décembre ajouté sur le communiqué de l’organisateur ; dates des 18 avril et 2 mai contrôlées sur Service Public et maintenues. Revue documentaire : Roussel, Mikolajczak, Mathieu, Mlekuz, Mira Markovic, Jean-François Legendre, Rémi Revillon d’Apreval et David Saforcada. Aucun changement relevé pour ces quatre derniers dans les pages examinées ; pas de transcription intégrale de leurs programmes. Revue du direct du Parisien et de son article AFP consacré aux banques : huit mesures de Le Pen sur les frais, services, découverts, versements et épargne ; un calendrier de correctif budgétaire pour Retailleau. Quatre déclarations de campagne ajoutées pour Le Pen, Mélenchon, Philippe et Retailleau, premières de la semaine du 7 décembre ; les citations restent attribuées à la presse, les publications X étant inaccessibles. La décision évoquée pour fin février par Philippe ne constitue pas un retrait. Aucun statut modifié. Repérages complémentaires sur Attal, Glucksmann, Philippot, Asselineau, Batho, Kazib, Labib, Gilles Platret et Sébastien Bonnal sans ajout fondé sur les seuls résultats de recherche. Parrainages : le site de Trajectoire affiche trois promesses mais aucune date d’annonce vérifiable ; pas de relevé ajouté. Les 500 signatures demandées par le Parti animaliste sont un objectif. Limites : Conseil constitutionnel inaccessible ; aucun nouveau décompte officiel déclaré vérifié. Les propositions de Réussir Ensemble, signées Philippe Agnelli, ne sont attribuées à aucun candidat recensé sans lien documenté. Cette passe poursuit la rotation hebdomadaire ; aucun candidat ni mesure supprimés, sources et historiques publiés préservés."
