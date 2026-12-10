@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:07:59Z",
+  "updatedAt": "2026-12-10T20:11:18Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6664,6 +6664,39 @@
       "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
       "kind": "officiel",
       "date": "2026-11-24"
+    },
+    "attal-2026-12-10-ia-salaires": {
+      "title": "Intelligence artificielle : le plan de Gabriel Attal pour faire monter les salaires",
+      "publisher": "Équipe de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires",
+      "kind": "programme",
+      "date": "2026-12-10"
+    },
+    "attal-2026-12-10-manche-droit-brut": {
+      "title": "Dans la Manche, Gabriel Attal défend le droit au brut au contact de ceux qui travaillent",
+      "publisher": "Équipe de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
+      "kind": "programme",
+      "date": "2026-12-10"
+    },
+    "attal-2026-12-09-retraites-franceinfo": {
+      "title": "Revalorisation des retraites : Gabriel Attal appelle à rompre avec la « gérontocratie » du système actuel",
+      "publisher": "Équipe de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel",
+      "kind": "programme",
+      "date": "2026-12-09"
+    },
+    "egger-nd-programme-presidentielle-2027": {
+      "title": "Programme de Solution Démocratique à l’élection présidentielle 2027",
+      "publisher": "Solution Démocratique",
+      "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+      "kind": "programme"
+    },
+    "retailleau-nd-revenu-incitation-activite": {
+      "title": "Permettre à ceux qui reprennent un emploi de gagner plus",
+      "publisher": "Site de campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/faire-gagner-plus-a-ceux-qui-reprennent-un-emploi",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -8303,13 +8336,14 @@
           "themeKey": "ent",
           "subthemeKey": "ent-droit-travail",
           "title": "« Constitution du travail »",
-          "detail": "Gabriel Attal propose une « Constitution du travail ». Figure sur son site de campagne, rubrique « Travail & salaires ».",
+          "detail": "Gabriel Attal propose une « Constitution du travail ». Figure sur son site de campagne, rubrique « Travail & salaires ». Le compte rendu du déplacement dans la Manche du 10 décembre précise un texte de cinquante pages au maximum.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
-            "attalpresident-nd-programme-de-gabriel-attal-travail-et"
+            "attalpresident-nd-programme-de-gabriel-attal-travail-et",
+            "attal-2026-12-10-manche-droit-brut"
           ],
           "history": [
             {
@@ -8319,6 +8353,16 @@
                 "attalpresident-nd-programme-de-gabriel-attal-travail-et"
               ],
               "note": "Source non datée : date d'entrée dans le fichier."
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Longueur du texte non précisée.",
+              "after": "Cinquante pages au maximum.",
+              "note": "Précision documentaire du format proposé.",
+              "sourceIds": [
+                "attal-2026-12-10-manche-droit-brut"
+              ]
             }
           ]
         },
@@ -8333,7 +8377,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "attalpresident-nd-programme-de-gabriel-attal-travail-et"
+            "attalpresident-nd-programme-de-gabriel-attal-travail-et",
+            "attal-2026-12-10-manche-droit-brut"
           ],
           "history": [
             {
@@ -8407,7 +8452,8 @@
           "lastChanged": "2026-10-10",
           "sourceIds": [
             "attalpresident-2026-10-10-meeting-lyon-pacte-jeunesse",
-            "attalpresident-nd-programme-de-gabriel-attal-travail-et"
+            "attalpresident-nd-programme-de-gabriel-attal-travail-et",
+            "attal-2026-12-10-manche-droit-brut"
           ],
           "history": [
             {
@@ -8706,7 +8752,8 @@
             "attalpresident-2026-10-04-parisien-rassemblement-dette",
             "attalpresident-2026-10-11-mesures-jeunesse-avenir",
             "attalpresident-2026-10-15-lettre-finances-publiques",
-            "sudradio-2026-10-15-attal-coalition-des-democrates"
+            "sudradio-2026-10-15-attal-coalition-des-democrates",
+            "attal-2026-12-09-retraites-franceinfo"
           ],
           "history": [
             {
@@ -9449,16 +9496,17 @@
           "themeKey": "num",
           "subthemeKey": "num-ia",
           "title": "Formation de 20 millions de salariés à l'IA en trois ans",
-          "detail": "Gabriel Attal propose de former 20 millions de Français à l'intelligence artificielle en trois ans, financé par les grandes entreprises, le CPF et France Travail (débats de Blois et Bourges, octobre 2026 ; meeting de Lyon, 10 octobre 2026).",
+          "detail": "Gabriel Attal propose de former 20 millions de Français à l'intelligence artificielle en trois ans, financé par les grandes entreprises, le CPF et France Travail (débats de Blois et Bourges, octobre 2026 ; meeting de Lyon, 10 octobre 2026). La page de campagne du 10 décembre fixe l’échéance à 2030.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-10-05",
-          "lastChanged": "2026-10-05",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
             "attalpresident-2026-10-05-debat-blois-bourges",
             "attalpresident-2026-10-10-meeting-lyon-pacte-jeunesse",
             "attalpresident-2026-10-11-mesures-jeunesse-avenir",
-            "lemonde-2026-12-04-debat-ia"
+            "lemonde-2026-12-04-debat-ia",
+            "attal-2026-12-10-ia-salaires"
           ],
           "history": [
             {
@@ -9468,6 +9516,16 @@
                 "attalpresident-2026-10-05-debat-blois-bourges",
                 "attalpresident-2026-10-10-meeting-lyon-pacte-jeunesse",
                 "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Formation en trois ans.",
+              "after": "Échéance précisée à 2030.",
+              "note": "Complément documentaire du calendrier, sans date de changement de position supposée.",
+              "sourceIds": [
+                "attal-2026-12-10-ia-salaires"
               ]
             }
           ]
@@ -9500,13 +9558,14 @@
           "themeKey": "num",
           "subthemeKey": "num-souverainete",
           "title": "Plan de 200 Md€ pour la puissance de calcul",
-          "detail": "Gabriel Attal propose un plan de 200 milliards d'euros pour la puissance de calcul et le développement de champions français et européens grâce à la commande publique. Mesures présentées au meeting de Lyon du 10 octobre 2026.",
+          "detail": "Gabriel Attal propose un plan de 200 milliards d'euros pour la puissance de calcul et le développement de champions français et européens grâce à la commande publique. Mesures présentées au meeting de Lyon du 10 octobre 2026. Le compte rendu officiel du 10 décembre précise l’horizon 2040 et un financement à parité public-privé.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-11",
-          "lastChanged": "2026-10-11",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-12-10-ia-salaires"
           ],
           "history": [
             {
@@ -9514,6 +9573,16 @@
               "type": "ajout",
               "sourceIds": [
                 "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Plan de 200 Md€ sans horizon ni répartition public-privé précisés dans la fiche.",
+              "after": "Horizon 2040 ; financement à parité public-privé.",
+              "note": "Précision documentaire du financement et de l’horizon.",
+              "sourceIds": [
+                "attal-2026-12-10-ia-salaires"
               ]
             }
           ]
@@ -10094,13 +10163,14 @@
           "themeKey": "fis",
           "subthemeKey": "fis-revenu",
           "title": "Suppression de la CSG sur les salaires",
-          "detail": "Au débat LCI du 16 novembre 2026, Gabriel Attal a proposé de supprimer la CSG sur les salaires, pour un gain annoncé pouvant atteindre 270 € nets par mois, selon la dépêche AFP publiée par Boursorama.",
+          "detail": "Au débat LCI du 16 novembre 2026, Gabriel Attal a proposé de supprimer la CSG sur les salaires, pour un gain annoncé pouvant atteindre 270 € nets par mois, selon la dépêche AFP publiée par Boursorama. La page IA du 10 décembre précise les salaires inférieurs à 3 000 € bruts et une mise en œuvre dès l’été 2027.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-11-16",
-          "lastChanged": "2026-11-16",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
-            "boursorama-2026-11-16-hausse-smic-urss-melenchon-le-pen"
+            "boursorama-2026-11-16-hausse-smic-urss-melenchon-le-pen",
+            "attal-2026-12-10-ia-salaires"
           ],
           "history": [
             {
@@ -10109,6 +10179,16 @@
               "note": "Déclaration rapportée lors du débat LCI du 16 novembre 2026.",
               "sourceIds": [
                 "boursorama-2026-11-16-hausse-smic-urss-melenchon-le-pen"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Suppression de la CSG sans plafond salarial ni échéance dans la fiche.",
+              "after": "Salaires inférieurs à 3 000 € bruts ; été 2027.",
+              "note": "Précision issue du compte rendu de campagne daté du 10 décembre.",
+              "sourceIds": [
+                "attal-2026-12-10-ia-salaires"
               ]
             }
           ]
@@ -10251,6 +10331,98 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fis-credit-impot-productivite-ia",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Crédit d’impôt productivité pour l’adoption de l’IA",
+          "detail": "Propose de soutenir l’équipement des entreprises en IA, notamment des PME et ETI.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "attal-2026-12-10-ia-salaires"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-10-ia-salaires"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-num-revision-ai-act",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Révision de l’AI Act européen",
+          "detail": "Demande une révision du règlement européen sur l’IA pour favoriser la liberté d’entreprendre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "attal-2026-12-10-ia-salaires"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-10-ia-salaires"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-eco-hausse-salaires-50-pourcent-dix-ans",
+          "themeKey": "eco",
+          "subthemeKey": "eco-salaires",
+          "title": "Hausse des salaires de 50 % en dix ans",
+          "detail": "Fixe cet objectif dans son livret de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "attal-2026-12-10-ia-salaires"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-10-ia-salaires"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-places-filieres-partenaires-sociaux",
+          "themeKey": "edu",
+          "subthemeKey": "edu-sup",
+          "title": "Choix des nouvelles places de formation avec les partenaires sociaux",
+          "detail": "Souhaite les associer au choix des filières universitaires à développer pour répondre aux métiers qui recrutent.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "attal-2026-12-09-retraites-franceinfo"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-09-retraites-franceinfo"
               ]
             }
           ]
@@ -15093,6 +15265,121 @@
               "note": "Source non datée : date d'entrée dans le fichier."
             }
           ]
+        },
+        {
+          "id": "branco-ent-service-public-emploi-formation",
+          "themeKey": "ent",
+          "subthemeKey": "ent-chomage",
+          "title": "Service public de l’emploi et de la formation",
+          "detail": "Regrouper les missions locales, l’AFPA, les GRETA, France Travail, France Compétences et les moyens de formation professionnelle de l’Éducation nationale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-ent-demission-trois-mois-droits",
+          "themeKey": "ent",
+          "subthemeKey": "ent-chomage",
+          "title": "Trois mois d’assurance chômage après une démission",
+          "detail": "Ouvrir ces droits avec une limite quinquennale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-ent-syndicalisation-obligatoire",
+          "themeKey": "ent",
+          "subthemeKey": "ent-dialogue",
+          "title": "Syndicalisation obligatoire des travailleurs",
+          "detail": "Rendre l’adhésion syndicale obligatoire pour tout travailleur.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-ent-droits-sociaux-personne",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Droits sociaux rattachés à la personne",
+          "detail": "Rattacher les droits à la personne plutôt qu’à l’emploi, avec une progressivité au fil de la carrière.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-sec-prudhommes-tirage-au-sort",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Tirage au sort aux prud’hommes",
+          "detail": "Réformer les prud’hommes au profit du tirage au sort.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -19666,7 +19953,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "solutiondemocratique-nd-parrainage-2027"
+            "solutiondemocratique-nd-parrainage-2027",
+            "egger-nd-programme-presidentielle-2027"
           ],
           "history": [
             {
@@ -19689,7 +19977,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "solutiondemocratique-nd-parrainage-2027"
+            "solutiondemocratique-nd-parrainage-2027",
+            "egger-nd-programme-presidentielle-2027"
           ],
           "history": [
             {
@@ -19697,6 +19986,121 @@
               "type": "ajout",
               "sourceIds": [
                 "solutiondemocratique-nd-parrainage-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-fin-referendum-annuel-budget",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Référendum annuel sur la loi de finances",
+          "detail": "Soumettre le budget adopté par le Parlement au vote des citoyens ; aucun déficit sans leur consentement explicite.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-fin-depot-budget-septembre",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Dépôt du budget dès septembre",
+          "detail": "Demander un dépôt début septembre pour permettre un vote citoyen à la mi-décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-inst-conseil-constitutionnel-approbation-trois-cinquiemes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Approbation parlementaire des nominations au Conseil constitutionnel",
+          "detail": "Exiger trois cinquièmes de votes favorables dans les commissions compétentes des deux assemblées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-inst-dissolution-conditions",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Dissolution limitée à deux situations",
+          "detail": "Dissoudre si le Parlement ne peut former ou soutenir un gouvernement, ou sur demande citoyenne selon une procédure constitutionnelle à définir.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-inst-bilan-public-mensuel",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Bilan présidentiel public chaque mois",
+          "detail": "Présenter l’action gouvernementale, les lois votées et les traités en négociation, par écrit ou en conférence de presse.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
               ]
             }
           ]
@@ -25778,15 +26182,16 @@
           "themeKey": "imm",
           "subthemeKey": "imm-frontieres",
           "title": "Référendum constitutionnel sur l'immigration",
-          "detail": "Marine Le Pen propose de soumettre à référendum, sur le fondement de l'article 11 de la Constitution, la proposition de loi constitutionnelle « Citoyenneté-Identité-Immigration » qu'elle a présentée avec le groupe Rassemblement national et enregistrée à l'Assemblée nationale le 25 janvier 2024. Selon Harici, reprenant Le Monde du 18 août 2026, ce référendum serait organisé en même temps que le premier tour des élections législatives suivant la présidentielle.",
+          "detail": "Marine Le Pen propose de soumettre à référendum, sur le fondement de l'article 11 de la Constitution, la proposition de loi constitutionnelle « Citoyenneté-Identité-Immigration » qu'elle a présentée avec le groupe Rassemblement national et enregistrée à l'Assemblée nationale le 25 janvier 2024. Selon Harici, reprenant Le Monde du 18 août 2026, ce référendum serait organisé en même temps que le premier tour des élections législatives suivant la présidentielle. Dans l’entretien au Grand Continent du 9 décembre 2026, elle évoque une validation politique par les deux tours présidentiels, puis « sans doute » les deux tours législatifs, sans reconfirmer la simultanéité du référendum et des législatives. Aucun nouveau jour n’est fixé.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2024-01-25",
-          "lastChanged": "2024-01-25",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
             "assemblee-nationale-2024-01-25-pplc-n-2120-citoyennete",
             "publicsenat-2025-05-16-immigration-proposition-de-loi-ps",
-            "harici-com-2026-08-19-marine-le-pen-plans-french-constitutio"
+            "harici-com-2026-08-19-marine-le-pen-plans-french-constitutio",
+            "grandcontinent-2026-12-09-lepen-institutions"
           ],
           "history": [
             {
@@ -25794,6 +26199,16 @@
               "type": "ajout",
               "sourceIds": [
                 "assemblee-nationale-2024-01-25-pplc-n-2120-citoyennete"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Simultanéité du référendum et du premier tour législatif rapportée antérieurement.",
+              "after": "Simultanéité non reconfirmée dans l’entretien du 9 décembre ; calendrier à préciser.",
+              "note": "Nuance documentaire du calendrier ; aucune nouvelle date ni faisabilité juridique déduite.",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
               ]
             }
           ]
@@ -25920,15 +26335,16 @@
           "themeKey": "inst",
           "subthemeKey": "inst-referendum",
           "title": "Référendums sur la règle d'or budgétaire et sur l'immigration",
-          "detail": "Marine Le Pen annonce deux référendums : l'un sur une règle d'or budgétaire, dans les douze mois suivant l'élection (Public Sénat, 6 octobre 2026), l'autre sur la proposition de loi constitutionnelle « Citoyenneté-Identité-Immigration » enregistrée à l'Assemblée nationale le 25 janvier 2024, qu'elle prévoit d'organiser selon Harici, reprenant Le Monde, en même temps que le premier tour des élections législatives.",
+          "detail": "Marine Le Pen annonce deux référendums : l'un sur une règle d'or budgétaire, dans les douze mois suivant l'élection (Public Sénat, 6 octobre 2026), l'autre sur la proposition de loi constitutionnelle « Citoyenneté-Identité-Immigration » enregistrée à l'Assemblée nationale le 25 janvier 2024, qu'elle prévoit d'organiser selon Harici, reprenant Le Monde, en même temps que le premier tour des élections législatives. Dans l’entretien au Grand Continent du 9 décembre 2026, elle évoque une validation politique par les deux tours présidentiels, puis « sans doute » les deux tours législatifs, sans reconfirmer la simultanéité du référendum et des législatives. Aucun nouveau jour n’est fixé.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-19",
-          "lastChanged": "2026-08-19",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
             "publicsenat-2026-10-06-140-milliards-d-euros-d-economies",
             "assemblee-nationale-2024-01-25-pplc-n-2120-citoyennete",
-            "harici-com-2026-08-19-marine-le-pen-plans-french-constitutio"
+            "harici-com-2026-08-19-marine-le-pen-plans-french-constitutio",
+            "grandcontinent-2026-12-09-lepen-institutions"
           ],
           "history": [
             {
@@ -25937,6 +26353,16 @@
               "sourceIds": [
                 "publicsenat-2026-10-06-140-milliards-d-euros-d-economies",
                 "harici-com-2026-08-19-marine-le-pen-plans-french-constitutio"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Simultanéité du référendum et du premier tour législatif rapportée antérieurement.",
+              "after": "Simultanéité non reconfirmée dans l’entretien du 9 décembre ; calendrier à préciser.",
+              "note": "Nuance documentaire du calendrier ; aucune nouvelle date ni faisabilité juridique déduite.",
+              "sourceIds": [
+                "grandcontinent-2026-12-09-lepen-institutions"
               ]
             }
           ]
@@ -47908,13 +48334,14 @@
           "themeKey": "eco",
           "subthemeKey": "eco-prestations",
           "title": "Revenu d'incitation remplaçant RSA, prime d'activité et ASS",
-          "detail": "Bruno Retailleau propose un « revenu d'incitation » de 300 € par mois sans activité, réduit de 30 % du salaire en cas de reprise d'emploi, qui remplacerait le RSA, la prime d'activité et l'allocation de solidarité spécifique. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+          "detail": "Bruno Retailleau propose un revenu d’incitation à l’activité remplaçant le RSA, la prime d’activité et l’ASS. Sans activité ni revenu : 300 € par mois, complétés par 250 € dès quinze heures de formation ou de recherche d’emploi. En cas de reprise d’emploi, le complément diminue de 30 % du salaire et s’annule au-delà de 1 833 € de revenus d’activité mensuels, indépendamment de la situation familiale. Fiche officielle non datée, observée le 10 décembre 2026.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
-            "avecretailleau-nd-projet-de-bruno-retailleau-travail-et"
+            "avecretailleau-nd-projet-de-bruno-retailleau-travail-et",
+            "retailleau-nd-revenu-incitation-activite"
           ],
           "history": [
             {
@@ -47922,6 +48349,16 @@
               "type": "ajout",
               "sourceIds": [
                 "avecretailleau-nd-projet-de-bruno-retailleau-travail-et"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Base de 300 € et dégressivité de 30 % déjà recensées.",
+              "after": "Complément de 250 € après quinze heures ; extinction au-delà de 1 833 € de revenus d’activité.",
+              "note": "Complément documentaire du barème ; pas de changement de programme daté supposé.",
+              "sourceIds": [
+                "retailleau-nd-revenu-incitation-activite"
               ]
             }
           ]
@@ -50652,6 +51089,29 @@
               "type": "ajout",
               "sourceIds": [
                 "parisien-afp-2026-12-09-retailleau-palestine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-ent-suppression-minimum-24-heures",
+          "themeKey": "ent",
+          "subthemeKey": "ent-temps-travail",
+          "title": "Suppression du minimum légal de 24 heures à temps partiel",
+          "detail": "Supprimer ce minimum hebdomadaire sauf accord collectif. Page non datée observée le 10 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "retailleau-nd-revenu-incitation-activite"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-nd-revenu-incitation-activite"
               ]
             }
           ]
@@ -54080,13 +54540,14 @@
           "themeKey": "log",
           "subthemeKey": "log-construction",
           "title": "Production de deux millions de logements en cinq ans",
-          "detail": "Produire deux millions de logements en cinq ans. Page officielle non datée, observée le 1er décembre 2026.",
+          "detail": "Produire deux millions de logements en cinq ans. Page officielle non datée, observée le 1er décembre 2026. Au débat FNAIM du 8 décembre, son site précise un million dans le parc social et un million dans le privé.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-12-01",
-          "lastChanged": "2026-12-01",
+          "lastChanged": "2026-12-10",
           "sourceIds": [
-            "roussel-nd-logements-vacants-construction"
+            "roussel-nd-logements-vacants-construction",
+            "roussel-nd-actualites-campagne"
           ],
           "history": [
             {
@@ -54094,6 +54555,16 @@
               "type": "ajout",
               "sourceIds": [
                 "roussel-nd-logements-vacants-construction"
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "type": "modification",
+              "before": "Deux millions de logements, répartition non précisée.",
+              "after": "Un million sociaux et un million privés.",
+              "note": "Précision documentaire de la répartition, sans modification des relevés antérieurs de financement.",
+              "sourceIds": [
+                "roussel-nd-actualites-campagne"
               ]
             }
           ]
@@ -54482,6 +54953,75 @@
           "history": [
             {
               "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-actualites-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-log-renovation-cinq-milliards-annuels",
+          "themeKey": "log",
+          "subthemeKey": "log-construction",
+          "title": "5 Md€ supplémentaires par an pour la rénovation",
+          "detail": "Propose ce financement au débat FNAIM du 8 décembre, selon son site ; aucune affectation aux seuls bâtiments publics ou bailleurs n’est déduite.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "roussel-nd-actualites-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-actualites-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-log-encadrement-loyers-zones-tendues",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Encadrement des loyers dans les zones tendues",
+          "detail": "Défend cette proposition au débat FNAIM du 8 décembre, selon son site.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "roussel-nd-actualites-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-actualites-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-log-prets-taux-zero-accession",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Prêts à taux zéro pour l’accession à la propriété",
+          "detail": "Propose ces prêts pour permettre aux travailleurs d’acheter leur logement, sans conditions détaillées dans le compte rendu.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "roussel-nd-actualites-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
               "type": "ajout",
               "sourceIds": [
                 "roussel-nd-actualites-campagne"
@@ -69121,6 +69661,16 @@
               "melenchon2027-2026-01-22-laec-ch18-s4-affirmer-le-caractere",
               "melenchon2027-2026-01-22-laec-ch18-s5-garantir-la-souverainete"
             ]
+          },
+          "attal": {
+            "value": 1,
+            "note": "Demande de réviser l’AI Act pour favoriser la liberté d’entreprendre ; le volet des données personnelles n’est pas précisé.",
+            "measureIds": [
+              "attal-num-revision-ai-act"
+            ],
+            "sourceIds": [
+              "attal-2026-12-10-ia-salaires"
+            ]
           }
         }
       },
@@ -69395,6 +69945,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch7-s5-garantir-le-droit-au"
+            ]
+          },
+          "roussel": {
+            "value": 2,
+            "note": "Souhaite encadrer les loyers dans les zones tendues.",
+            "measureIds": [
+              "roussel-log-encadrement-loyers-zones-tendues"
+            ],
+            "sourceIds": [
+              "roussel-nd-actualites-campagne"
             ]
           }
         }
@@ -76008,6 +76568,16 @@
             ],
             "sourceIds": [
               "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            ]
+          },
+          "egger": {
+            "value": 1,
+            "note": "Prévoit trois cinquièmes de votes favorables pour les nominations au Conseil constitutionnel ; pas d’extension déduite aux autres fonctions.",
+            "measureIds": [
+              "egger-inst-conseil-constitutionnel-approbation-trois-cinquiemes"
+            ],
+            "sourceIds": [
+              "egger-nd-programme-presidentielle-2027"
             ]
           }
         }
@@ -89467,6 +90037,340 @@
           ]
         }
       ]
+    },
+    {
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-07",
+      "fieldworkEnd": "2026-12-09",
+      "publishedAt": "2026-12-10",
+      "population": "1 884 inscrits sur les listes électorales parmi 2 020 adultes représentatifs de la population française âgée de 18 ans et plus ; résultats parmi les certains d’aller voter ayant exprimé un choix.",
+      "sampleSize": 1884,
+      "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123014-resultats-ensemble.pdf",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "id": "ifop-fiducial-2026-12-10-t1",
+      "round": 1,
+      "method": "Questionnaire auto-administré en ligne ; quotas et stratification géographique ; redressements sociodémographique et politique. Colonne courante du rapport, recoupée avec la notice ; cinq scénarios distincts, hors rappels historiques.",
+      "margin": "Selon la notice : de ±0,4 à ±2,8 points selon le score et le scénario ; bases exprimées de 1 137 à 1 197.",
+      "hypotheses": [
+        {
+          "id": "offre-elargie",
+          "label": "Offre élargie ; Arthaud : « - » publié, sans valeur chiffrée ; base exprimée : 1 197",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "villepin",
+              "value": 1.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            },
+            {
+              "candidateId": "riner",
+              "value": 1.5
+            }
+          ]
+        },
+        {
+          "id": "quatre-candidats-droite-centre",
+          "label": "Quatre candidats de la droite et du centre ; base exprimée : 1 196",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "philippe-lisnard",
+          "label": "Édouard Philippe et David Lisnard ; base exprimée : 1 178",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 19
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "philippe-unique",
+          "label": "Édouard Philippe seul candidat de la droite et du centre ; base exprimée : 1 137",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 17
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "lisnard-unique",
+          "label": "David Lisnard seul candidat de la droite et du centre ; base exprimée : 1 155",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 23
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-07",
+      "fieldworkEnd": "2026-12-09",
+      "publishedAt": "2026-12-10",
+      "population": "1 884 inscrits sur les listes électorales parmi 2 020 adultes représentatifs de la population française âgée de 18 ans et plus ; résultats parmi les certains d’aller voter ayant exprimé un choix.",
+      "sampleSize": 1884,
+      "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123014-resultats-ensemble.pdf",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "id": "ifop-fiducial-2026-12-10-t2",
+      "round": 2,
+      "method": "Questionnaire auto-administré en ligne ; quotas, stratification géographique, redressements sociodémographique et politique. Quatre duels repris du rapport et recoupés avec la notice ; bases exprimées propres à chaque duel.",
+      "margin": "Selon la notice : ±3,0 points Mélenchon–Le Pen ; ±2,9 Glucksmann–Le Pen ; ±3,0 Philippe–Le Pen ; ±3,1 Lisnard–Le Pen.",
+      "hypotheses": [
+        {
+          "id": "melenchon-lepen",
+          "label": "Jean-Luc Mélenchon / Marine Le Pen ; base exprimée : 956",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 33
+            },
+            {
+              "candidateId": "lepen",
+              "value": 67
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-lepen",
+          "label": "Raphaël Glucksmann / Marine Le Pen ; base exprimée : 1099",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 44
+            },
+            {
+              "candidateId": "lepen",
+              "value": 56
+            }
+          ]
+        },
+        {
+          "id": "philippe-lepen",
+          "label": "Édouard Philippe / Marine Le Pen ; base exprimée : 982",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 43
+            },
+            {
+              "candidateId": "lepen",
+              "value": 57
+            }
+          ]
+        },
+        {
+          "id": "lisnard-lepen",
+          "label": "David Lisnard / Marine Le Pen ; base exprimée : 982",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 50
+            },
+            {
+              "candidateId": "lepen",
+              "value": 50
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -91310,9 +92214,39 @@
       "sourceIds": [
         "parisien-2026-12-09-tondelier-49-3"
       ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-12-09",
+      "date": "2026-12-09",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "Dans son entretien à franceinfo du 9 décembre, défend une réorientation des dépenses publiques, selon le compte rendu de son équipe de campagne.",
+      "quote": "« Je veux changer un modèle qui, aujourd’hui, sacrifie l’avenir au présent »",
+      "sourceIds": [
+        "attal-2026-12-09-retraites-franceinfo"
+      ]
+    },
+    {
+      "id": "evt-roussel-declaration-2026-12-08",
+      "date": "2026-12-08",
+      "type": "declaration",
+      "candidateIds": [
+        "roussel"
+      ],
+      "text": "Au débat FNAIM du 8 décembre, défend l’accession des travailleurs à la propriété, selon son site de campagne.",
+      "quote": "« Avant, un ouvrier qui travaillait à l'usine pouvait acheter sa maison »",
+      "sourceIds": [
+        "roussel-nd-actualites-campagne"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-10",
+      "text": "Veille du 10 décembre depuis le journal du 9 décembre, par recherche web en direct et ouverture des sources le jour même. Sondages : une enquête Ifop-Fiducial pour LCI et Sud Radio ajoutée dans deux objets (terrain du 7 au 9 décembre ; cinq hypothèses de premier tour et quatre duels). Rapport téléchargé directement chez Ifop après échec du lecteur web, recoupé avec la notice 10423 ; bases exprimées et marges propres aux scénarios conservées. Le tiret publié pour Arthaud dans l’offre élargie n’est pas converti en zéro. Notices 10420 Harris et 10422 Odoxa examinées : potentiels électoraux ou perceptions des chances de victoire, pas d’intentions de vote à ajouter. L’enquête OpinionWay signalée par des agrégateurs n’est pas saisie faute de rapport ou notice du jour vérifiés. Mesures : 18 ajouts (Gabriel Attal : 4 ; Juan Branco : 5 ; Clara Egger : 5 ; Bruno Retailleau : 1 ; Fabien Roussel : 3) et 8 précisions documentées (Attal : 4 ; Retailleau : 1 ; Roussel : 1 ; Marine Le Pen : 2). Attal : pages de campagne datées des 9 et 10 décembre sur l’IA, les salaires, la formation et le travail. Les fiches détaillées IA ne sont pas exploitées après refus d’accès ; le compte rendu daté fournit les précisions retenues. La fiche historique du droit au brut affiche 250 € et début 2027, tandis que les comptes rendus récents indiquent 270 € et été 2027 ; ces derniers sont retenus sans effacer les sources antérieures. Branco et Egger : rattrapage ciblé de documents officiels non datés, observés aujourd’hui, sans date de publication déduite de leur URL ni transcription intégrale des programmes. Les mécanismes institutionnels restent présentés comme leurs propositions, sans validation juridique de leur application. Retailleau : complément du barème du revenu d’incitation et minimum horaire du temps partiel ; pas d’annonce nouvelle datée supposée. Roussel : compte rendu du débat FNAIM du 8 décembre ; les 5 Md€ annuels de rénovation ne sont ni affectés aux seuls bâtiments publics ni additionnés aux enveloppes précédentes. La répartition des deux millions de logements est précisée sans doublonner les objectifs annuels déjà suivis. Le Pen : l’entretien au Grand Continent du 9 décembre ne reconfirme pas la simultanéité de son référendum avec le premier tour législatif ; aucune nouvelle date n’est déduite. Cinq mesures reçoivent une source de confirmation sans changement de texte. Aucun identifiant renommé, aucune mesure supprimée ou abandonnée, historiques conservés. Questionnaire : deux positions du test ajoutées (AI Act : Attal, soutien partiel car les données personnelles ne sont pas précisées ; loyers : Roussel) et une de banque (Egger : majorité qualifiée pour les nominations au Conseil constitutionnel, sans extension aux autres postes). Aucun énoncé ni version modifié. Rotation des thèmes entreprises et emploi, fiscalité, finances publiques, numérique, logement et institutions ; pas d’autre position déduite des orientations générales. Vie de la campagne : deux déclarations ajoutées, Attal (entretien franceinfo du 9 décembre) et Roussel (débat FNAIM du 8), premières de la semaine pour chacun. Le rappel publié le 10 décembre des propos d’Attal du 4 décembre ne devient pas une nouvelle déclaration du jour. Pas de deuxième déclaration pour les candidats déjà suivis depuis le 7 décembre. Rotation documentaire complémentaire : Nathalie Arthaud (site et index des éditoriaux de Lutte ouvrière), Philippe Herlin (déprogramme), Gilles Platret (site personnel, consacré à ses ouvrages), Lydie Massard (site UDB), Édouard Philippe, David Lisnard, Jean-Luc Mélenchon, Raphaël Glucksmann et Marine Tondelier dans la presse. Aucun changement relevé pour eux dans ce périmètre ; les articles de presse ouverts ne sont pas traités comme des programmes complets. Le vote interne des Écologistes est encore en cours, sans retrait acquis. Repérage nominatif complémentaire : Jean Lassalle, Francis Lalanne, Sylvain Durif, Éric Zemmour, Florian Philippot et les candidatures supplémentaires signalées par les agrégateurs ; aucun ajout fondé sur ceux-ci seuls. Le retrait de Massard demeure à confirmer par une source primaire ou de presse accessible. Parrainages : aucun total chiffré nouveau vérifié ; la page d’Egger fournit des témoignages et un formulaire d’intérêt, pas un décompte de promesses. Conseil constitutionnel inaccessible, aucun décompte officiel nouveau déclaré vérifié. Agenda : Service Public et info.gouv.fr contrôlés, dates des 18 avril et 2 mai maintenues. Les nouvelles consultations sur le calendrier ne constituent pas une modification officielle. Le compte rendu du Conseil des ministres du 9 décembre n’a pas pu être ouvert ; aucune échéance de dématérialisation ajoutée sur le seul résultat de recherche. Aucune autre échéance officielle ni débat confirmé ajouté. Cette passe poursuit la rotation hebdomadaire ; les thèmes et candidats non approfondis restent à revoir. Les anciennes sources non référencées sont conservées pour stabilité."
+    },
     {
       "date": "2026-12-09",
       "text": "Veille du 9 décembre depuis le journal du 8 décembre, avec recherche web en direct et ouverture des sources le jour même. Mesures : 39 ajouts (Marine Le Pen : 13 ; Bruno Retailleau : 3 ; Marine Tondelier : 1 ; Mélody Delmur : 14 ; Natacha Polony : 7 ; Sébastien Bonnal : 1). Le Pen : entretien institutionnel au Grand Continent, recoupé avec les articles du Parisien ; le seuil citoyen de deux millions est un ajout au recensement, aucune ancienne mesure du fichier ne donnant 500 000. Le caractère renouvelable du septennat reste indécis. Les mécanismes constitutionnels sont présentés comme ses propositions, sans validation juridique de leur application. Retailleau : positions sur la Palestine et les sanctions, issues de ses propos à l’APDF rapportés par l’AFP. Tondelier : suppression du 49.3, entretien LCI rapporté par Le Parisien. Rattrapage documentaire : chapitres santé, retraites, éducation et famille d’As de Cœur ; programme porté par sa présidente et candidate Delmur, sans date de publication déduite du chemin du PDF. Le livret est téléchargé directement après échec du lecteur de navigation. Aucune position précise sur un âge légal de retraite ou sur l’abrogation de la loi de fin de vie n’est déduite de ses formulations. Les versions incompatibles du remboursement des médecines complémentaires ne sont pas arbitrées. Polony : fiches officielles soins et école ; pages non datées observées aujourd’hui, sans supposer une annonce nouvelle. Bonnal : autorisation vestimentaire dans le résumé du manifeste chez Librinova, daté du 5 octobre ; les réponses par courriel rapportées seulement par des comparateurs ne sont pas reprises. Deux sources de confirmation ajoutées à des mesures existantes (proportionnelle de Le Pen, programmation scolaire de Polony) ; aucun texte de mesure existante modifié, aucune mesure abandonnée ou supprimée. Questionnaire : une position du test et sept de la banque ajoutées, sans changer les énoncés ni la version. Rotation des thèmes institutions, politique étrangère, éducation, santé et retraites. Vie de la campagne : une déclaration de Tondelier, première de la semaine du 7 décembre. Pas de seconde déclaration pour Le Pen, Retailleau ou Philippe, déjà suivis cette semaine. Aucun statut modifié ; le vote interne des Écologistes reste à venir. Les soutiens de personnes non candidates ne sont pas des retraits de candidats. Revue complémentaire : Philippe et Lisnard dans la presse, Attal sur ses déclarations budgétaires et d’alliance, Philippot sur la page et le PDF officiels de son projet ; aucun changement relevé dans ce périmètre pour eux. Repérage Platret, Durif, Bonnal et Delmur par recherche nominative ; le site de Durif est en maintenance, aucune absence de proposition n’en est déduite. Sondages : index de la Commission contrôlé ; dernière intention de vote, Odoxa du 8 décembre, déjà intégrée. Notice 10418 sur la défense examinée : jugements thématiques, aucun sondage d’intention de vote supplémentaire. Parrainages : revue de LCP du 25 novembre et recherche des annonces récentes ; aucun relevé ajouté. La centaine annoncée par Riner le 25 novembre précède le relevé déjà publié du 29 novembre : pas d’insertion rétrospective dans le suivi. Le chiffre de Zemmour est attribué au mois d’octobre sans jour précis ; la moitié évoquée par Polony n’est pas transformée en nombre annoncé. Objectifs et soutiens citoyens ne sont pas des promesses d’élus. Agenda : info.gouv.fr confirme les dates des 18 avril et 2 mai ; source de confirmation ajoutée. Les consultations annoncées par l’exécutif ne valent pas modification officielle. Aucune nouvelle échéance ni débat daté ajouté. Limites : Service Public et le site de Durif en maintenance ; Conseil constitutionnel inaccessible ; aucune donnée officielle nouvelle de parrainage déclarée vérifiée. La rotation hebdomadaire se poursuit ; cette passe n’est pas une transcription intégrale des programmes. Les sources et historiques publiés sont conservés."
