@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T20:07:34Z",
+  "updatedAt": "2026-12-12T20:14:54Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6758,6 +6758,70 @@
       "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/",
       "kind": "presse",
       "date": "2026-12-03"
+    },
+    "lcp-2026-12-03-panorama-candidatures": {
+      "title": "Présidentielle 2027: la liste des candidats déclarés et potentiels",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "kind": "presse",
+      "date": "2026-12-03"
+    },
+    "billetdoux-candidature-constat-2026-12-12": {
+      "title": "billetdoux2027.fr",
+      "publisher": "Campagne d’Augustin Billetdoux",
+      "url": "https://billetdoux2027.fr/",
+      "kind": "discours"
+    },
+    "harmattan-billetdoux-biographie": {
+      "title": "Augustin Billetdoux",
+      "publisher": "Éditions L’Harmattan",
+      "url": "https://www.editions-harmattan.fr/catalogue/auteur/augustin-billetdoux/29069",
+      "kind": "presse"
+    },
+    "collovati-programme-constat-2026-12-12": {
+      "title": "Election présidentielle 2027",
+      "publisher": "Christian Collovati",
+      "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+      "kind": "programme"
+    },
+    "cheve-candidature-constat-2026-12-12": {
+      "title": "Joël Chevé · Présidentielle 2027 (site officiel)",
+      "publisher": "La France Adulte",
+      "url": "https://www.lafranceadulte.fr/",
+      "kind": "programme"
+    },
+    "cheve-programme-constat-2026-12-12": {
+      "title": "Programme de Joël Chevé · Présidentielle 2027",
+      "publisher": "La France Adulte",
+      "url": "https://www.lafranceadulte.fr/programme/",
+      "kind": "programme"
+    },
+    "cheve-lettre-ouverte-2026": {
+      "title": "Lettre ouverte de Joël Chevé · Présidentielle 2027",
+      "publisher": "La France Adulte",
+      "url": "https://www.lafranceadulte.fr/avis/",
+      "kind": "programme"
+    },
+    "bfm-2026-12-04-barrot-vote-16-ans": {
+      "title": "Présidentielle: Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères, est pour “instaurer le vote à 16 ans”",
+      "publisher": "BFMTV et RMC (Dailymotion)",
+      "url": "https://www.dailymotion.com/video/xc28pt6",
+      "kind": "entretien",
+      "date": "2026-12-04"
+    },
+    "ladepeche-2026-12-12-direct-campagne": {
+      "title": "DIRECT. Présidentielle 2027 : David Lisnard est \"le contrebandier du macronisme\", estime le président du RN Jordan Bardella",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/12/direct-presidentielle-2027-jean-luc-melenchon-en-martinique-emmanuel-macron-en-guadeloupe-le-leader-lfi-tacle-la-tournee-dexcuses-du-chef-de-letat-13698407.php",
+      "kind": "presse",
+      "date": "2026-12-12"
+    },
+    "tf1info-2026-12-12-polony-meeting": {
+      "title": "L'arrivée de Natacha Polony à son premier meeting dans le 12e arrondissement de Paris",
+      "publisher": "TF1 Info",
+      "url": "https://www.tf1info.fr/politique/videos/video-l-arrivee-de-natacha-polony-a-son-premier-meeting-dans-le-12e-arrondissement-de-paris-96066-2481556.html",
+      "kind": "presse",
+      "date": "2026-12-12"
     }
   },
   "candidates": [
@@ -11270,6 +11334,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "barrot-inst-vote-16-ans",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Droit de vote dès 16 ans",
+          "detail": "Soutient son instauration par référendum avant d’éventuelles législatives suivant la présidentielle, dans l’entretien BFMTV-RMC du 4 décembre.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "bfm-2026-12-04-barrot-vote-16-ans"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "bfm-2026-12-04-barrot-vote-16-ans"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "barrot-inst-proportionnelle-referendum",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Instauration de la proportionnelle par référendum",
+          "detail": "Demande aux candidats de convoquer ce référendum avant d’éventuelles législatives suivant la présidentielle ; ne précise pas le degré de proportionnelle.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-04",
+          "lastChanged": "2026-12-04",
+          "sourceIds": [
+            "bfm-2026-12-04-barrot-vote-16-ans"
+          ],
+          "history": [
+            {
+              "date": "2026-12-04",
+              "type": "ajout",
+              "sourceIds": [
+                "bfm-2026-12-04-barrot-vote-16-ans"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -13214,6 +13324,39 @@
         }
       ],
       "websiteUrl": "https://www.nousfrance.fr/"
+    },
+    {
+      "id": "billetdoux",
+      "firstName": "Augustin",
+      "lastName": "Billetdoux",
+      "sortName": "billetdoux",
+      "party": "Sans étiquette",
+      "partyShort": "SE",
+      "status": "declare",
+      "statusDate": "2026-12-12",
+      "statusSourceIds": [
+        "lcp-2026-12-03-panorama-candidatures",
+        "billetdoux-candidature-constat-2026-12-12",
+        "harmattan-billetdoux-biographie"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-12-12",
+          "status": "declare",
+          "note": "Candidature déjà recensée par LCP le 3 décembre, confirmée sur le site officiel consulté le 12 décembre ; date exacte de l’annonce non établie. Date de statut : constat documentaire, pas date supposée de déclaration.",
+          "sourceIds": [
+            "lcp-2026-12-03-panorama-candidatures",
+            "billetdoux-candidature-constat-2026-12-12"
+          ]
+        }
+      ],
+      "bio": "Auteur et cadre en ONG, diplômé de Sciences Po Bordeaux et de University College London selon sa notice d’éditeur. A travaillé quatre ans comme conseiller d’élu à l’Assemblée nationale. Son site annonce sa candidature à la présidentielle.",
+      "currentRoles": [
+        "Cadre en ONG"
+      ],
+      "websiteUrl": "https://billetdoux2027.fr/",
+      "measures": [],
+      "birthYear": 1986
     },
     {
       "id": "bonnal",
@@ -17262,6 +17405,259 @@
       ],
       "websiteUrl": "https://www.la-convention.fr/",
       "programmeUrl": "https://www.la-convention.fr/lettre"
+    },
+    {
+      "id": "cheve",
+      "firstName": "Joël",
+      "lastName": "Chevé",
+      "sortName": "cheve",
+      "party": "La France Adulte",
+      "partyShort": "LaFA",
+      "status": "declare",
+      "statusDate": "2026-12-12",
+      "statusSourceIds": [
+        "lcp-2026-12-03-panorama-candidatures",
+        "cheve-candidature-constat-2026-12-12",
+        "cheve-lettre-ouverte-2026"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-12-12",
+          "status": "declare",
+          "note": "Candidature déjà recensée par LCP le 3 décembre, confirmée sur le site officiel consulté le 12 décembre ; date exacte de l’annonce non établie. Date de statut : constat documentaire, pas date supposée de déclaration.",
+          "sourceIds": [
+            "lcp-2026-12-03-panorama-candidatures",
+            "cheve-candidature-constat-2026-12-12"
+          ]
+        }
+      ],
+      "bio": "Kinésithérapeute, président et fondateur de La France Adulte. Présente sa candidature à la présidentielle autour d’un dispositif de dialogue entre citoyens et État.",
+      "currentRoles": [
+        "Président de La France Adulte",
+        "Kinésithérapeute"
+      ],
+      "websiteUrl": "https://www.lafranceadulte.fr/",
+      "measures": [
+        {
+          "id": "cheve-inst-remontee-citoyenne",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Création d’une « Remontée Citoyenne » permanente",
+          "detail": "Sept types de requêtes adressées à l’État, en ligne, en mairie ou avec un médiateur : avis, signalements, questions et propositions notamment.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "cheve-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "cheve-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cheve-inst-redistribution-roles-executifs",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Redistribution des rôles exécutifs",
+          "detail": "Le gouvernement garderait le pouvoir réglementaire ; les collectivités géreraient le dispositif citoyen et les services déconcentrés coordonneraient l’administration.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "cheve-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "cheve-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cheve-inst-experimentation-territoriale-2028",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Expérimentation territoriale en 2028",
+          "detail": "Après préparation en 2027, prévoit une expérimentation sous conditions juridiques et un bilan indépendant en 2029.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "cheve-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "cheve-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cheve-inst-revision-conditionnelle-2030",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Révision constitutionnelle éventuelle en 2030",
+          "detail": "Envisage le Congrès ou un référendum si la séparation des tâches exécutives exige une révision, puis un déploiement national conditionnel en 2031.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "cheve-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "cheve-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        }
+      ],
+      "programmeUrl": "https://www.lafranceadulte.fr/programme/"
+    },
+    {
+      "id": "collovati",
+      "firstName": "Christian",
+      "lastName": "Collovati",
+      "sortName": "collovati",
+      "party": "Sans étiquette",
+      "partyShort": "SE",
+      "status": "declare",
+      "statusDate": "2026-12-12",
+      "statusSourceIds": [
+        "lcp-2026-12-03-panorama-candidatures",
+        "collovati-programme-constat-2026-12-12"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-12-12",
+          "status": "declare",
+          "note": "Candidature déjà recensée par LCP le 3 décembre, confirmée sur le site officiel consulté le 12 décembre ; date exacte de l’annonce non établie. Date de statut : constat documentaire, pas date supposée de déclaration.",
+          "sourceIds": [
+            "lcp-2026-12-03-panorama-candidatures",
+            "collovati-programme-constat-2026-12-12"
+          ]
+        }
+      ],
+      "bio": "Ancien officier marinier et sous-marinier, il indique avoir servi vingt-cinq ans dans la Marine nationale. Salarié du secteur privé, il présente une candidature sans parti.",
+      "currentRoles": [
+        "Salarié du secteur privé"
+      ],
+      "websiteUrl": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+      "measures": [
+        {
+          "id": "collovati-ret-172-trimestres-sans-age",
+          "themeKey": "ret",
+          "subthemeKey": "ret-age",
+          "title": "Retraite après 172 trimestres, sans âge de départ fixé",
+          "detail": "Prévoit une décote en cas de départ avant cette durée.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-ret-capitalisation-complementaire",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Capitalisation complémentaire à la répartition",
+          "detail": "Demande aux salariés de constituer un patrimoine pour compléter leur pension.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-ent-retour-39-heures",
+          "themeKey": "ent",
+          "subthemeKey": "ent-temps-travail",
+          "title": "Retour aux 39 heures",
+          "detail": "Propose de mettre fin aux 35 heures.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-agr-interdiction-neonicotinoides",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Interdiction des insecticides néonicotinoïdes",
+          "detail": "Prévoit le contrôle des produits importés au regard de cette interdiction.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-12",
+          "lastChanged": "2026-12-12",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        }
+      ],
+      "birthYear": 1967,
+      "programmeUrl": "https://www.xn--lepeuplefranais2027-hyb.fr/"
     },
     {
       "id": "couchon",
@@ -48784,6 +49180,15 @@
           "sourceIds": [
             "leparisien-2026-11-06-course-parrainages"
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "count": 300,
+          "kind": "annonce",
+          "sourceIds": [
+            "ladepeche-2026-12-12-direct-campagne",
+            "tf1info-2026-12-12-polony-meeting"
+          ]
         }
       ],
       "websiteUrl": "https://www.npolony.fr/"
@@ -66560,6 +66965,16 @@
             "sourceIds": [
               "lcp-2026-11-10-que-propose-teddy-riner"
             ]
+          },
+          "collovati": {
+            "value": 2,
+            "note": "Propose un patrimoine capitalisé complétant la retraite par répartition.",
+            "measureIds": [
+              "collovati-ret-capitalisation-complementaire"
+            ],
+            "sourceIds": [
+              "collovati-programme-constat-2026-12-12"
+            ]
           }
         }
       },
@@ -70488,6 +70903,16 @@
             ],
             "sourceIds": [
               "publicsenat-2026-12-06-glucksmann-meeting"
+            ]
+          },
+          "barrot": {
+            "value": 2,
+            "note": "Demande un référendum pour instaurer la proportionnelle, sans en préciser le degré.",
+            "measureIds": [
+              "barrot-inst-proportionnelle-referendum"
+            ],
+            "sourceIds": [
+              "bfm-2026-12-04-barrot-vote-16-ans"
             ]
           }
         }
@@ -77383,6 +77808,16 @@
             ],
             "sourceIds": [
               "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol"
+            ]
+          },
+          "barrot": {
+            "value": 2,
+            "note": "Se prononce explicitement pour le droit de vote à 16 ans.",
+            "measureIds": [
+              "barrot-inst-vote-16-ans"
+            ],
+            "sourceIds": [
+              "bfm-2026-12-04-barrot-vote-16-ans"
             ]
           }
         }
@@ -93624,9 +94059,65 @@
       "sourceIds": [
         "reuters-2026-12-11-lisnard-france2"
       ]
+    },
+    {
+      "id": "evt-billetdoux-candidature-2026-12-12",
+      "date": "2026-12-12",
+      "type": "candidature",
+      "candidateIds": [
+        "billetdoux"
+      ],
+      "text": "Se présente comme candidat sur son site officiel. Candidature déjà recensée par LCP le 3 décembre ; ajout daté du constat du 12 décembre, la date exacte de l’annonce n’étant pas établie.",
+      "sourceIds": [
+        "lcp-2026-12-03-panorama-candidatures",
+        "billetdoux-candidature-constat-2026-12-12"
+      ]
+    },
+    {
+      "id": "evt-collovati-candidature-2026-12-12",
+      "date": "2026-12-12",
+      "type": "candidature",
+      "candidateIds": [
+        "collovati"
+      ],
+      "text": "Se présente comme candidat sur son site officiel. Candidature déjà recensée par LCP le 3 décembre ; ajout daté du constat du 12 décembre, la date exacte de l’annonce n’étant pas établie.",
+      "sourceIds": [
+        "lcp-2026-12-03-panorama-candidatures",
+        "collovati-programme-constat-2026-12-12"
+      ]
+    },
+    {
+      "id": "evt-cheve-candidature-2026-12-12",
+      "date": "2026-12-12",
+      "type": "candidature",
+      "candidateIds": [
+        "cheve"
+      ],
+      "text": "Se présente comme candidat sur son site officiel. Candidature déjà recensée par LCP le 3 décembre ; ajout daté du constat du 12 décembre, la date exacte de l’annonce n’étant pas établie.",
+      "sourceIds": [
+        "lcp-2026-12-03-panorama-candidatures",
+        "cheve-candidature-constat-2026-12-12"
+      ]
+    },
+    {
+      "id": "evt-polony-declaration-2026-12-12",
+      "date": "2026-12-12",
+      "type": "declaration",
+      "candidateIds": [
+        "polony"
+      ],
+      "text": "Sur franceinfo le 12 décembre, annonce avoir dépassé 300 promesses de parrainage, selon La Dépêche du Midi.",
+      "quote": "« Nous avons dépassé les 300 [promesses] de parrainage »",
+      "sourceIds": [
+        "ladepeche-2026-12-12-direct-campagne"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-12",
+      "text": "Veille du 12 décembre depuis le journal du 11, par recherche web en direct et ouverture des sources le jour même. Parrainages : Polony annonce avoir dépassé 300 promesses sur franceinfo ; relevé de 300 ajouté, recoupé avec TF1 Info. Il ne s’agit pas de signatures validées. Une déclaration ajoutée, première de la semaine pour elle ; pas de fait de franchissement des 500. Candidatures, rattrapage : Billetdoux, Chevé et Collovati ajoutés après lecture du panorama LCP mis à jour le 3 décembre et de leurs sites. Les dates exactes d’annonce ne sont pas établies : statut et fait de candidature datés du constat documentaire du 12 décembre, explicitement identifié, sans présenter ces candidatures comme annoncées aujourd’hui. Biographies recoupées avec la notice L’Harmattan pour Billetdoux, le site personnel pour Collovati et la lettre ouverte de Chevé. Mesures : 10 ajouts, Barrot 2, Chevé 4, Collovati 4. Barrot : rattrapage de l’entretien BFMTV-RMC du 4 décembre, transcription publiée par BFM sur Dailymotion, sur le vote à 16 ans et la proportionnelle par référendum ; degré de proportionnelle non précisé. Chevé : dispositif citoyen, redistribution administrative et calendrier conditionnel ; site, programme et lettre téléchargés et lus directement après échec du lecteur web. Collovati : premiers thèmes retraites, travail et agriculture ; page non datée. Pour les deux programmes, date du constat, sans date de publication déduite de l’indexation ni transcription exhaustive. Questionnaire : deux positions du test (Barrot, proportionnelle ; Collovati, capitalisation) et une de banque (Barrot, vote à 16 ans). Rotation institutions, retraites, emploi et agriculture ; aucun énoncé ni version modifié. Aucun texte de mesure existante modifié, aucun historique réécrit. Sondages : index de la Commission et notice 10428 examinés ; laïcité en Occitanie, pas d’intentions de vote. Aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés, dates des 18 avril et 2 mai maintenues ; aucun débat ni échéance nouvelle confirmé. Campagne : Tondelier attend le vote des adhérents, aucun retrait acquis. Le direct de La Dépêche couvre aussi Le Pen, Mélenchon, Lisnard, Philippe, Riner, Zemmour et Roussel ; déplacements et commentaires ne deviennent pas des mesures. Les annonces bancaires de Le Pen sont déjà recensées, Euronews ouvert en confirmation documentaire sans doublon. Le Parisien sur Lisnard est limité à sa partie accessible : aucune proposition déduite du titre ou de la partie réservée. Rotation complémentaire : Arthaud (site), Becht (accueil et thèmes visibles), Mathieu (accueil), Mlekuz (calendrier du programme), Barrot (France Diplomatie et Le Parisien), Breton et Pigasse (panorama LCP), Rousseau (article Entrevue du 12 décembre et page de l’Assemblée). Aucun changement supplémentaire établi dans ces pages ; cette passe ne vaut pas lecture exhaustive de leurs programmes. Valls : Le Parisien rapporte un renoncement à la mi-octobre sans jour précis ; recherche de l’entretien original non concluante, pas de date d’annonce inventée ni de statut modifié aujourd’hui. Les autres candidats restent dans la rotation des journaux précédents. Limites : Conseil constitutionnel et publication franceinfo sur X inaccessibles ; aucun nouveau décompte officiel déclaré vérifié. Les anciennes URL PDF de La France Adulte sont inaccessibles, les pages actuelles ont été lues directement ; aucun contenu tiré d’un document inaccessible. Aucun candidat ni mesure supprimés, sources et historiques conservés, y compris les deux sources déjà non référencées."
+    },
     {
       "date": "2026-12-11",
       "text": "Veille du 11 décembre depuis le journal du 10, par recherche web en direct et ouverture des sources le jour même. Sondages : enquête OpinionWay pour Les Echos et Radio Classique du 10 décembre ajoutée, trois hypothèses de premier tour, terrain des 8 et 9. Rapport de l’institut téléchargé et lu directement après échec du lecteur web, recoupé avec la notice 10424 ouverte à la Commission. Divergence 945 inscrits dans le rapport / 944 dans la notice conservée explicitement ; bases de 663 certains de voter puis 614, 598 et 614 exprimés documentées. Le score de Riner publié < 1 % est omis du tableau numérique et mentionné dans chaque hypothèse ; il ne devient ni zéro ni estimation. Aucune moyenne ni projection PRISME saisie. Notices 10425 Verian et 10426 Cluster17 examinées : stature et popularité, pas d’intentions de vote supplémentaires. Mesures : 43 ajouts (attal : 22 ; lisnard : 4 ; philippe : 1 ; polony : 11 ; rohou : 5) et 6 précisions avec nouvelle entrée d’historique. Attal : rattrapage du plan sur les violences sexuelles sur enfants, présenté le 25 novembre et résumé par son équipe le 11 décembre ; aucun fait de campagne nouveau daté du 25 novembre ajouté. Les premiers résultats sous 48 heures précisent la mesure auparavant consacrée au premier acte ; le calendrier de procédure est précisé. Les deux anciennes fiches des réductions de peine sont conservées et confirmées, sans nouveau doublon. Agriculture et énergie : entretien du 10 décembre à La Manche Libre, repris par l’équipe ; cadence nucléaire et sortie des fossiles précisées. Logement et fiscalité : compte rendu du 11 décembre de l’entretien Aktionnaire du 2 décembre. La taxation internationale proposée n’est pas assimilée à la taxe Zucman ni à un abandon explicite de son ancien engagement fiscal. Lisnard : entretien sur France 2 du 10 décembre, rapporté par Reuters chez Boursorama ; déchéance des binationaux récemment naturalisés recoupée avec le passage accessible de la dépêche AFP chez Mediapart. Désindexation précisée comme partielle et provisoire ; réduction de 400 000 fonctionnaires distincte du transfert de 450 000 agents déjà suivi. La concurrence entre assureurs reçoit une confirmation sans doublon. Le direct franceinfo et Reuters en accès direct sont indisponibles. Polony : complément ciblé du livret de décembre, non daté au jour près, observé le 11 ; aucune date de publication déduite de l’indexation. Le montant salarial de 250 € jusqu’à 4 500 € bruts et son financement précisent la fiche historique de hausse de 20 à 30 %, sans effacer cette annonce. Industrie, loyers, automatisation, référendums citoyens, médecine, désindexation et déficit complétés ; la suite des volets école, immigration, eau, enfance et financement reste à approfondir par rotation, sans transcription intégrale du livret. Philippe : votations annuelles et article 11bis, entretien du 9 décembre rapporté par LCP le 11 ; aucune initiative citoyenne déduite de consultations dont le déclenchement citoyen n’est pas précisé. Rohou : rattrapage du projet officiel 2027, page non datée, sur expertise environnementale, terres agricoles, contrats écologiques et gouvernance sociale. Pas de changement de position déduit de formulations générales. Questionnaire : trois positions du test ajoutées pour Polony, une position de Lisnard précisée sans changement de valeur ; deux positions de banque ajoutées (médecine pour Polony, garantie des loyers pour Attal). Rotation des thèmes institutions, logement, retraites, santé, écologie, agriculture, sécurité, fiscalité et finances publiques ; pas d’énoncé ni de version modifié. Aucun avis sur la régulation des installations médicales dans les zones bien dotées déduit du seul service territorial. Candidatures et campagne : retrait de Massard du 9 septembre 2026 rattrapé, sur l’article de Toute l’Europe mis à jour le 3 décembre et ouvert aujourd’hui ; statut et fait de retrait concordants, ancienne histoire conservée. Une déclaration de Lisnard sur l’Ukraine ajoutée, première de la semaine du 7 décembre. Pas de deuxième déclaration pour Attal ou Philippe, déjà suivis cette semaine. Le Parisien confirme que le vote des Écologistes est toujours en cours : pas de retrait acquis de Tondelier. LCP sur le pourvoi de Le Pen : calendrier conditionnel, pas de décision nouvelle changeant son statut ; aucune date judiciaire conditionnelle ajoutée comme échéance officielle certaine. LCP sur Glucksmann : proportionnelle avant dissolution déjà recensée ; aucune proportionnelle intégrale ou mixte attribuée faute de choix arrêté. Revue complémentaire : Batho (accueil officiel, priorités et actualités visibles), Riner (accueil, engagements et agenda visible), Tondelier, Mélenchon, Glucksmann, Le Pen, Retailleau, Villepin, Philippe et Lisnard dans les sources de presse ouvertes ; aucun autre changement établi dans ce périmètre. Repérage complémentaire des statuts et de la rotation de Cazeneuve, Bertrand, Hollande, Lassalle, Arthaud, Asselineau, Becht, Branco, Dupont-Aignan, Egger, Kazib, Labib, Lalanne, Markovic, Mathieu, Mikolajczak, Philippot, Bouamrane et Ruffin dans Toute l’Europe ; cela ne vaut pas revue exhaustive de leurs programmes. Les autres personnes du fichier restent dans la rotation hebdomadaire documentée par les précédents journaux. Parrainages : recherche des annonces nouvelles et consultation des pages de campagne ; aucun nouveau total chiffré daté vérifié. Conseil constitutionnel inaccessible ; aucun décompte officiel nouveau déclaré vérifié. Agenda : info.gouv.fr contrôlé, dates des 18 avril et 2 mai maintenues ; aucun débat ni échéance supplémentaire confirmé. Aucun candidat ou mesure supprimés, aucune mesure abandonnée ni identifiant renommé. Historiques et anciennes sources conservés, y compris les deux sources déjà non référencées."
