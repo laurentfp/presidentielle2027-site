@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:14:54Z",
+  "updatedAt": "2026-12-13T20:06:29Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6822,6 +6822,40 @@
       "url": "https://www.tf1info.fr/politique/videos/video-l-arrivee-de-natacha-polony-a-son-premier-meeting-dans-le-12e-arrondissement-de-paris-96066-2481556.html",
       "kind": "presse",
       "date": "2026-12-12"
+    },
+    "publicsenat-2026-12-13-tondelier-alliance": {
+      "title": "« Je ne pense pas que Jean-Luc Mélenchon soit antisémite » : Marine Tondelier défend son alliance avec LFI",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/je-ne-pense-pas-que-jean-luc-melenchon-soit-antisemite-marine-tondelier-defend-son-alliance-avec-lfi",
+      "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "reuters-2026-12-13-lisnard-lyon": {
+      "title": "En meeting à Lyon, Lisnard entend libérer la \"France réelle\"",
+      "publisher": "Reuters / Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites-amp/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+      "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "afp-2026-12-13-lepen-mayotte": {
+      "title": "A Mayotte, Le Pen multiplie les promesses et met un coup de pression à Macron",
+      "publisher": "AFP / Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+      "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "ladepeche-2026-12-13-campagne": {
+      "title": "DIRECT. Présidentielle 2027 : \"Quelle est belle la nouvelle énergie pour la France\", lance David Lisnard en préambule de son meeting à Lyon",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/13/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-le-ralliement-a-la-candidature-de-jean-luc-melenchon-a-67-13701101.php",
+      "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "saforcada-nd-mon-programme": {
+      "title": "Mon programme | David Saforcada",
+      "publisher": "David Saforcada",
+      "url": "https://www.davidsaforcada.fr/mon-programme",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -28945,6 +28979,236 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lepen-san-hopital-pediatrique-mayotte",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Création d’un hôpital pédiatrique à Mayotte",
+          "detail": "Propose un hôpital pédiatrique avec urgences à Mayotte, lors de sa visite du 13 décembre, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-ecol-dotation-eau-outremer-18-mois",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Dotation pour l’eau dans les Outre-mer et objectif de rétablissement en dix-huit mois",
+          "detail": "À Mayotte, propose une dotation d’État dans un budget rectificatif mi-2027, gérée par les préfets, avec un objectif d’accès rétabli sous dix-huit mois, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-agr-port-peche-mayotte",
+          "themeKey": "agr",
+          "subthemeKey": "agr-installation",
+          "title": "Création d’un port de pêche et de quais de débarquement à Mayotte",
+          "detail": "Propose ces équipements à M’tsapéré, avec un financement européen recherché, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-etr-blocage-aides-comores",
+          "themeKey": "etr",
+          "subthemeKey": "etr-afrique",
+          "title": "Blocage des aides publiques au gouvernement comorien",
+          "detail": "Propose de bloquer les subventions et aides au gouvernement de Moroni, dans le cadre du contrôle de l’immigration à Mayotte, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-etr-gel-transferts-comores",
+          "themeKey": "etr",
+          "subthemeKey": "etr-afrique",
+          "title": "Gel des transferts d’argent vers les Comores",
+          "detail": "Propose ce gel lors de sa visite à Mayotte, selon l’AFP ; les modalités ne sont pas détaillées.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-etr-gel-avoirs-comores",
+          "themeKey": "etr",
+          "subthemeKey": "etr-afrique",
+          "title": "Gel d’avoirs financiers dans le rapport de force avec les Comores",
+          "detail": "Propose ce gel à Mayotte, selon l’AFP, sans liste d’avoirs visés dans la dépêche.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-imm-fregate-mayotte-anjouan",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Déploiement d’une frégate entre Mayotte et Anjouan",
+          "detail": "Propose une frégate, des radars, une surveillance aérienne, des drones et des embarcations d’intervention pour contrôler les traversées, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-log-routes-mayotte",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Amélioration des routes à Mayotte",
+          "detail": "Propose de mobiliser notamment des financements européens pour les routes, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-log-aeroports-mayotte",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Modernisation des infrastructures aéroportuaires à Mayotte",
+          "detail": "Propose leur modernisation avec notamment des financements européens, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-eur-reexamen-cadre-financier-pluriannuel",
+          "themeKey": "eur",
+          "subthemeKey": "eur-budget",
+          "title": "Réexamen d’un accord budgétaire européen conclu avant l’élection",
+          "detail": "Propose de contester au Conseil européen, si elle est élue, un cadre financier pluriannuel conclu par Emmanuel Macron qu’elle jugerait défavorable à la France, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "afp-2026-12-13-lepen-mayotte"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-13-lepen-mayotte"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -30706,7 +30970,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "unenouvelleenergie-nd-reussir-une-nouvelle-ambition"
+            "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -30779,7 +31044,8 @@
           "lastChanged": "2026-08-31",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-            "unenouvelleenergie-2026-10-03-assouplir-les-35-heures"
+            "unenouvelleenergie-2026-10-03-assouplir-les-35-heures",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -31136,7 +31402,8 @@
           "sourceIds": [
             "europe1-2026-05-27-aujourd-hui-en-france-on-depouille",
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "unenouvelleenergie-2026-08-18-normes-et-agences"
+            "unenouvelleenergie-2026-08-18-normes-et-agences",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -31152,16 +31419,17 @@
           "id": "lisnard-fis-alignement-csg-actifs",
           "themeKey": "fis",
           "subthemeKey": "fis-revenu",
-          "title": "Alignement par la baisse de la CSG des actifs sur celle des inactifs",
-          "detail": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+          "title": "Baisse de trois points de la CSG pour les actifs",
+          "detail": "David Lisnard propose de réduire de trois points la CSG de chaque actif. Annoncé au meeting de Lyon du 13 décembre 2026, selon Reuters.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-31",
-          "lastChanged": "2026-08-31",
+          "lastChanged": "2026-12-13",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
             "unenouvelleenergie-2026-10-03-travail-paie-plus",
-            "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+            "europe1-2026-10-27-lisnard-objectif-elysee-2027",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -31169,6 +31437,16 @@
               "type": "ajout",
               "sourceIds": [
                 "nouvelleenergie-2026-08-31-discours-de-la-gagne"
+              ]
+            },
+            {
+              "date": "2026-12-13",
+              "type": "modification",
+              "before": "Alignement par la baisse de la CSG des actifs sur celle des inactifs — David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+              "after": "Baisse de trois points de la CSG pour les actifs — David Lisnard propose de réduire de trois points la CSG de chaque actif. Annoncé au meeting de Lyon du 13 décembre 2026, selon Reuters.",
+              "note": "Le montant de trois points précise la baisse auparavant présentée comme un alignement sur la CSG des inactifs.",
+              "sourceIds": [
+                "reuters-2026-12-13-lisnard-lyon"
               ]
             }
           ]
@@ -31210,7 +31488,8 @@
           "sourceIds": [
             "davidlisnard-2026-01-21-meeting-de-paris",
             "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
-            "unenouvelleenergie-2026-08-03-200-milliards-economies"
+            "unenouvelleenergie-2026-08-03-200-milliards-economies",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -31258,7 +31537,8 @@
           "sourceIds": [
             "davidlisnard-2026-01-21-meeting-de-paris",
             "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
-            "unenouvelleenergie-2026-08-03-200-milliards-economies"
+            "unenouvelleenergie-2026-08-03-200-milliards-economies",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -31416,16 +31696,17 @@
           "id": "lisnard-imm-prestations-cinq-ans-residence",
           "themeKey": "imm",
           "subthemeKey": "imm-prestations",
-          "title": "Cinq ans de résidence régulière pour les prestations non contributives",
-          "detail": "David Lisnard propose de conditionner les prestations sociales non contributives versées aux étrangers à une résidence régulière en France depuis au moins cinq ans. Au discours de La Gagne (Cannes) fin août 2026, il chiffre l'économie à 8 Md€ par an, selon le site de Nouvelle Énergie.",
+          "title": "Dix ans de présence régulière pour accéder aux prestations sociales",
+          "detail": "David Lisnard propose de conditionner les prestations sociales à dix ans de présence régulière en France. Annoncé au meeting de Lyon du 13 décembre 2026, selon Reuters. Le périmètre des prestations n’est pas détaillé dans la dépêche.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-08-31",
-          "lastChanged": "2026-08-31",
+          "lastChanged": "2026-12-13",
           "sourceIds": [
             "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard",
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-            "unenouvelleenergie-2026-10-03-programme-chiffre"
+            "unenouvelleenergie-2026-10-03-programme-chiffre",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -31433,6 +31714,16 @@
               "type": "ajout",
               "sourceIds": [
                 "nouvelleenergie-2026-08-31-discours-de-la-gagne"
+              ]
+            },
+            {
+              "date": "2026-12-13",
+              "type": "modification",
+              "before": "Cinq ans de résidence régulière pour les prestations non contributives — David Lisnard propose de conditionner les prestations sociales non contributives versées aux étrangers à une résidence régulière en France depuis au moins cinq ans. Au discours de La Gagne (Cannes) fin août 2026, il chiffre l'économie à 8 Md€ par an, selon le site de Nouvelle Énergie.",
+              "after": "Dix ans de présence régulière pour accéder aux prestations sociales — David Lisnard propose de conditionner les prestations sociales à dix ans de présence régulière en France. Annoncé au meeting de Lyon du 13 décembre 2026, selon Reuters. Le périmètre des prestations n’est pas détaillé dans la dépêche.",
+              "note": "Le délai annoncé passe de cinq à dix ans ; l’identifiant historique est conservé. Aucune nouvelle économie budgétaire n’est déduite.",
+              "sourceIds": [
+                "reuters-2026-12-13-lisnard-lyon"
               ]
             }
           ]
@@ -31845,7 +32136,8 @@
           "firstSeen": "2026-06-17",
           "lastChanged": "2026-06-17",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -32058,7 +32350,8 @@
           "sourceIds": [
             "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
             "lecrayon-2026-10-11-lisnard-plan-200-milliards",
-            "unenouvelleenergie-2026-08-03-retraite-capitalisation"
+            "unenouvelleenergie-2026-08-03-retraite-capitalisation",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -32433,7 +32726,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard"
+            "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -32806,16 +33100,17 @@
           "id": "lisnard-sec-revoir-excuse-minorite",
           "themeKey": "sec",
           "subthemeKey": "sec-mineurs",
-          "title": "Excuse de minorité ramenée de 50 % à 20 %",
-          "detail": "David Lisnard propose de réduire l'excuse de minorité de 50 % à 20 %, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Il proposait de revoir l'excuse de minorité sur BFMTV-RMC le 13 octobre 2026 ; le programme publié sur le site de Nouvelle Énergie prévoit d'« inverser le principe de l'excuse de minorité dès 13 ans ».",
+          "title": "Suppression de l’excuse de minorité dès 13 ans pour les crimes les plus graves",
+          "detail": "David Lisnard propose de supprimer l’excuse de minorité à partir de 13 ans pour les crimes les plus graves. Annoncé au meeting de Lyon du 13 décembre 2026, selon Reuters.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-10-13",
-          "lastChanged": "2026-10-29",
+          "lastChanged": "2026-12-13",
           "sourceIds": [
             "orange-2026-10-13-revoir-l-excuse-de-minorite-david",
             "unenouvelleenergie-nd-securite-le-projet-de-david-lisnard",
-            "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+            "europe1-2026-10-27-lisnard-objectif-elysee-2027",
+            "reuters-2026-12-13-lisnard-lyon"
           ],
           "history": [
             {
@@ -32833,6 +33128,16 @@
               "note": "Proposition chiffrée dans l'émission « Objectif Élysée 2027 » du 27 octobre 2026, selon Europe 1.",
               "sourceIds": [
                 "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+              ]
+            },
+            {
+              "date": "2026-12-13",
+              "type": "modification",
+              "before": "Excuse de minorité ramenée de 50 % à 20 % — David Lisnard propose de réduire l'excuse de minorité de 50 % à 20 %, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Il proposait de revoir l'excuse de minorité sur BFMTV-RMC le 13 octobre 2026 ; le programme publié sur le site de Nouvelle Énergie prévoit d'« inverser le principe de l'excuse de minorité dès 13 ans ».",
+              "after": "Suppression de l’excuse de minorité dès 13 ans pour les crimes les plus graves — David Lisnard propose de supprimer l’excuse de minorité à partir de 13 ans pour les crimes les plus graves. Annoncé au meeting de Lyon du 13 décembre 2026, selon Reuters.",
+              "note": "Précision du champ et de l’âge ; la réduction à 20 % annoncée auparavant reste documentée dans l’historique, sans extrapolation aux autres infractions.",
+              "sourceIds": [
+                "reuters-2026-12-13-lisnard-lyon"
               ]
             }
           ]
@@ -33087,6 +33392,52 @@
               "type": "ajout",
               "sourceIds": [
                 "reuters-2026-12-11-lisnard-france2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-ent-exoneration-cotisations-jeunes-entrepreneurs",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Exonération de cotisations sociales pendant un an pour les jeunes entrepreneurs",
+          "detail": "Propose une exonération d’un an pour les jeunes entrepreneurs, sans seuil d’âge précisé dans la dépêche Reuters sur le meeting de Lyon.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "reuters-2026-12-13-lisnard-lyon"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "reuters-2026-12-13-lisnard-lyon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-imm-retrait-titre-six-mois-chomage",
+          "themeKey": "imm",
+          "subthemeKey": "imm-regularisation",
+          "title": "Retrait du titre de séjour après six mois de chômage",
+          "detail": "Propose ce retrait au meeting de Lyon, selon Reuters ; les catégories de titres concernées ne sont pas détaillées.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "reuters-2026-12-13-lisnard-lyon"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "reuters-2026-12-13-lisnard-lyon"
               ]
             }
           ]
@@ -59473,6 +59824,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "saforcada-etr-diplomatie-non-alignee",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Diplomatie indépendante et non alignée",
+          "detail": "Le programme en ligne de David Saforcada propose une diplomatie indépendante et non alignée, centrée sur les intérêts nationaux. Page non datée, observée le 13 décembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "saforcada-nd-mon-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "saforcada-nd-mon-programme"
+              ],
+              "note": "Page non datée : date du constat documentaire, sans présumer une nouvelle annonce ce jour."
+            }
+          ]
         }
       ],
       "websiteUrl": "https://www.lappelaupeuple.fr/page/3656792-l-appel-au-peuple",
@@ -59485,11 +59860,10 @@
       "sortName": "tondelier",
       "party": "Les Écologistes",
       "partyShort": "Les Écologistes",
-      "status": "declare",
-      "statusDate": "2025-10-22",
+      "status": "retire",
+      "statusDate": "2026-12-13",
       "statusSourceIds": [
-        "brut-2025-11-17-marine-tondelier-la-patronne-des-ecologistes",
-        "publicsenat-2026-09-21-presidentielle-2027-les-ecologistes-r"
+        "publicsenat-2026-12-13-tondelier-alliance"
       ],
       "statusHistory": [
         {
@@ -59499,6 +59873,14 @@
           "sourceIds": [
             "brut-2025-11-17-marine-tondelier-la-patronne-des-ecologistes"
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "status": "retire",
+          "sourceIds": [
+            "publicsenat-2026-12-13-tondelier-alliance"
+          ],
+          "note": "Retrait au profit de Jean-Luc Mélenchon après approbation de la coalition par 67 % des votants écologistes."
         }
       ],
       "bio": "Secrétaire nationale des Écologistes depuis décembre 2022, réélue en avril 2025. Conseillère régionale des Hauts-de-France depuis 2021. Conseillère municipale d'Hénin-Beaumont de 2014 à 2026.",
@@ -69157,6 +69539,16 @@
             "sourceIds": [
               "roussel-nd-sortie-otan-non-alignement"
             ]
+          },
+          "saforcada": {
+            "value": 2,
+            "note": "Son programme propose explicitement une diplomatie indépendante et non alignée.",
+            "measureIds": [
+              "saforcada-etr-diplomatie-non-alignee"
+            ],
+            "sourceIds": [
+              "saforcada-nd-mon-programme"
+            ]
           }
         },
         "core": false
@@ -76491,14 +76883,15 @@
         "stances": {
           "lisnard": {
             "value": 2,
-            "note": "Propose de conditionner les prestations non contributives à cinq ans de résidence régulière.",
+            "note": "Propose désormais dix ans de présence régulière pour les prestations sociales ; périmètre non détaillé dans la dépêche.",
             "measureIds": [
               "lisnard-imm-prestations-cinq-ans-residence"
             ],
             "sourceIds": [
               "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard",
               "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-              "unenouvelleenergie-2026-10-03-programme-chiffre"
+              "unenouvelleenergie-2026-10-03-programme-chiffre",
+              "reuters-2026-12-13-lisnard-lyon"
             ]
           },
           "retailleau": {
@@ -92165,6 +92558,328 @@
           ]
         }
       ]
+    },
+    {
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldworkStart": "2026-12-10",
+      "fieldworkEnd": "2026-12-11",
+      "publishedAt": "2026-12-12",
+      "population": "Résidents de France hexagonale âgés de 18 ans et plus ; 1 506 interrogés, dont 1 420 inscrits. Intentions de vote exprimées parmi les inscrits déclarant une probabilité de voter de 8 à 10 sur 10.",
+      "sampleSize": 1420,
+      "method": "Interrogation en ligne ; quotas de sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Configurations présentées en ordre aléatoire. Redressement sociodémographique, statut d’occupation du logement et votes antérieurs.",
+      "margin": "Niveau de confiance 95 %. Mention générale publiée : 1,1 à 3,4 points selon l’effectif utile et le score. Tableau indicatif du rapport pour 1 000 répondants : ±1,4 point à 5 %, ±3,1 points à 50 %. Les bases exprimées varient par hypothèse ; voir les graphiques propres à chaque configuration.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "reportUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+      "id": "elabe-2026-12-12-t1",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "elabe-2026-12-12-t1-h1",
+          "label": "Offre élargie : Attal, Philippe, Retailleau, Lisnard, Glucksmann et Tondelier ; 1 109 exprimés, 12 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11.5
+            },
+            {
+              "candidateId": "polony",
+              "value": 1.5
+            },
+            {
+              "candidateId": "riner",
+              "value": 1.5
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 14.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t1-h2",
+          "label": "Philippe et Lisnard, avec Glucksmann ; sans Attal, Retailleau, Tondelier, Polony, Riner ni de Villepin ; 1 093 exprimés, 13 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t1-h3",
+          "label": "Philippe et Lisnard, avec Hollande à la place de Glucksmann ; 1 082 exprimés, 14 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "hollande",
+              "value": 8
+            },
+            {
+              "candidateId": "philippe",
+              "value": 10.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 19.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t1-h4",
+          "label": "Lisnard sans Attal, Philippe ni Retailleau, avec Glucksmann ; 1 078 exprimés, 14,5 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 17
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 21
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t1-h5",
+          "label": "Philippe sans Attal, Lisnard ni Retailleau, avec Glucksmann ; 1 057 exprimés, 16 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 38.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldworkStart": "2026-12-10",
+      "fieldworkEnd": "2026-12-11",
+      "publishedAt": "2026-12-12",
+      "population": "Résidents de France hexagonale âgés de 18 ans et plus ; 1 506 interrogés, dont 1 420 inscrits. Intentions de vote exprimées parmi les inscrits déclarant une probabilité de voter de 8 à 10 sur 10.",
+      "sampleSize": 1420,
+      "method": "Interrogation en ligne ; quotas de sexe, âge, catégorie socioprofessionnelle, région et catégorie d’agglomération. Configurations présentées en ordre aléatoire. Redressement sociodémographique, statut d’occupation du logement et votes antérieurs.",
+      "margin": "Niveau de confiance 95 %. Mention générale publiée : 1,1 à 3,4 points selon l’effectif utile et le score. Tableau indicatif du rapport pour 1 000 répondants : ±1,4 point à 5 %, ±3,1 points à 50 %. Les bases exprimées varient par hypothèse ; voir les graphiques propres à chaque configuration.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "reportUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+      "id": "elabe-2026-12-12-t2",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "elabe-2026-12-12-t2-h1",
+          "label": "Jean-Luc Mélenchon / Marine Le Pen ; 876 exprimés, 29 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 32.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 67.5
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t2-h2",
+          "label": "Raphaël Glucksmann / Marine Le Pen ; 976 exprimés, 23 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 44
+            },
+            {
+              "candidateId": "lepen",
+              "value": 56
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t2-h3",
+          "label": "Édouard Philippe / Marine Le Pen ; 936 exprimés, 27 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 44
+            },
+            {
+              "candidateId": "lepen",
+              "value": 56
+            }
+          ]
+        },
+        {
+          "id": "elabe-2026-12-12-t2-h4",
+          "label": "David Lisnard / Marine Le Pen ; 889 exprimés, 31 % sans intention exprimée.",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 50.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 49.5
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -94111,9 +94826,64 @@
       "sourceIds": [
         "ladepeche-2026-12-12-direct-campagne"
       ]
+    },
+    {
+      "id": "evt-tondelier-retrait-2026-12-13",
+      "date": "2026-12-13",
+      "type": "retrait",
+      "candidateIds": [
+        "tondelier"
+      ],
+      "text": "Retire sa candidature après le vote des adhérents des Écologistes approuvant à 67 % la coalition avec La France insoumise.",
+      "sourceIds": [
+        "publicsenat-2026-12-13-tondelier-alliance"
+      ]
+    },
+    {
+      "id": "evt-tondelier-ralliement-2026-12-13",
+      "date": "2026-12-13",
+      "type": "ralliement",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Annonce son soutien à Jean-Luc Mélenchon après le vote des adhérents des Écologistes.",
+      "sourceIds": [
+        "publicsenat-2026-12-13-tondelier-alliance"
+      ]
+    },
+    {
+      "id": "evt-tondelier-alliance-2026-12-13",
+      "date": "2026-12-13",
+      "type": "alliance",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Confirme la coalition entre Les Écologistes et La France insoumise après sa ratification par les adhérents écologistes.",
+      "sourceIds": [
+        "publicsenat-2026-12-13-tondelier-alliance"
+      ]
+    },
+    {
+      "id": "evt-batho-declaration-2026-12-13",
+      "date": "2026-12-13",
+      "type": "declaration",
+      "candidateIds": [
+        "batho"
+      ],
+      "text": "Réagit sur LCI au ralliement des Écologistes à Jean-Luc Mélenchon, le 13 décembre, en maintenant sa candidature.",
+      "quote": "« Nous allons relever le drapeau de l’écologie en France »",
+      "sourceIds": [
+        "ladepeche-2026-12-13-campagne"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-13",
+      "text": "Veille du 13 décembre depuis le journal du 12, avec recherche web en direct et ouverture des sources le jour même. Candidatures : Tondelier passe au statut retiré après ratification de la coalition avec LFI ; trois faits distincts ajoutés, retrait, ralliement à Mélenchon et ratification de l’alliance. L’annonce conditionnelle du 30 novembre reste inchangée dans l’historique. Public Sénat lu directement après échec du lecteur web ; le communiqué des Écologistes demeure inaccessible, aucun détail de programme n’en est déduit. La Dépêche confirme le retrait et couvre aussi Mélenchon, Batho, Villepin, Le Pen et Lisnard. Une déclaration de Batho ajoutée, première de la semaine du 7 décembre ; pas de deuxième déclaration pour Tondelier, Mélenchon, Le Pen ou Lisnard déjà suivis cette semaine. Mesures : 13 ajouts, Lisnard 2, Le Pen 10, Saforcada 1 ; 3 mesures de Lisnard précisées ou modifiées avec historique du jour, CSG réduite de trois points, résidence régulière de dix ans pour les prestations et suppression de l’excuse de minorité dès 13 ans pour les crimes les plus graves. Les identifiants historiques sont conservés, y compris celui mentionnant cinq ans. Aucun abandon général de l’ancienne réduction de l’excuse de minorité n’est déduit pour les autres infractions. Huit mesures existantes de Lisnard reçoivent Reuters comme confirmation, sans nouveau doublon. Pas de nouvelle déclaration de déchéance élargie à tous les binationaux déduite du résumé de presse : la condition de naturalisation récente du 10 décembre est conservée faute de précision suffisante. Les effectifs d’adhérents et de maires de Nouvelle Énergie ne sont pas des promesses de parrainage. Le Pen : dépêche AFP lue chez Boursorama sur l’hôpital pédiatrique, l’eau, le port de pêche, les sanctions concernant les Comores, les moyens maritimes, les routes, l’aéroport et le cadre financier européen ; les modalités absentes ne sont pas inventées. Le Journal de Mayotte ouvert en recoupement, sans attribution de coût ni de calendrier non publié. Saforcada : rattrapage du programme en ligne non daté, observé ce jour, sur le non-alignement ; aucune date de publication supposée. Questionnaire : une position du test ajoutée pour Saforcada ; note et source de banque de Lisnard actualisées pour le délai de dix ans, sans changer la valeur ni l’énoncé. Rotation des thèmes défense, Europe et politique étrangère, complétée par immigration, sécurité et fiscalité. Les orientations générales ne deviennent pas des positions précises sur les armes, l’Ukraine ou les institutions européennes. Revue complémentaire des pages officielles de Legendre, Dubuisson et Revillon d’Apreval, sans changement établi dans les pages lues ; cette passe ne vaut pas transcription exhaustive des dossiers liés. Asselineau : compte rendu UPR de son entretien du 12 décembre consulté ; la proposition constitutionnelle signalée par un site tiers n’est pas saisie, faute d’entretien original vérifiable, RCF étant inaccessible. Sondages : enquête Elabe pour BFMTV et La Tribune Dimanche ajoutée en deux objets, cinq configurations de premier tour et quatre duels, terrain des 10 et 11 décembre. Rapport intégral et notice 10430 ouverts et recoupés ; publication le 12 décembre à 20 h selon la notice, et non le 11 comme l’indiquent certains agrégateurs. 1 506 adultes dont 1 420 inscrits ; effectifs exprimés propres à chaque hypothèse et non-exprimés documentés. Aucun score moyen ni projection saisi. Agenda : info.gouv.fr et Service Public contrôlés, dates des 18 avril et 2 mai maintenues, aucune nouvelle échéance ou débat confirmé. Parrainages : aucun nouveau total chiffré daté vérifié ; accueil du Conseil constitutionnel lu directement, sans nouveau décompte officiel identifié dans cette page, ce qui ne constitue pas un contrôle exhaustif de toutes ses publications. Les autres candidats restent dans la rotation hebdomadaire des journaux précédents. Aucun candidat, mesure, question ou source supprimés ; historiques et anciennes entrées du journal conservés, y compris les deux sources déjà non référencées. Avertissement du validateur examiné : une troisième source devient non référencée après remplacement des sources du statut courant de Tondelier, l’article de Public Sénat du 21 septembre ; elle est conservée avec les deux sources déjà non référencées, sans suppression ni réécriture d’un historique."
+    },
     {
       "date": "2026-12-12",
       "text": "Veille du 12 décembre depuis le journal du 11, par recherche web en direct et ouverture des sources le jour même. Parrainages : Polony annonce avoir dépassé 300 promesses sur franceinfo ; relevé de 300 ajouté, recoupé avec TF1 Info. Il ne s’agit pas de signatures validées. Une déclaration ajoutée, première de la semaine pour elle ; pas de fait de franchissement des 500. Candidatures, rattrapage : Billetdoux, Chevé et Collovati ajoutés après lecture du panorama LCP mis à jour le 3 décembre et de leurs sites. Les dates exactes d’annonce ne sont pas établies : statut et fait de candidature datés du constat documentaire du 12 décembre, explicitement identifié, sans présenter ces candidatures comme annoncées aujourd’hui. Biographies recoupées avec la notice L’Harmattan pour Billetdoux, le site personnel pour Collovati et la lettre ouverte de Chevé. Mesures : 10 ajouts, Barrot 2, Chevé 4, Collovati 4. Barrot : rattrapage de l’entretien BFMTV-RMC du 4 décembre, transcription publiée par BFM sur Dailymotion, sur le vote à 16 ans et la proportionnelle par référendum ; degré de proportionnelle non précisé. Chevé : dispositif citoyen, redistribution administrative et calendrier conditionnel ; site, programme et lettre téléchargés et lus directement après échec du lecteur web. Collovati : premiers thèmes retraites, travail et agriculture ; page non datée. Pour les deux programmes, date du constat, sans date de publication déduite de l’indexation ni transcription exhaustive. Questionnaire : deux positions du test (Barrot, proportionnelle ; Collovati, capitalisation) et une de banque (Barrot, vote à 16 ans). Rotation institutions, retraites, emploi et agriculture ; aucun énoncé ni version modifié. Aucun texte de mesure existante modifié, aucun historique réécrit. Sondages : index de la Commission et notice 10428 examinés ; laïcité en Occitanie, pas d’intentions de vote. Aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés, dates des 18 avril et 2 mai maintenues ; aucun débat ni échéance nouvelle confirmé. Campagne : Tondelier attend le vote des adhérents, aucun retrait acquis. Le direct de La Dépêche couvre aussi Le Pen, Mélenchon, Lisnard, Philippe, Riner, Zemmour et Roussel ; déplacements et commentaires ne deviennent pas des mesures. Les annonces bancaires de Le Pen sont déjà recensées, Euronews ouvert en confirmation documentaire sans doublon. Le Parisien sur Lisnard est limité à sa partie accessible : aucune proposition déduite du titre ou de la partie réservée. Rotation complémentaire : Arthaud (site), Becht (accueil et thèmes visibles), Mathieu (accueil), Mlekuz (calendrier du programme), Barrot (France Diplomatie et Le Parisien), Breton et Pigasse (panorama LCP), Rousseau (article Entrevue du 12 décembre et page de l’Assemblée). Aucun changement supplémentaire établi dans ces pages ; cette passe ne vaut pas lecture exhaustive de leurs programmes. Valls : Le Parisien rapporte un renoncement à la mi-octobre sans jour précis ; recherche de l’entretien original non concluante, pas de date d’annonce inventée ni de statut modifié aujourd’hui. Les autres candidats restent dans la rotation des journaux précédents. Limites : Conseil constitutionnel et publication franceinfo sur X inaccessibles ; aucun nouveau décompte officiel déclaré vérifié. Les anciennes URL PDF de La France Adulte sont inaccessibles, les pages actuelles ont été lues directement ; aucun contenu tiré d’un document inaccessible. Aucun candidat ni mesure supprimés, sources et historiques conservés, y compris les deux sources déjà non référencées."
