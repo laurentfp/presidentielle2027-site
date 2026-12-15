@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T20:06:27Z",
+  "updatedAt": "2026-12-15T20:07:43Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6884,6 +6884,97 @@
       "url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html?lmd_campaign=partager&lmd_medium=lm",
       "date": "2026-12-14",
       "kind": "presse"
+    },
+    "attal-2026-09-11-pouvoirs-maires": {
+      "title": "Faire du maire l'élu le plus puissant de France",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+      "kind": "programme",
+      "date": "2026-09-11"
+    },
+    "attal-2026-08-02-parlement": {
+      "title": "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+      "kind": "programme",
+      "date": "2026-08-02"
+    },
+    "attal-2026-12-02-interdiction-territoire": {
+      "title": "L'interdiction du territoire pour tout délit commis par un étranger en situation irrégulière",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/interdiction-territoire-delit-etranger-irregulier",
+      "kind": "programme",
+      "date": "2026-12-02"
+    },
+    "philippe-2026-11-30-programme-sante": {
+      "title": "Santé — Le programme — Avec Édouard 2027",
+      "publisher": "Campagne d’Édouard Philippe",
+      "url": "https://www.edouardphilippe.fr/programme/sante",
+      "kind": "programme",
+      "date": "2026-11-30"
+    },
+    "retailleau-2026-12-15-controle-adultes": {
+      "title": "100 % des adultes contrôlés chaque année.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "retailleau-2026-12-15-plateformes": {
+      "title": "Sanctionner les patrons de plateformes qui savaient et n'ont pas agi.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/sur-les-ecrans-la-sanction-pour-les-patrons-de-plateformes",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "retailleau-2026-12-15-allocations-placement": {
+      "title": "Les allocations familiales et l'autorité parentale suivent automatiquement le mineur.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/les-allocations-familiales-et-l-autorite-parentale-suivent",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "retailleau-2026-12-15-prevention-pedocriminalite": {
+      "title": "Prévenir le passage à l'acte pédocriminel.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/prevenir-le-passage-a-l-acte-pedocriminel",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "retailleau-2026-12-15-formation-enfance": {
+      "title": "Former les professionnels.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/la-fin-de-la-loi-du-silence",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "retailleau-2026-12-15-maisons-enfants": {
+      "title": "Une Maison des enfants par tribunal judiciaire : entendu une fois, soigné tout de suite.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/une-maison-des-enfants-par-tribunal-judiciaire-entendu-une",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "retailleau-2026-12-15-mineurs-prostitution": {
+      "title": "Arracher les mineurs placés à la prostitution.",
+      "publisher": "Campagne de Bruno Retailleau",
+      "url": "https://www.avecretailleau.fr/projet/mesure/arracher-les-mineurs-places-a-la-prostitution",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "lemonde-2026-12-15-direct-presidentielle": {
+      "title": "EN DIRECT, présidentielle 2027 : Marine Le Pen étrille la « radicalité » du projet de David Lisnard pour se présenter en candidate « raisonnable »",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-eric-coquerel-fustige-un-budget-qui-fait-payer-les-plus-defavorises-pour-ne-pas-toucher-les-plus-fortunes_6821351_823448.html",
+      "kind": "presse",
+      "date": "2026-12-15"
+    },
+    "bfm-2026-12-15-direct-presidentielle": {
+      "title": "DIRECT. Présidentielle: Édouard Philippe, \"conscient\" d’être \"derrière d’autres candidats\" dans les sondages, affirme qu’il va \"monter le son et accélérer\"",
+      "publisher": "BFMTV",
+      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+      "kind": "presse",
+      "date": "2026-12-15"
     }
   },
   "candidates": [
@@ -9334,14 +9425,15 @@
           "themeKey": "inst",
           "subthemeKey": "inst-decentralisation",
           "title": "Nouvelles collectivités uniques et renforcement du pouvoir des maires",
-          "detail": "Gabriel Attal propose un « big bang » territorial avec une carte de France comportant de nouvelles collectivités uniques et un maire devenu « l'élu le plus puissant de France » (entretien au Parisien rapporté par Acteurs publics, 3 juillet 2026). Le 2 août 2026, dans le Journal du Dimanche, il propose de réorganiser le territoire pour désengorger Paris et renforcer le pouvoir des maires.",
+          "detail": "Gabriel Attal propose un « big bang » territorial avec une carte de France comportant de nouvelles collectivités uniques et un maire devenu « l'élu le plus puissant de France » (entretien au Parisien rapporté par Acteurs publics, 3 juillet 2026). Le 2 août 2026, dans le Journal du Dimanche, il propose de réorganiser le territoire pour désengorger Paris et renforcer le pouvoir des maires. La fiche officielle du 11 septembre précise un veto du maire sur la fermeture des services publics, la maîtrise de l’urbanisme et de l’attribution des logements sociaux, et des pouvoirs de police renforcés.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-07-03",
-          "lastChanged": "2026-07-03",
+          "lastChanged": "2026-12-15",
           "sourceIds": [
             "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
-            "attalpresident-2026-08-02-jdd-reforme-institutionnelle"
+            "attalpresident-2026-08-02-jdd-reforme-institutionnelle",
+            "attal-2026-09-11-pouvoirs-maires"
           ],
           "history": [
             {
@@ -9350,6 +9442,16 @@
               "sourceIds": [
                 "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
                 "attalpresident-2026-08-02-jdd-reforme-institutionnelle"
+              ]
+            },
+            {
+              "date": "2026-12-15",
+              "type": "modification",
+              "before": "Nouvelles collectivités uniques et renforcement du pouvoir des maires — Gabriel Attal propose un « big bang » territorial avec une carte de France comportant de nouvelles collectivités uniques et un maire devenu « l'élu le plus puissant de France » (entretien au Parisien rapporté par Acteurs publics, 3 juillet 2026). Le 2 août 2026, dans le Journal du Dimanche, il propose de réorganiser le territoire pour désengorger Paris et renforcer le pouvoir des maires.",
+              "after": "Nouvelles collectivités uniques et renforcement du pouvoir des maires — Gabriel Attal propose un « big bang » territorial avec une carte de France comportant de nouvelles collectivités uniques et un maire devenu « l'élu le plus puissant de France » (entretien au Parisien rapporté par Acteurs publics, 3 juillet 2026). Le 2 août 2026, dans le Journal du Dimanche, il propose de réorganiser le territoire pour désengorger Paris et renforcer le pouvoir des maires. La fiche officielle du 11 septembre précise un veto du maire sur la fermeture des services publics, la maîtrise de l’urbanisme et de l’attribution des logements sociaux, et des pouvoirs de police renforcés.",
+              "note": "Complément documentaire de la fiche officielle : précision des pouvoirs locaux, sans changement de position supposé.",
+              "sourceIds": [
+                "attal-2026-09-11-pouvoirs-maires"
               ]
             }
           ]
@@ -11164,6 +11266,98 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-11-aktionnaire"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-inst-350-deputes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Réduction de l’Assemblée nationale à 350 députés",
+          "detail": "Propose de passer de 577 à 350 députés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-08-02",
+          "lastChanged": "2026-08-02",
+          "sourceIds": [
+            "attal-2026-08-02-parlement"
+          ],
+          "history": [
+            {
+              "date": "2026-08-02",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-08-02-parlement"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-inst-200-senateurs",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Réduction du Sénat à 200 sénateurs",
+          "detail": "Propose de passer de 348 à 200 sénateurs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-08-02",
+          "lastChanged": "2026-08-02",
+          "sourceIds": [
+            "attal-2026-08-02-parlement"
+          ],
+          "history": [
+            {
+              "date": "2026-08-02",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-08-02-parlement"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-inst-printemps-simplification-annuel",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Printemps annuel de la simplification au Parlement",
+          "detail": "Propose de simplifier les normes au Parlement chaque printemps.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-08-02",
+          "lastChanged": "2026-08-02",
+          "sourceIds": [
+            "attal-2026-08-02-parlement"
+          ],
+          "history": [
+            {
+              "date": "2026-08-02",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-08-02-parlement"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-imm-interdiction-territoire-delits",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Interdiction du territoire possible pour tout délit commis en séjour irrégulier",
+          "detail": "Propose d’étendre à tout délit la possibilité de prononcer une interdiction du territoire contre un étranger en situation irrégulière.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "attal-2026-12-02-interdiction-territoire"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-02-interdiction-territoire"
               ]
             }
           ]
@@ -16198,6 +16392,78 @@
               "sourceIds": [
                 "ruches-nd-le-projet-2027-programme-en-6"
               ]
+            }
+          ]
+        },
+        {
+          "id": "branco-num-services-administratifs-physiques",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "Maintien d’un accès physique aux services administratifs",
+          "detail": "Impose à toutes les administrations une offre de service à la fois numérique et physique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ],
+              "note": "Page non datée, consultée le 15 décembre 2026 ; complément documentaire, sans date de publication supposée."
+            }
+          ]
+        },
+        {
+          "id": "branco-num-interessement-donnees-personnelles",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Intéressement des utilisateurs au traitement de leurs données personnelles",
+          "detail": "Interdit de commercialiser ou traiter les données personnelles produites localement sans intéresser les utilisateurs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ],
+              "note": "Page non datée, consultée le 15 décembre 2026 ; complément documentaire, sans date de publication supposée."
+            }
+          ]
+        },
+        {
+          "id": "branco-num-corps-etat-logiciel",
+          "themeKey": "num",
+          "subthemeKey": "num-souverainete",
+          "title": "Création d’un corps d’État du logiciel",
+          "detail": "Le charge de maintenir des infrastructures autonomes : noyaux, compilateurs, distributions, logiciels et modèles algorithmiques.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ],
+              "note": "Page non datée, consultée le 15 décembre 2026 ; complément documentaire, sans date de publication supposée."
             }
           ]
         }
@@ -33966,6 +34232,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lisnard-sec-incivisme-cause-nationale",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Lutte contre l’incivisme érigée en cause nationale",
+          "detail": "Proposition formulée sur RTL, rapportée par Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "lemonde-2026-12-15-direct-presidentielle"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-15-direct-presidentielle"
+              ]
+            }
+          ]
         }
       ],
       "sponsorships": [
@@ -45390,14 +45679,15 @@
           "id": "philippe-san-formation-14000-medecins",
           "themeKey": "san",
           "subthemeKey": "san-acces",
-          "title": "Former 14 000 médecins supplémentaires pendant le quinquennat",
-          "detail": "Édouard Philippe annonce la formation de 14 000 médecins pendant le quinquennat.",
+          "title": "Formation de 14 000 médecins par an pendant le quinquennat",
+          "detail": "La page officielle de santé, mise à jour le 30 novembre 2026, précise la formation de 14 000 médecins par an pendant le quinquennat.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-11-26",
-          "lastChanged": "2026-11-26",
+          "lastChanged": "2026-12-15",
           "sourceIds": [
-            "leparisien-2026-11-26-philippe-sante"
+            "leparisien-2026-11-26-philippe-sante",
+            "philippe-2026-11-30-programme-sante"
           ],
           "history": [
             {
@@ -45405,6 +45695,16 @@
               "type": "ajout",
               "sourceIds": [
                 "leparisien-2026-11-26-philippe-sante"
+              ]
+            },
+            {
+              "date": "2026-12-15",
+              "type": "modification",
+              "before": "Former 14 000 médecins supplémentaires pendant le quinquennat — Édouard Philippe annonce la formation de 14 000 médecins pendant le quinquennat.",
+              "after": "Formation de 14 000 médecins par an pendant le quinquennat — La page officielle de santé, mise à jour le 30 novembre 2026, précise la formation de 14 000 médecins par an pendant le quinquennat.",
+              "note": "Correction documentaire : le chiffre est annuel, et non un total de médecins supplémentaires sur cinq ans. L’identifiant et l’historique sont conservés ; aucun changement de position déduit.",
+              "sourceIds": [
+                "philippe-2026-11-30-programme-sante"
               ]
             }
           ]
@@ -45710,6 +46010,98 @@
               "type": "ajout",
               "sourceIds": [
                 "lcp-2026-12-11-philippe-votations"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-san-regulation-installation-conditionnelle",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Régulation des installations médicales après un an de négociation en cas d’échec",
+          "detail": "Après un an de négociation territoriale, conditionne les nouvelles installations dans les zones bien dotées au départ d’un confrère si la concertation échoue.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "philippe-2026-11-30-programme-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "philippe-2026-11-30-programme-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-san-delegation-suivi-maladies-chroniques",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Suivi élargi des maladies chroniques par les infirmiers et pharmaciens",
+          "detail": "Leur confie davantage de prévention, de suivi et de renouvellements de traitements.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "philippe-2026-11-30-programme-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "philippe-2026-11-30-programme-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-san-depistage-hypertension-pharmacies",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Dépistage de l’hypertension dans les pharmacies",
+          "detail": "Prévoit un plan dès le début du mandat, avec orientation vers un médecin.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-30",
+          "lastChanged": "2026-11-30",
+          "sourceIds": [
+            "philippe-2026-11-30-programme-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "philippe-2026-11-30-programme-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-edu-maintien-carte-scolaire",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Opposition à la suppression de la carte scolaire",
+          "detail": "Sur BFMTV le 15 décembre, s’oppose à la suppression de la carte scolaire. Déclaration reprise dans le direct de la chaîne.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "bfm-2026-12-15-direct-presidentielle"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "bfm-2026-12-15-direct-presidentielle"
               ]
             }
           ]
@@ -50898,13 +51290,14 @@
           "themeKey": "edu",
           "subthemeKey": "edu-ecole",
           "title": "Contrôle de tous les adultes au contact des enfants et priorité aux femmes dans le périscolaire",
-          "detail": "Bruno Retailleau propose de « protéger nos enfants : aucun adulte sans contrôle, la priorité aux femmes dans le périscolaire ». Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+          "detail": "Bruno Retailleau propose de « protéger nos enfants : aucun adulte sans contrôle, la priorité aux femmes dans le périscolaire ». Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026). La fiche du 15 décembre précise un contrôle annuel de tous les adultes au contact des enfants via un fichier national unique, avec attestation à l’embauche.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-15",
           "sourceIds": [
-            "avecretailleau-nd-projet-de-bruno-retailleau-education"
+            "avecretailleau-nd-projet-de-bruno-retailleau-education",
+            "retailleau-2026-12-15-controle-adultes"
           ],
           "history": [
             {
@@ -50912,6 +51305,16 @@
               "type": "ajout",
               "sourceIds": [
                 "avecretailleau-nd-projet-de-bruno-retailleau-education"
+              ]
+            },
+            {
+              "date": "2026-12-15",
+              "type": "modification",
+              "before": "Contrôle de tous les adultes au contact des enfants et priorité aux femmes dans le périscolaire — Bruno Retailleau propose de « protéger nos enfants : aucun adulte sans contrôle, la priorité aux femmes dans le périscolaire ». Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+              "after": "Contrôle de tous les adultes au contact des enfants et priorité aux femmes dans le périscolaire — Bruno Retailleau propose de « protéger nos enfants : aucun adulte sans contrôle, la priorité aux femmes dans le périscolaire ». Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026). La fiche du 15 décembre précise un contrôle annuel de tous les adultes au contact des enfants via un fichier national unique, avec attestation à l’embauche.",
+              "note": "Précision du contrôle annuel et de l’attestation d’embauche. La proposition antérieure sur le périscolaire reste conservée, sans abandon déduit.",
+              "sourceIds": [
+                "retailleau-2026-12-15-controle-adultes"
               ]
             }
           ]
@@ -53405,6 +53808,443 @@
               "type": "ajout",
               "sourceIds": [
                 "retailleau-nd-revenu-incitation-activite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-edu-binome-maternelle-deux-ans",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Binôme obligatoire pour encadrer les enfants en maternelle",
+          "detail": "Impose deux adultes à la sieste et aux toilettes, avec deux ans pour les communes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-controle-adultes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-controle-adultes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-sec-signalement-employeur-suspension",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Information de l’employeur et suspension des adultes visés par une enquête",
+          "detail": "Prévoit une alerte du parquet à l’employeur et au préfet, habilité à suspendre l’adulte ; impose un signalement au préfet après séparation pour comportement envers des enfants.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-controle-adultes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-controle-adultes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-sec-traitement-hormonal-sortie-prison",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Traitement hormonal obligatoire comme condition de sortie des pédocriminels les plus dangereux",
+          "detail": "Conditionne leur sortie de prison à une castration chimique obligatoire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-controle-adultes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-controle-adultes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-cjip-plateformes-30-pourcent",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Extension des conventions judiciaires d’intérêt public aux plateformes",
+          "detail": "Prévoit une amende jusqu’à 30 % du chiffre d’affaires et trois ans de mise en conformité surveillée.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-plateformes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-plateformes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-delit-dirigeants-contenus-mineurs",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Délit d’inaction des dirigeants après signalement de contenus visant des mineurs",
+          "detail": "Après notification PHAROS, sanctionne le défaut de retrait dans le délai légal, avec prison possible dans les cas graves.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-plateformes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-plateformes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-interdiction-defilement-infini",
+          "themeKey": "num",
+          "subthemeKey": "num-mineurs",
+          "title": "Interdiction européenne du défilement infini pour les mineurs",
+          "detail": "Porte cette interdiction au niveau européen.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-plateformes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-plateformes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-parametres-protecteurs-defaut",
+          "themeKey": "num",
+          "subthemeKey": "num-mineurs",
+          "title": "Paramètres protecteurs activés par défaut pour les mineurs",
+          "detail": "Porte cette obligation au niveau européen.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-plateformes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-plateformes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-moderateurs-proportion-utilisateurs",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Nombre minimal de modérateurs proportionnel aux utilisateurs",
+          "detail": "Porte cette exigence au niveau européen.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-plateformes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-plateformes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-blocage-escortes-mineurs",
+          "themeKey": "num",
+          "subthemeKey": "num-mineurs",
+          "title": "Blocage administratif des sites d’escortes impliquant des mineurs",
+          "detail": "Prévoit aussi leur déréférencement administratif.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-plateformes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-plateformes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-ret-allocations-accueillant-mineur",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Versement du revenu familial à la personne ou au département accueillant l’enfant placé",
+          "detail": "Verse l’aide à celui qui élève réellement l’enfant et la restitue aux parents lors de son retour.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-allocations-placement"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-allocations-placement"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-san-therapies-prevention-pedocriminalite",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Thérapies préventives pour les personnes attirées par les enfants",
+          "detail": "Crée un dispositif confidentiel adossé aux 27 CRIAVS, remboursé par l’Assurance maladie ; financement lié à une évaluation indépendante.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-prevention-pedocriminalite"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-prevention-pedocriminalite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-edu-formation-signalement-professionnels",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Formation et obligation de signalement des professionnels au contact des mineurs",
+          "detail": "Impose le repérage et le signalement à la justice, au département et au préfet, sous sanction pénale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-formation-enfance"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-formation-enfance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-edu-statut-animateurs-periscolaires",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Statut professionnel des animateurs périscolaires",
+          "detail": "Prévoit diplôme d’État, formation et temps complet réunissant accueil, cantine, loisirs et aide aux devoirs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-formation-enfance"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-formation-enfance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-num-application-unique-alertes-enfance",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "Application unique pour les alertes concernant les mineurs",
+          "detail": "Remplace quatre dispositifs d’alerte par une application commune.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-formation-enfance"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-formation-enfance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-sec-maison-enfants-tribunal-2030",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Une Maison des enfants par tribunal judiciaire d’ici 2030",
+          "detail": "Y prévoit une audition unique enregistrée du mineur victime, avec enquêteur formé, médecin et psychologue sous contrôle du juge.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-maisons-enfants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-maisons-enfants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-sec-retenue-nocturne-mineurs-places",
+          "themeKey": "sec",
+          "subthemeKey": "sec-mineurs",
+          "title": "Droit de retenir la nuit les mineurs placés sous contrôle du juge",
+          "detail": "Autorise les éducateurs à empêcher une sortie nocturne pour protéger des réseaux de prostitution.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-mineurs-prostitution"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-mineurs-prostitution"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-san-soins-eloignement-mineurs-prostitues",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Soins et éloignement des mineurs victimes de prostitution",
+          "detail": "Prévoit médecin, psychologue, addictologue et accueil loin du réseau durant plusieurs mois, financé par la loi.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-mineurs-prostitution"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-mineurs-prostitution"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-sec-clients-mineurs-poursuites-rapides",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Poursuites rapides des clients de mineurs prostitués",
+          "detail": "Prévoit un jugement en quelques semaines, une amende plancher et l’inscription au fichier des auteurs d’infractions sexuelles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "retailleau-2026-12-15-mineurs-prostitution"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "retailleau-2026-12-15-mineurs-prostitution"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-ret-protection-enfance-trois-milliards",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "3 Md€ pour la protection de l’enfance sur le quinquennat",
+          "detail": "Enveloppe annoncée en conférence de presse, rapportée par Le Monde ; aucun montant annuel déduit.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "lemonde-2026-12-15-direct-presidentielle"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-15-direct-presidentielle"
               ]
             }
           ]
@@ -68846,6 +69686,16 @@
             "sourceIds": [
               "equinoxe-nd-soignant-pres-de-chez-vous"
             ]
+          },
+          "philippe": {
+            "value": 1,
+            "note": "Prévoit une autorisation liée au départ d’un confrère en zone bien dotée si un an de négociation échoue.",
+            "measureIds": [
+              "philippe-san-regulation-installation-conditionnelle"
+            ],
+            "sourceIds": [
+              "philippe-2026-11-30-programme-sante"
+            ]
           }
         },
         "core": false
@@ -75654,6 +76504,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch5-s3-reconstruire-une-ecole"
             ]
+          },
+          "philippe": {
+            "value": -2,
+            "note": "S’oppose à la suppression de la carte scolaire.",
+            "measureIds": [
+              "philippe-edu-maintien-carte-scolaire"
+            ],
+            "sourceIds": [
+              "bfm-2026-12-15-direct-presidentielle"
+            ]
           }
         }
       },
@@ -78706,6 +79566,16 @@
             "sourceIds": [
               "debout-la-france-2026-06-09-refonder-et-moraliser-notre-demo"
             ]
+          },
+          "attal": {
+            "value": 2,
+            "note": "Fixe à 350 le nombre de députés.",
+            "measureIds": [
+              "attal-inst-350-deputes"
+            ],
+            "sourceIds": [
+              "attal-2026-08-02-parlement"
+            ]
           }
         }
       },
@@ -79401,6 +80271,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch18-s4-affirmer-le-caractere"
+            ]
+          },
+          "branco": {
+            "value": 2,
+            "note": "Impose aux administrations de maintenir un service physique en plus du numérique.",
+            "measureIds": [
+              "branco-num-services-administratifs-physiques"
+            ],
+            "sourceIds": [
+              "ruches-nd-le-projet-2027-programme-en-6"
             ]
           }
         }
@@ -95435,9 +96315,39 @@
       "sourceIds": [
         "lcp-2026-12-14-attal-maintient-candidature"
       ]
+    },
+    {
+      "id": "evt-retailleau-declaration-2026-12-15",
+      "date": "2026-12-15",
+      "type": "declaration",
+      "candidateIds": [
+        "retailleau"
+      ],
+      "text": "En conférence de presse le 15 décembre, présente ses propositions de protection des mineurs en ligne.",
+      "quote": "« On sait parfaitement aujourd’hui que des algorithmes ont été conçus pour rendre nos enfants dépendants »",
+      "sourceIds": [
+        "lemonde-2026-12-15-direct-presidentielle"
+      ]
+    },
+    {
+      "id": "evt-philippe-declaration-2026-12-15",
+      "date": "2026-12-15",
+      "type": "declaration",
+      "candidateIds": [
+        "philippe"
+      ],
+      "text": "Sur BFMTV le 15 décembre, réaffirme son objectif de rassemblement.",
+      "quote": "« Mon objectif est de rassembler la droite et le centre »",
+      "sourceIds": [
+        "bfm-2026-12-15-direct-presidentielle"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-15",
+      "text": "Veille du 15 décembre depuis le journal du 14, avec recherche web en direct et ouverture des sources le jour même. Mesures : 31 ajouts (Gabriel Attal 4, Édouard Philippe 4, Juan Branco 3, Bruno Retailleau 19, David Lisnard 1) ; trois fiches précisées ou corrigées avec historique du jour. Retailleau : fiches officielles mises à jour le 15 décembre, sur contrôles annuels, binômes en maternelle, suspensions, traitement hormonal des auteurs les plus dangereux, plateformes, mineurs placés, soins et signalement. Chaque proposition isolable est distinguée ; les mécanismes sont rapportés comme propositions, sans validation de leur applicabilité. Le contrôle annuel précise la fiche déjà suivie, sans déduire l’abandon de la priorité aux femmes annoncée antérieurement. L’enveloppe de 3 Md€ rapportée par Le Monde porte sur cinq ans, sans annualisation ni addition aux coûts non publiés des fiches. Une déclaration de Retailleau ajoutée, première de la semaine du 14 décembre ; la seconde déclaration d’Attal n’est pas dupliquée après celle du 14. Attal : rattrapage des fiches datées du 2 août, 11 septembre et 2 décembre ; parlementaires et simplification ajoutés, pouvoirs du maire précisés dans la mesure historique. L’interdiction du territoire est présentée comme une possibilité pour tout délit en séjour irrégulier, sans automatisme judiciaire déduit. Philippe : complément ciblé de la page santé du 30 novembre, régulation conditionnelle après négociation, délégations et dépistage en pharmacie. Correction documentaire du rythme de formation : 14 000 médecins par an, et non un total supplémentaire sur le mandat ; ancien identifiant et historique conservés. Branco : complément numérique de La Voie, page non datée constatée aujourd’hui, sans supposer une publication ou un changement de position daté du jour. Lisnard : cause nationale contre l’incivisme rapportée par Le Monde ; aucun élargissement de la déchéance de nationalité n’est déduit d’un résumé qui ne précise pas la condition de naturalisation récente déjà suivie. Philippe : opposition à la suppression de la carte scolaire ajoutée après son passage du soir sur BFMTV ; une déclaration de campagne sur le rassemblement, première de la semaine, sans alliance conclue déduite. Bouamrane, également évoqué par BFMTV, demeure retiré : sa référence à une candidature future n’est pas une nouvelle déclaration pour 2027. Questionnaire : une position du test pour Philippe, adhésion partielle car conditionnée à l’échec de la négociation ; trois positions de banque pour Attal, Branco et Philippe. Aucun énoncé ni version modifié. Rotation des thèmes santé, institutions, numérique, sécurité, éducation et famille. Le blocage de sites d’escortes impliquant des mineurs ne prouve pas une position générale sur le blocage des réseaux sociaux ; aucune opposition à un seuil précis de quinze ans n’est déduite du propos de Retailleau contre le blocage d’accès. Revue complémentaire : Arthaud, Egger, Asselineau, Dupont-Aignan, Markovic, Mathieu, Mikolajczak, Delmur et Zemmour sur les pages officielles ouvertes. Aucun changement relevé pour eux dans ce périmètre ; accueils, index d’actualités et présentation des programmes ne valent pas transcription exhaustive des textes ou des vidéos liés. As de Cœur a été téléchargé et lu directement après échec du lecteur web. Le direct du Monde et Euronews couvrent également Le Pen, Mélenchon, Tondelier et Glucksmann : aucun retrait, alliance ferme ni statut nouveau établi. La mise en réserve associative de Lisnard n’est pas un retrait de candidature. Parrainages : pages d’Egger, Branco, Asselineau, Markovic, Mathieu et Zemmour examinées ; objectifs, formulaires et appels aux élus ne donnent pas de nouvelle annonce chiffrée datée. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web ; aucun décompte nouveau identifié dans cette page, sans prétendre vérifier exhaustivement toutes ses publications. Sondages : index de la Commission ouvert ; dernière enquête d’intentions de vote, Elabe du 12 décembre, déjà intégrée, aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés, dates des 18 avril et 2 mai maintenues ; les consultations sur le calendrier ne sont pas un décret, aucune échéance nouvelle confirmée. Cette passe poursuit la rotation hebdomadaire documentée par les journaux précédents ; les autres candidats et thèmes restent à approfondir. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; aucun historique publié réécrit. L’avertissement préexistant sur trois sources non référencées est examiné et ces sources sont conservées."
+    },
     {
       "date": "2026-12-14",
       "text": "Veille du 14 décembre depuis le journal du 13, par recherche web en direct et ouverture des sources le jour même. Candidatures : aucun statut modifié. Attal confirme le maintien de sa candidature ; une déclaration ajoutée, première de la semaine du 14 décembre. L’entretien du Figaro n’est que partiellement accessible ; citation vérifiée dans la reprise intégrale de LCP, téléchargée directement après échec du lecteur web. Les pages de Nous France annoncent une campagne de Bertrand mais ne donnent pas de déclaration ferme lisible : son statut pressenti est conservé. Mesures : 20 ajouts, Lisnard 11, Kazib 3, Herlin 3, Labib 1 et Le Pen 2 ; trois mesures de Lisnard précisées ou actualisées avec historique du jour. Le compte rendu de LCP du 14 décembre est lu directement : réduction de 450 000 postes, abrogation de l’accord de 1968 et calendrier 2028. Le transfert de 450 000 agents vers le terrain reste distinct de la réduction des effectifs. Le libre choix de l’âge de retraite est ajouté sans déduire l’abandon du socle à 65 ans ; leur articulation n’est pas précisée. Les anciennes propositions et leurs historiques sont conservés. Kazib : complément scolaire de la page officielle non datée ; le programme intégral 2027 reste annoncé en préparation et le programme 2022 lié n’est pas traité comme nouveau. Herlin : complément ciblé santé et justice du déprogramme officiel non daté. Ces ajouts sont datés du constat, sans supposer une publication aujourd’hui. Labib : rattrapage du discours du 28 novembre, texte publié le 30 ; trois mesures existantes reçoivent cette confirmation. Aucune position précise sur le financement de l’Ukraine ou le vote des étrangers n’est déduite des orientations générales. Le Pen : deux propositions rapportées à La Réunion par Le Monde ; fonds souverain confirmé sans doublon, aucun taux de taxe inventé. Questionnaire : deux positions du test ajoutées pour Kazib, dont une adhésion partielle sur les effectifs faute de modalités de recrutement ; rotation éducation, santé, finances publiques, retraites, logement et sécurité dans le test et la banque. Aucune position supplémentaire de banque justifiée dans ce périmètre ; aucun énoncé ni version modifié. Revue complémentaire : Bertrand et Cazeneuve sur leurs sites ; Lalanne sur le site de campagne et SaintNazaireNews ; Durif dans Sud Radio et à l’adresse signalée de son site, qui redirige vers un site satirique, sans proposition retenue de ce dernier. Les parrainages citoyens de Lalanne ne sont pas des promesses d’élus. Les pages non datées et les annonces de réunions ne valent pas décompte de parrainages. Recherche nominative supplémentaire Platret, Hollande et Lassalle sans ajout fondé sur les seuls résultats ou les comparateurs. Le direct de La Dépêche couvre aussi Mélenchon, Tondelier, Philippe, Villepin, Glucksmann, Bayrou et Bardella ; pas de retrait ni de nouvelle candidature déduits des commentaires. Les candidats non approfondis restent dans la rotation hebdomadaire documentée par les journaux précédents. Sondages : index de la Commission ouvert, dernière enquête d’intentions de vote publiée Elabe du 12 décembre, déjà intégrée ; aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés, dates des 18 avril et 2 mai maintenues ; les nouvelles consultations ne sont pas un changement officiel. Parrainages : accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web ; aucun décompte nouveau identifié dans cette page, sans prétendre à une vérification exhaustive de toutes ses publications. Aucun candidat, mesure, question, source ou événement supprimé, aucun historique réécrit. Les trois sources déjà non référencées sont conservées ; avertissement préexistant examiné."
