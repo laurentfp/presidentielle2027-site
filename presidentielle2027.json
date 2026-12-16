@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:07:43Z",
+  "updatedAt": "2026-12-16T20:09:12Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6975,6 +6975,48 @@
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
       "kind": "presse",
       "date": "2026-12-15"
+    },
+    "bfmtv-2026-12-06-glucksmann-meeting-paris": {
+      "title": "Glucksmann : son premier meeting de campagne - 06/12",
+      "publisher": "BFMTV / Dailymotion",
+      "url": "https://www.dailymotion.com/video/xc2ya9y",
+      "date": "2026-12-06",
+      "kind": "discours"
+    },
+    "valeurs-actuelles-2026-12-16-lisnard-ecole": {
+      "title": "David Lisnard : « Le vrai danger fasciste, c’est LFI »",
+      "publisher": "Valeurs actuelles",
+      "url": "https://www.valeursactuelles.com/clubvaleurs/politique/david-lisnard-le-vrai-danger-fasciste-cest-lfi",
+      "date": "2026-12-16",
+      "kind": "entretien"
+    },
+    "lemonde-2026-12-16-direct-campagne": {
+      "title": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
+      "date": "2026-12-16",
+      "kind": "presse"
+    },
+    "ouest-france-2026-12-16-batho-ecologie": {
+      "title": "ENTRETIEN. « L’écologie n’est pas une sous-tendance de la gauche », affirme Delphine Batho, candidate à la présidentielle de 2027",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/entretien-lecologie-nest-pas-une-sous-tendance-de-la-gauche-affirme-delphine-batho-candidate-a-la-presidentielle-de-2027-039215f4-f892-11f1-bc35-f5b0b2963f67",
+      "date": "2026-12-16",
+      "kind": "entretien"
+    },
+    "arcom-2026-11-04-recommandation-presidentielle": {
+      "title": "Recommandation n° 2026-02 du 4 novembre 2026 de l’Autorité de régulation de la communication audiovisuelle et numérique aux services de communication audiovisuelle en vue de l’élection du Président de la République",
+      "publisher": "Arcom",
+      "url": "https://www.arcom.fr/sites/default/files/2026-12/Arcom-Recommandation-4-novembre-2026-de-Arcom-aux-services-communication-audiovisuelle-en-vue-de-election-du-President-de-la-Republique-01.pdf",
+      "date": "2026-11-04",
+      "kind": "officiel"
+    },
+    "info-gouv-2026-12-09-conseil-ministres-parrainages": {
+      "title": "Compte rendu du Conseil des ministres du 09 décembre 2026",
+      "publisher": "Gouvernement",
+      "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-09-12-2026",
+      "date": "2026-12-09",
+      "kind": "officiel"
     }
   },
   "candidates": [
@@ -22936,6 +22978,98 @@
               ]
             }
           ]
+        },
+        {
+          "id": "glucksmann-num-interdiction-marchandisation-donnees",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Interdiction de la marchandisation des données",
+          "detail": "Raphaël Glucksmann propose : Interdiction de la marchandisation des données personnelles. Discours du 6 décembre 2026, passage de 52 min 55 s à 53 min 38 s dans le replay BFMTV.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "bfmtv-2026-12-06-glucksmann-meeting-paris"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "bfmtv-2026-12-06-glucksmann-meeting-paris"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-num-interdiction-publicite-microciblee",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Interdiction de la publicité microciblée",
+          "detail": "Raphaël Glucksmann propose : Interdiction de la publicité microciblée. Discours du 6 décembre 2026, passage de 52 min 55 s à 53 min 38 s dans le replay BFMTV.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "bfmtv-2026-12-06-glucksmann-meeting-paris"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "bfmtv-2026-12-06-glucksmann-meeting-paris"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-num-reseau-social-europeen",
+          "themeKey": "num",
+          "subthemeKey": "num-plateformes",
+          "title": "Création d’un réseau social européen",
+          "detail": "Raphaël Glucksmann propose : Création d’un réseau social européen, sans modèle de financement précisé. Discours du 6 décembre 2026, passage de 52 min 55 s à 53 min 38 s dans le replay BFMTV.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "bfmtv-2026-12-06-glucksmann-meeting-paris"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "bfmtv-2026-12-06-glucksmann-meeting-paris"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-num-ceca-tech-ia",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Coopération européenne pour la technologie et l’IA",
+          "detail": "Raphaël Glucksmann propose : Création d’une « CECA de la tech et de l’IA » : chercheurs réunis, calcul mutualisé, marché harmonisé et investissements communs. Coopération entre pays volontaires si les vingt-sept États n’y participent pas. Discours du 6 décembre 2026, passage de 52 min 55 s à 53 min 38 s dans le replay BFMTV.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "bfmtv-2026-12-06-glucksmann-meeting-paris"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "bfmtv-2026-12-06-glucksmann-meeting-paris"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://glucks2027.fr/"
@@ -34252,6 +34386,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-15-direct-presidentielle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-edu-classement-europeen-fondamentaux",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Objectif de classement européen sur les fondamentaux",
+          "detail": "David Lisnard souhaite placer la France parmi les dix premiers pays européens sous cinq ans, puis parmi les trois premiers sous dix ans, pour les mathématiques, les sciences et l’expression française. Objectif annoncé dans la partie accessible de son entretien du 16 décembre 2026 ; le classement de référence n’est pas nommé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "valeurs-actuelles-2026-12-16-lisnard-ecole"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "valeurs-actuelles-2026-12-16-lisnard-ecole"
               ]
             }
           ]
@@ -50428,6 +50585,654 @@
               "sourceIds": [
                 "polony-nd-quinze-mesures-decembre-2026"
               ]
+            }
+          ]
+        },
+        {
+          "id": "polony-sec-peines-planchers-premiere-condamnation",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Peines planchers dès la première condamnation",
+          "detail": "Natacha Polony propose : Prison ferme avec des peines courtes, immédiates et incompressibles pour les violences physiques volontaires, les infractions commises avec une arme et le narcotrafic, dès la première condamnation. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-regroupement-familial-cinq-ans-deux-smic",
+          "themeKey": "imm",
+          "subthemeKey": "imm-integration",
+          "title": "Regroupement familial après cinq ans et sous condition de revenus",
+          "detail": "Natacha Polony propose : Regroupement familial soumis à cinq années de résidence et à des revenus professionnels équivalant à deux SMIC bruts. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-externalisation-demandes-asile",
+          "themeKey": "imm",
+          "subthemeKey": "imm-asile",
+          "title": "Externalisation des demandes d’asile",
+          "detail": "Natacha Polony propose : Traitement des demandes d’asile à l’extérieur du territoire français. Aucun pays partenaire ni calendrier ne sont précisés. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-immigration-etudiante-besoins-nation",
+          "themeKey": "imm",
+          "subthemeKey": "imm-integration",
+          "title": "Immigration étudiante adaptée aux besoins du pays",
+          "detail": "Natacha Polony propose : Adaptation de l’immigration étudiante aux besoins économiques et stratégiques nationaux, sans quota chiffré publié dans ce document. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-retablissement-delit-sejour-irregulier",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Rétablissement du délit de séjour irrégulier",
+          "detail": "Natacha Polony propose : Rétablissement d’une qualification pénale du séjour irrégulier. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-visas-cooperation-oqtf",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Visas conditionnés à la coopération sur les OQTF",
+          "detail": "Natacha Polony propose : Délivrance des visas conditionnée à la coopération des pays d’origine pour exécuter les obligations de quitter le territoire français. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-aide-developpement-cooperation-oqtf",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Aide au développement conditionnée à la coopération sur les OQTF",
+          "detail": "Natacha Polony propose : Aide publique au développement conditionnée à la coopération des pays d’origine pour exécuter les obligations de quitter le territoire français. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-imm-renegociation-schengen",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Renégociation des accords de Schengen",
+          "detail": "Natacha Polony propose : Renégociation des accords de Schengen, sans engagement de sortie de cet espace dans le document. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-san-remuneration-internes-2500-3000",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Rémunération des internes de 2 500 à 3 000 € nets",
+          "detail": "Natacha Polony propose : Revalorisation de la rémunération mensuelle des internes dans une fourchette de 2 500 à 3 000 € nets. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-san-revalorisation-medecins-generalistes",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Revalorisation de la rémunération des généralistes",
+          "detail": "Natacha Polony propose : Revalorisation de la rémunération des médecins généralistes ; aucun montant n’est donné. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-droit-garde-opposable-six-mois",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Droit opposable à une garde dès six mois",
+          "detail": "Natacha Polony propose : Création d’un droit national opposable à une solution de garde à partir de l’âge de six mois. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-200000-places-accueil-2032",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "200 000 places d’accueil supplémentaires d’ici 2032",
+          "detail": "Natacha Polony propose : Création de 200 000 places d’accueil supplémentaires pour la petite enfance d’ici 2032, avec priorité aux familles monoparentales. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ecol-renovation-canalisations-eau",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Rénovation des canalisations et des infrastructures d’eau",
+          "detail": "Natacha Polony propose : Plan de rénovation des canalisations et infrastructures pour réduire les pertes d’eau. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ecol-reutilisation-eaux-usees-dix-2030",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Réutilisation des eaux usées multipliée par dix d’ici 2030",
+          "detail": "Natacha Polony propose : Objectif de multiplier par dix la réutilisation des eaux usées traitées d’ici 2030. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ecol-protection-nappes-ecosystemes",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Protection renforcée des nappes et des écosystèmes aquatiques",
+          "detail": "Natacha Polony propose : Renforcement de la protection des nappes phréatiques et des écosystèmes aquatiques. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ecol-eau-potable-outremer-2032",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Eau potable en continu outre-mer d’ici 2032",
+          "detail": "Natacha Polony propose : Plan d’urgence financé par l’État pour garantir l’eau potable à toute heure aux Français d’outre-mer d’ici 2032. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-sec-imprescriptibilite-violences-sexuelles-mineurs",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Imprescriptibilité des violences sexuelles sur mineurs",
+          "detail": "Natacha Polony propose : Suppression de la prescription pour les viols et les agressions sexuelles commis sur des mineurs. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-sec-ordonnance-surete-enfant-24-heures",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Ordonnance de sûreté de l’enfant sous vingt-quatre heures",
+          "detail": "Natacha Polony propose : Création d’une ordonnance de sûreté permettant de protéger les enfants en danger dans les vingt-quatre heures. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-sec-interdiction-contact-enfants-condamnes",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Interdiction de travailler auprès d’enfants après condamnation",
+          "detail": "Natacha Polony propose : Interdiction de travailler au contact d’enfants pour les personnes condamnées pour violences sexuelles sur mineurs. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-sec-controle-antecedents-enfance",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Contrôle des antécédents des professionnels et bénévoles",
+          "detail": "Natacha Polony propose : Contrôle systématique des antécédents judiciaires des professionnels et bénévoles dans le cadre de la protection de l’enfance. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-san-doublement-unites-enfance-danger",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Doublement des unités pédiatriques pour les enfants en danger",
+          "detail": "Natacha Polony propose : Doublement des unités d’accueil pédiatrique de l’enfance en danger. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-san-soins-psychotrauma-enfants-gratuits",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Soins psychotraumatiques gratuits pour les enfants victimes",
+          "detail": "Natacha Polony propose : Accès gratuit aux soins psychotraumatiques pour chaque enfant victime de violences sexuelles. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-sec-avocat-specialise-enfants-gratuit",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Avocat spécialisé gratuit pour les enfants victimes",
+          "detail": "Natacha Polony propose : Accès gratuit à un avocat spécialisé pour chaque enfant victime de violences sexuelles. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-edu-prevention-violences-des-maternelle",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Prévention des violences sexuelles dès la maternelle",
+          "detail": "Natacha Polony propose : Renforcement de la prévention des violences sexuelles dès l’école maternelle. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-fis-economies-niches-fiscales-30-md",
+          "themeKey": "fis",
+          "subthemeKey": "fis-revenu",
+          "title": "30 Md€ d’économies sur les niches fiscales",
+          "detail": "Natacha Polony propose : Suppression des niches jugées inefficaces et recentrage des autres sur leur utilité économique et sociale, avec un objectif de 30 Md€ d’économies ; périodicité non précisée. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-fis-recettes-patrimoines-heritages-5-md",
+          "themeKey": "fis",
+          "subthemeKey": "fis-patrimoine",
+          "title": "5 Md€ de recettes sur les hauts patrimoines et héritages",
+          "detail": "Natacha Polony propose : Réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs. Objectif de 5 Md€ de recettes supplémentaires, sans périodicité précisée. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
+            }
+          ]
+        },
+        {
+          "id": "polony-ret-basculement-cotisations-csg-elargie",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Basculement des cotisations vers une CSG élargie",
+          "detail": "Natacha Polony propose : Transfert progressif des cotisations vers une CSG à assiette élargie, notamment aux revenus du capital, avec l’objectif de financer à terme toute la protection sociale par la CSG. Livret « 15 mesures pour changer la France », version de décembre 2026, pages 13 à 19, consulté le 16 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "polony-nd-quinze-mesures-decembre-2026"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "polony-nd-quinze-mesures-decembre-2026"
+              ],
+              "note": "Complément documentaire constaté le 16 décembre 2026 ; date de publication au jour près non établie."
             }
           ]
         }
@@ -71554,6 +72359,16 @@
             "sourceIds": [
               "publicsenat-2026-11-12-grand-oral-services-publics"
             ]
+          },
+          "polony": {
+            "value": 2,
+            "note": "Propose des peines planchers de prison ferme dès la première condamnation pour violences volontaires, infraction avec une arme ou narcotrafic.",
+            "measureIds": [
+              "polony-sec-peines-planchers-premiere-condamnation"
+            ],
+            "sourceIds": [
+              "polony-nd-quinze-mesures-decembre-2026"
+            ]
           }
         }
       },
@@ -78243,6 +79058,16 @@
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
             ]
+          },
+          "polony": {
+            "value": 1,
+            "note": "Soutient l’externalisation des demandes d’asile, sans préciser dans ce document les modalités de dépôt et d’examen.",
+            "measureIds": [
+              "polony-imm-externalisation-demandes-asile"
+            ],
+            "sourceIds": [
+              "polony-nd-quinze-mesures-decembre-2026"
+            ]
           }
         }
       },
@@ -78273,6 +79098,16 @@
             ],
             "sourceIds": [
               "debout-la-france-2026-10-12-projet-justice"
+            ]
+          },
+          "polony": {
+            "value": 2,
+            "note": "Propose de rétablir le délit de séjour irrégulier.",
+            "measureIds": [
+              "polony-imm-retablissement-delit-sejour-irregulier"
+            ],
+            "sourceIds": [
+              "polony-nd-quinze-mesures-decembre-2026"
             ]
           }
         }
@@ -94305,6 +95140,412 @@
           ]
         }
       ]
+    },
+    {
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNEWS"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-15",
+      "population": "1 001 inscrits issus de 1 032 adultes ; résultats parmi les inscrits certains de voter (notes 9 et 10 : 757 personnes) exprimant un choix.",
+      "sampleSize": 1001,
+      "method": "Questionnaire auto-administré en ligne (CAWI), quotas de sexe, âge, catégorie socioprofessionnelle, agglomération et région. Redressement sociodémographique et votes au premier tour de la présidentielle 2022 et des législatives 2024. Sondage OpinionWay pour CNEWS.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "id": "opinionway-cnews-2026-12-15-t1",
+      "margin": "Rapport : 1,6 à 3,7 points au plus au premier tour ; notice : tableau de référence 1,4 à 3,1 pour 1 001 personnes, bases exprimées plus réduites.",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "ow-cnews-1215-offre-publiee",
+          "label": "Offre publiée avec Attal, Philippe et Lisnard ; Arthaud : moins de 1 %, sans valeur numérique saisie. 703 répondants expriment un vote parmi 757 certains de voter ; 14 % sans intention publiée.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 2
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNEWS"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-15",
+      "population": "1 001 inscrits issus de 1 032 adultes ; résultats parmi les inscrits certains de voter (notes 9 et 10 : 757 personnes) exprimant un choix.",
+      "sampleSize": 1001,
+      "method": "Questionnaire auto-administré en ligne (CAWI), quotas de sexe, âge, catégorie socioprofessionnelle, agglomération et région. Redressement sociodémographique et votes au premier tour de la présidentielle 2022 et des législatives 2024. Sondage OpinionWay pour CNEWS.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "id": "opinionway-cnews-2026-12-15-t2",
+      "margin": "Rapport : au plus 4,0 points pour Mélenchon–Le Pen, 4,3 pour Lisnard–Le Pen, 4,0 pour Glucksmann–Le Pen.",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "ow-cnews-1215-melenchon-lepen",
+          "label": "Mélenchon – Le Pen ; 520 exprimés parmi 757 certains de voter ; 36 % sans intention publiée.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 32
+            },
+            {
+              "candidateId": "lepen",
+              "value": 68
+            }
+          ]
+        },
+        {
+          "id": "ow-cnews-1215-lisnard-lepen",
+          "label": "Lisnard – Le Pen ; 517 exprimés parmi 757 certains de voter ; 36 % sans intention publiée.",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 51
+            },
+            {
+              "candidateId": "lepen",
+              "value": 49
+            }
+          ]
+        },
+        {
+          "id": "ow-cnews-1215-glucksmann-lepen",
+          "label": "Glucksmann – Le Pen ; 587 exprimés parmi 757 certains de voter ; 29 % sans intention publiée.",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 45
+            },
+            {
+              "candidateId": "lepen",
+              "value": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "population": "1 605 inscrits sur les listes électorales issus de 1 703 adultes représentatifs de la population française âgée de 18 ans et plus. Résultats en suffrages exprimés ; effectifs exprimés par hypothèse non indiqués dans le rapport.",
+      "sampleSize": 1605,
+      "method": "Questionnaire auto-administré en ligne, quotas de sexe, âge et profession, stratification par région et catégorie d’agglomération. Baromètre des intentions de vote, vague 9.",
+      "margin": "Tableau de référence à 95 % du rapport : 1,1 à 2,5 points pour 1 500 personnes, 1,0 à 2,2 pour 2 000. Pas de marge ni de base exprimée spécifique à chaque hypothèse indiquée ; aucune interpolation ajoutée.",
+      "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
+      "id": "ifop-fiducial-2026-12-16-t1",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "ifop-1216-offre-elargie",
+          "label": "Offre élargie avec Attal, Philippe, Lisnard, Retailleau, Villepin, Polony et Riner, sans Tondelier.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 1.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2.5
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ifop-1216-philippe-lisnard",
+          "label": "Philippe et Lisnard ; sans Attal, Retailleau, Polony, Riner ni Tondelier. Arthaud : tiret dans le rapport, sans valeur numérique saisie.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "ifop-1216-philippe",
+          "label": "Philippe, sans Attal, Lisnard, Retailleau, Villepin, Polony, Riner ni Tondelier.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 16.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "ifop-1216-lisnard",
+          "label": "Lisnard, sans Attal, Philippe, Retailleau, Villepin, Polony, Riner ni Tondelier. Arthaud : tiret dans le rapport, sans valeur numérique saisie.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 21.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 23
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "population": "1 605 inscrits sur les listes électorales issus de 1 703 adultes représentatifs de la population française âgée de 18 ans et plus. Résultats en suffrages exprimés ; effectifs exprimés par hypothèse non indiqués dans le rapport.",
+      "sampleSize": 1605,
+      "method": "Questionnaire auto-administré en ligne, quotas de sexe, âge et profession, stratification par région et catégorie d’agglomération. Baromètre des intentions de vote, vague 9.",
+      "margin": "Tableau de référence à 95 % du rapport : 1,1 à 2,5 points pour 1 500 personnes, 1,0 à 2,2 pour 2 000. Pas de marge ni de base exprimée spécifique à chaque hypothèse indiquée ; aucune interpolation ajoutée.",
+      "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
+      "id": "ifop-fiducial-2026-12-16-t2",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "ifop-1216-melenchon-lepen",
+          "label": "Jean-Luc Mélenchon – Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 34
+            },
+            {
+              "candidateId": "lepen",
+              "value": 66
+            }
+          ]
+        },
+        {
+          "id": "ifop-1216-glucksmann-lepen",
+          "label": "Raphaël Glucksmann – Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 45
+            },
+            {
+              "candidateId": "lepen",
+              "value": 55
+            }
+          ]
+        },
+        {
+          "id": "ifop-1216-philippe-lepen",
+          "label": "Édouard Philippe – Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 43
+            },
+            {
+              "candidateId": "lepen",
+              "value": 57
+            }
+          ]
+        },
+        {
+          "id": "ifop-1216-lisnard-lepen",
+          "label": "David Lisnard – Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 49
+            },
+            {
+              "candidateId": "lepen",
+              "value": 51
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -94463,6 +95704,46 @@
       "kind": "debat",
       "sourceIds": [
         "fnaim-2026-11-02-programme-immo2026"
+      ]
+    },
+    {
+      "id": "parrainages-transmission-electronique-2027",
+      "date": "2027-01-01",
+      "title": "Entrée en vigueur de la transmission électronique des parrainages",
+      "description": "Possibilité annoncée de transmettre les présentations de candidats au Conseil constitutionnel par un téléservice avec FranceConnect+, en complément du courrier. Cette date ne constitue pas une ouverture annoncée de la collecte des parrainages.",
+      "kind": "echeance",
+      "sourceIds": [
+        "info-gouv-2026-12-09-conseil-ministres-parrainages"
+      ]
+    },
+    {
+      "id": "arcom-equite-temps-parole-2027",
+      "date": "2027-01-04",
+      "title": "Début de la période d’équité des temps de parole",
+      "description": "Première période de la recommandation de l’Arcom, du 4 janvier au 15 mars 2027, pour les interventions des candidats et de leurs soutiens à la radio et à la télévision.",
+      "kind": "echeance",
+      "sourceIds": [
+        "arcom-2026-11-04-recommandation-presidentielle"
+      ]
+    },
+    {
+      "id": "arcom-equite-renforcee-2027",
+      "date": "2027-03-16",
+      "title": "Début de la période d’équité renforcée à l’antenne",
+      "description": "Deuxième période prévue par l’Arcom jusqu’à la veille de la campagne officielle : équité des temps de parole et d’antenne dans des conditions de programmation comparables.",
+      "kind": "echeance",
+      "sourceIds": [
+        "arcom-2026-11-04-recommandation-presidentielle"
+      ]
+    },
+    {
+      "id": "campagne-officielle-premier-tour-2027",
+      "date": "2027-04-05",
+      "title": "Ouverture prévue de la campagne officielle du premier tour",
+      "description": "L’Arcom prévoit l’égalité des temps de parole et d’antenne pendant la campagne officielle, ouverte le deuxième lundi précédant le premier tour. Le 5 avril correspond au calendrier annoncé du premier tour au 18 avril, qui reste soumis au décret de convocation.",
+      "kind": "echeance",
+      "sourceIds": [
+        "arcom-2026-11-04-recommandation-presidentielle"
       ]
     }
   ],
@@ -96341,9 +97622,52 @@
       "sourceIds": [
         "bfm-2026-12-15-direct-presidentielle"
       ]
+    },
+    {
+      "id": "evt-lisnard-declaration-2026-12-16",
+      "date": "2026-12-16",
+      "type": "declaration",
+      "candidateIds": [
+        "lisnard"
+      ],
+      "text": "Dans un entretien à Valeurs actuelles publié le 16 décembre, rapporté par Le Monde, se prononce sur l’accueil de soutiens autour de son projet.",
+      "quote": "« Je veux additionner pour gagner, sans rien dénaturer de ce que je suis »",
+      "sourceIds": [
+        "lemonde-2026-12-16-direct-campagne"
+      ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-12-16",
+      "date": "2026-12-16",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Dans un entretien à BFMTV le 16 décembre, rapporté par Le Monde, affirme vouloir poursuivre sa campagne même si son pourvoi est rejeté.",
+      "quote": "« faire campagne avec un boulet au pied »",
+      "sourceIds": [
+        "lemonde-2026-12-16-direct-campagne"
+      ]
+    },
+    {
+      "id": "evt-batho-declaration-2026-12-16",
+      "date": "2026-12-16",
+      "type": "declaration",
+      "candidateIds": [
+        "batho"
+      ],
+      "text": "Dans la partie accessible de son entretien à Ouest-France du 16 décembre, défend la présence d’une candidature écologiste au premier tour.",
+      "quote": "« on n’a jamais eu autant besoin d’écologie »",
+      "sourceIds": [
+        "ouest-france-2026-12-16-batho-ecologie"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-16",
+      "text": "Veille du 16 décembre depuis le journal du 15, avec recherche web en direct et ouverture des sources le jour même. Mesures : 32 ajouts (Polony 27, Glucksmann 4, Lisnard 1). Polony : complément documentaire des pages 13 à 19 du livret officiel de décembre, non daté au jour près, constaté aujourd’hui ; justice, immigration, santé, petite enfance, eau et financement. Les 30 Md€ sur les niches et 5 Md€ sur les patrimoines ne sont pas annualisés ; leurs modalités ne sont pas inventées. Les soins, l’accès au droit et les contrôles sont distingués ; aucun mécanisme juridique proposé n’est présenté comme déjà applicable. La renégociation de Schengen ne vaut pas sortie, et les conditions du regroupement familial ne valent pas suspension. Glucksmann : rattrapage ciblé du passage numérique du discours du 6 décembre, replay BFMTV avec transcription ouvert, date confirmée sur le site officiel ; le repérage du 16 décembre par un comparateur n’est pas traité comme une annonce nouvelle du jour. Lisnard : objectif éducatif vérifié dans la partie accessible de Valeurs actuelles ; aucune mesure déduite de la partie réservée. Aucun texte de mesure existante modifié. Questionnaire : une position du test (peines planchers, Polony) et deux de banque (asile hors territoire, adhésion partielle faute de modalités de dépôt et d’examen ; délit de séjour irrégulier, Polony). Rotation sécurité, immigration, protection sociale et famille, santé, écologie et eau, numérique, fiscalité ; pas d’autre position précise déduite des orientations générales. Aucun énoncé ni version changé. Vie de la campagne : trois déclarations, Batho, Lisnard et Le Pen, premières de la semaine du 14 décembre pour chacun ; pas de seconde déclaration pour Philippe ou Retailleau. Les ouvertures de Lisnard à des soutiens ne sont pas une alliance conclue. La partie accessible de l’entretien de Batho confirme sa candidature distincte ; le reste est réservé. L’audience des QPC de Le Pen et les scénarios de calendrier ne justifient aucun changement de statut ; la décision officielle n’a pas été vérifiée, le site de la Cour de cassation exigeant JavaScript et des cookies. Aucun statut modifié. Sondages : deux enquêtes ajoutées, OpinionWay pour CNEWS, publiée le 15 décembre, et Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publiée le 16, en quatre objets séparant les tours : une et quatre hypothèses de premier tour, trois et quatre duels respectivement. Rapports complets ouverts puis téléchargés et lus ; notice OpinionWay 10433 recoupée. Arthaud à moins de 1 % chez OpinionWay et les tirets chez Ifop ne deviennent ni zéro ni estimation. Bases exprimées et marges OpinionWay propres aux duels conservées ; absence de bases exprimées spécifiques chez Ifop explicitée, aucune marge interpolée. La notice Ifop de cette nouvelle vague n’est pas encore repérée dans l’index de la Commission : rapport publié retenu et notice à compléter. Aucun score d’agrégateur ni moyenne repris. Agenda : quatre échéances documentées ajoutées, transmission électronique des parrainages au 1er janvier, équité Arcom au 4 janvier, équité renforcée au 16 mars et ouverture prévue de la campagne au 5 avril. La possibilité de transmettre un parrainage n’est pas l’ouverture de sa collecte. Les dates des 18 avril et 2 mai restent celles annoncées, sous réserve du décret de convocation ; Service Public et le compte rendu officiel du 9 décembre contrôlés. La divergence entre la date de liste évoquée par l’Arcom et le 26 mars de l’agenda n’est pas arbitrée sans nouvelle vérification du Conseil constitutionnel. Rotation complémentaire : Becht (accueil et journal du tour), Billetdoux, Riner, Legendre, Revillon d’Apreval, Saforcada et Collovati sur les pages officielles ouvertes ; aucun changement relevé dans ces pages, sans prétendre à une lecture exhaustive des documents liés. Retailleau : index et fiches de protection de l’enfance examinés, propositions déjà suivies le 15, aucun doublon. Philippe dans le direct du Monde : pas de mesure chiffrée nouvelle retenue sur la simplification du droit du travail. Repérage nominatif Platret et Bonnal : pas d’ajout fondé sur les seuls résultats de recherche ou comparateurs. Rohou et Chevé restent à approfondir, leurs pages n’ayant pas pu être ouvertes par le lecteur web. Parrainages : pages de Billetdoux, Riner, Legendre et Revillon d’Apreval examinées ; objectifs, soutiens citoyens et formulaires ne valent pas annonce chiffrée datée. Conseil constitutionnel inaccessible au lecteur web : aucun nouveau décompte officiel déclaré vérifié. Cette passe poursuit la rotation hebdomadaire documentée ; les autres candidats restent à revoir. Aucun candidat, mesure, question, source, sondage ou événement supprimé, aucun historique réécrit. Les trois sources déjà non référencées sont conservées ; les deux avertissements attendus d’absence de notice Ifop sont explicités."
+    },
     {
       "date": "2026-12-15",
       "text": "Veille du 15 décembre depuis le journal du 14, avec recherche web en direct et ouverture des sources le jour même. Mesures : 31 ajouts (Gabriel Attal 4, Édouard Philippe 4, Juan Branco 3, Bruno Retailleau 19, David Lisnard 1) ; trois fiches précisées ou corrigées avec historique du jour. Retailleau : fiches officielles mises à jour le 15 décembre, sur contrôles annuels, binômes en maternelle, suspensions, traitement hormonal des auteurs les plus dangereux, plateformes, mineurs placés, soins et signalement. Chaque proposition isolable est distinguée ; les mécanismes sont rapportés comme propositions, sans validation de leur applicabilité. Le contrôle annuel précise la fiche déjà suivie, sans déduire l’abandon de la priorité aux femmes annoncée antérieurement. L’enveloppe de 3 Md€ rapportée par Le Monde porte sur cinq ans, sans annualisation ni addition aux coûts non publiés des fiches. Une déclaration de Retailleau ajoutée, première de la semaine du 14 décembre ; la seconde déclaration d’Attal n’est pas dupliquée après celle du 14. Attal : rattrapage des fiches datées du 2 août, 11 septembre et 2 décembre ; parlementaires et simplification ajoutés, pouvoirs du maire précisés dans la mesure historique. L’interdiction du territoire est présentée comme une possibilité pour tout délit en séjour irrégulier, sans automatisme judiciaire déduit. Philippe : complément ciblé de la page santé du 30 novembre, régulation conditionnelle après négociation, délégations et dépistage en pharmacie. Correction documentaire du rythme de formation : 14 000 médecins par an, et non un total supplémentaire sur le mandat ; ancien identifiant et historique conservés. Branco : complément numérique de La Voie, page non datée constatée aujourd’hui, sans supposer une publication ou un changement de position daté du jour. Lisnard : cause nationale contre l’incivisme rapportée par Le Monde ; aucun élargissement de la déchéance de nationalité n’est déduit d’un résumé qui ne précise pas la condition de naturalisation récente déjà suivie. Philippe : opposition à la suppression de la carte scolaire ajoutée après son passage du soir sur BFMTV ; une déclaration de campagne sur le rassemblement, première de la semaine, sans alliance conclue déduite. Bouamrane, également évoqué par BFMTV, demeure retiré : sa référence à une candidature future n’est pas une nouvelle déclaration pour 2027. Questionnaire : une position du test pour Philippe, adhésion partielle car conditionnée à l’échec de la négociation ; trois positions de banque pour Attal, Branco et Philippe. Aucun énoncé ni version modifié. Rotation des thèmes santé, institutions, numérique, sécurité, éducation et famille. Le blocage de sites d’escortes impliquant des mineurs ne prouve pas une position générale sur le blocage des réseaux sociaux ; aucune opposition à un seuil précis de quinze ans n’est déduite du propos de Retailleau contre le blocage d’accès. Revue complémentaire : Arthaud, Egger, Asselineau, Dupont-Aignan, Markovic, Mathieu, Mikolajczak, Delmur et Zemmour sur les pages officielles ouvertes. Aucun changement relevé pour eux dans ce périmètre ; accueils, index d’actualités et présentation des programmes ne valent pas transcription exhaustive des textes ou des vidéos liés. As de Cœur a été téléchargé et lu directement après échec du lecteur web. Le direct du Monde et Euronews couvrent également Le Pen, Mélenchon, Tondelier et Glucksmann : aucun retrait, alliance ferme ni statut nouveau établi. La mise en réserve associative de Lisnard n’est pas un retrait de candidature. Parrainages : pages d’Egger, Branco, Asselineau, Markovic, Mathieu et Zemmour examinées ; objectifs, formulaires et appels aux élus ne donnent pas de nouvelle annonce chiffrée datée. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web ; aucun décompte nouveau identifié dans cette page, sans prétendre vérifier exhaustivement toutes ses publications. Sondages : index de la Commission ouvert ; dernière enquête d’intentions de vote, Elabe du 12 décembre, déjà intégrée, aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés, dates des 18 avril et 2 mai maintenues ; les consultations sur le calendrier ne sont pas un décret, aucune échéance nouvelle confirmée. Cette passe poursuit la rotation hebdomadaire documentée par les journaux précédents ; les autres candidats et thèmes restent à approfondir. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; aucun historique publié réécrit. L’avertissement préexistant sur trois sources non référencées est examiné et ces sources sont conservées."
