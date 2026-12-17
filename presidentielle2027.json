@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T20:09:12Z",
+  "updatedAt": "2026-12-17T20:07:27Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -7017,6 +7017,47 @@
       "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-09-12-2026",
       "date": "2026-12-09",
       "kind": "officiel"
+    },
+    "mei-2026-12-09-reponses-sans-trains": {
+      "title": "Réponses aux questions du collectif La Colère des Sans Trains",
+      "publisher": "Mouvement écologiste indépendant",
+      "url": "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/",
+      "kind": "programme",
+      "date": "2026-12-09"
+    },
+    "mei-2026-12-09-pesticides": {
+      "title": "PESTICIDES : ACCOMPAGNER LES AGRICULTEURS PLUTOT QUE CONTRAINDRE",
+      "publisher": "Mouvement écologiste indépendant",
+      "url": "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/",
+      "kind": "programme",
+      "date": "2026-12-09"
+    },
+    "mei-2026-12-09-filiere-bois": {
+      "title": "Réponse au Syndicat des Exploitants de la filière bois",
+      "publisher": "Mouvement écologiste indépendant",
+      "url": "https://les-ecologistes-mei.org/reponse-au-syndicat-des-exploitants-de-la-filiere-bois/",
+      "kind": "programme",
+      "date": "2026-12-09"
+    },
+    "lafrancehumaniste-nd-programme-chapitre-3": {
+      "title": "Allons à l’essentiel ! — Projet France 2027",
+      "publisher": "La France humaniste",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "kind": "programme"
+    },
+    "lemonde-2026-12-17-direct-campagne": {
+      "title": "EN DIRECT, présidentielle 2027 : les dernières informations et nos réponses à vos questions",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
+      "kind": "presse",
+      "date": "2026-12-17"
+    },
+    "afp-2026-12-17-apres-soutien-melenchon": {
+      "title": "Les anciens Insoumis de l'Après appellent à voter Mélenchon pour la présidentielle",
+      "publisher": "AFP / Tradebox",
+      "url": "https://www.tradebox.fr/fr/actualites/categorie/politique/les-anciens-insoumis-de-l-apres-appellent-a-voter-melenchon-pour-la-presidentielle-afp-1c38de2ba5c1fed1eab5159373db0332d5b464d2",
+      "kind": "presse",
+      "date": "2026-12-17"
     }
   },
   "candidates": [
@@ -17813,11 +17854,11 @@
           "themeKey": "inst",
           "subthemeKey": "inst-referendum",
           "title": "Création d’une « Remontée Citoyenne » permanente",
-          "detail": "Sept types de requêtes adressées à l’État, en ligne, en mairie ou avec un médiateur : avis, signalements, questions et propositions notamment.",
+          "detail": "Sept types de requêtes adressées à l’État, en ligne, en mairie ou avec un médiateur : avis, signalements, questions et propositions notamment. Chaque demande disposerait d’un suivi horodaté et d’une réponse motivée, avec orientation vers le service compétent.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-12-12",
-          "lastChanged": "2026-12-12",
+          "lastChanged": "2026-12-17",
           "sourceIds": [
             "cheve-programme-constat-2026-12-12"
           ],
@@ -17825,6 +17866,16 @@
             {
               "date": "2026-12-12",
               "type": "ajout",
+              "sourceIds": [
+                "cheve-programme-constat-2026-12-12"
+              ]
+            },
+            {
+              "date": "2026-12-17",
+              "type": "modification",
+              "before": "Sept types de requêtes adressées à l’État, en ligne, en mairie ou avec un médiateur : avis, signalements, questions et propositions notamment.",
+              "after": "Sept types de requêtes adressées à l’État, en ligne, en mairie ou avec un médiateur : avis, signalements, questions et propositions notamment. Chaque demande disposerait d’un suivi horodaté et d’une réponse motivée, avec orientation vers le service compétent.",
+              "note": "Précision documentaire du programme non daté consulté ce jour ; aucune nouvelle annonce datée supposée.",
               "sourceIds": [
                 "cheve-programme-constat-2026-12-12"
               ]
@@ -23067,6 +23118,29 @@
               "type": "ajout",
               "sourceIds": [
                 "bfmtv-2026-12-06-glucksmann-meeting-paris"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ent-industrie-12-pourcent-pib",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Industrie portée à 12 % du PIB",
+          "detail": "À Florange le 17 décembre, fixe un objectif de 12 %, contre 10 % cités dans son intervention, sans horizon précisé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-17",
+          "lastChanged": "2026-12-17",
+          "sourceIds": [
+            "lemonde-2026-12-17-direct-campagne"
+          ],
+          "history": [
+            {
+              "date": "2026-12-17",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-17-direct-campagne"
               ]
             }
           ]
@@ -42944,6 +43018,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "mlekuz-inst-depart-fin-processus-constituant",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Départ de la présidence à la fin du processus constituant",
+          "detail": "S’engage à quitter la fonction après le processus, que le projet constitutionnel soit approuvé ou rejeté ; calendrier publié jusqu’en 2029.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-17",
+          "lastChanged": "2026-12-17",
+          "sourceIds": [
+            "trajectoire2027-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-17",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire2027-nd-programme"
+              ]
+            }
+          ]
         }
       ],
       "programmeUrl": "https://trajectoire2027.fr/programme"
@@ -56207,7 +56304,8 @@
           "firstSeen": "2026-10-05",
           "lastChanged": "2026-10-05",
           "sourceIds": [
-            "mei-2026-10-05-livre-blanc-protection-environnement"
+            "mei-2026-10-05-livre-blanc-protection-environnement",
+            "mei-2026-12-09-pesticides"
           ],
           "history": [
             {
@@ -56398,7 +56496,8 @@
           "firstSeen": "2026-10-05",
           "lastChanged": "2026-10-05",
           "sourceIds": [
-            "mei-2026-10-05-livre-blanc-protection-environnement"
+            "mei-2026-10-05-livre-blanc-protection-environnement",
+            "mei-2026-12-09-filiere-bois"
           ],
           "history": [
             {
@@ -56613,6 +56712,374 @@
               "type": "ajout",
               "sourceIds": [
                 "mei-nd-projet-politique-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-agr-sortie-pesticides-2040",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Sortie progressive des pesticides à l’horizon 2040",
+          "detail": "Prévoit un accompagnement agricole et des pratiques agroécologiques, plutôt qu’une sortie imposée en cinq ans.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-pesticides"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-pesticides"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-agr-interdiction-pesticides-dangereux",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Interdiction immédiate des pesticides les plus dangereux",
+          "detail": "Demande une interdiction sans dérogation des produits dangereux ou faisant l’objet d’un doute sérieux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-pesticides"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-pesticides"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-agr-qualite-importations-agricoles",
+          "themeKey": "agr",
+          "subthemeKey": "agr-commerce",
+          "title": "Exigences de qualité équivalentes pour les produits agricoles importés",
+          "detail": "Recherche un traitement égal des productions françaises et importées, notamment sur leur teneur en substances chimiques.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-pesticides"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-pesticides"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-fis-tva-phytosanitaires",
+          "themeKey": "fis",
+          "subthemeKey": "fis-consommation",
+          "title": "Suppression des avantages de TVA sur les produits phytosanitaires",
+          "detail": "Souhaite une TVA qui ne favorise pas ces produits ; aucun taux n’est indiqué.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-pesticides"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-pesticides"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-regeneration-rail-cinq-milliards",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Régénération ferroviaire portée à environ 5 Md€ par an",
+          "detail": "Vise des voies âgées en moyenne de vingt ans ; distingue cet objectif des 4,5 Md€ prévus à partir de 2028.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-reponses-sans-trains"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-reponses-sans-trains"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-fis-suppression-niches-plus-aises",
+          "themeKey": "fis",
+          "subthemeKey": "fis-revenu",
+          "title": "Suppression des niches fiscales bénéficiant aux plus aisés",
+          "detail": "Propose de retirer les dispositifs permettant aux ménages aisés de réduire leur imposition.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-reponses-sans-trains"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-reponses-sans-trains"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ent-arret-progressif-aides-entreprises",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Arrêt progressif des aides publiques aux entreprises",
+          "detail": "Vise notamment les prises en charge de cotisations, en commençant par les aides sans contrepartie ou alimentant les dividendes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-reponses-sans-trains"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-reponses-sans-trains"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-fin-limitation-cabinets-conseil",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Limitation du recours aux cabinets de conseil",
+          "detail": "Privilégie les compétences disponibles dans l’administration.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-reponses-sans-trains"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-reponses-sans-trains"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-capacites-trains-nuit",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Ouverture de capacités pour les trains de nuit",
+          "detail": "Invite les gestionnaires à proposer des circulations adaptées aux distances et à la maintenance, éventuellement certains jours seulement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-reponses-sans-trains"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-reponses-sans-trains"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-moratoire-infrastructures-non-indispensables",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Moratoire sur les nouvelles infrastructures non indispensables",
+          "detail": "Concerne notamment routes, aéroports et lignes à grande vitesse ; distingue les relocalisations réduisant les nuisances.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-reponses-sans-trains"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-reponses-sans-trains"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-transition-forestiere-25-ans",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Transformation de la filière forestière sur vingt-cinq ans",
+          "detail": "Prévoit un pilotage public et des étapes quinquennales.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-filiere-bois"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-filiere-bois"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-restauration-sols-forestiers",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Restauration nationale des sols forestiers",
+          "detail": "Adapte l’exploitation pour limiter le tassement et la dégradation des sols.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-filiere-bois"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-filiere-bois"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-expertise-biomasse-independante",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Expertise indépendante sur la biomasse forestière",
+          "detail": "Associe les organismes scientifiques et l’Académie des sciences pour évaluer ressources et prélèvements soutenables.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-filiere-bois"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-filiere-bois"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-hierarchie-usages-bois",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Priorité au bois d’œuvre avant les usages énergétiques",
+          "detail": "Réserve prioritairement l’énergie aux résidus, sous-produits et bois sans meilleur débouché ; refuse le broyage des haies à cette fin.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-filiere-bois"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-filiere-bois"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-aides-bois-chaleur-conditionnees",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Aides au chauffage au bois sous conditions",
+          "detail": "Demande un soutien comparable aux autres chauffages décarbonés, conditionné aux performances, aux émissions et aux combustibles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-filiere-bois"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-filiere-bois"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-renouvellement-chauffages-bois",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Remplacement prioritaire des anciens chauffages au bois polluants",
+          "detail": "Prévoit un accompagnement tenant compte des moyens des ménages et des territoires.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "mei-2026-12-09-filiere-bois"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-09-filiere-bois"
               ]
             }
           ]
@@ -66247,6 +66714,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "villepin-inst-financement-audiovisuel-ir",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Affectation de 4 % de l’impôt sur le revenu à l’audiovisuel public",
+          "detail": "Prévoit une fraction constante de la recette de cet impôt pour stabiliser le financement du service public audiovisuel.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-17",
+          "lastChanged": "2026-12-17",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-3"
+          ],
+          "history": [
+            {
+              "date": "2026-12-17",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-inst-commission-citoyenne-audiovisuel",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Contrôle citoyen des politiques éditoriales de l’audiovisuel public",
+          "detail": "Propose un organe permanent représentatif des Français pour examiner Radio France, France Télévisions et l’audiovisuel extérieur.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-17",
+          "lastChanged": "2026-12-17",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-3"
+          ],
+          "history": [
+            {
+              "date": "2026-12-17",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-3"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://lafrancehumaniste.fr/",
@@ -74592,6 +75105,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch13-s5-souverainete-alimentaire"
             ]
+          },
+          "rohou": {
+            "value": 1,
+            "note": "Demande une qualité équivalente des produits importés, notamment sur les résidus chimiques, sans détailler toutes les normes de production.",
+            "measureIds": [
+              "rohou-agr-qualite-importations-agricoles"
+            ],
+            "sourceIds": [
+              "mei-2026-12-09-pesticides"
+            ]
           }
         }
       },
@@ -76409,6 +76932,16 @@
             ],
             "sourceIds": [
               "nouspresident-2026-07-02-pour-une-separation-de-l-argent"
+            ]
+          },
+          "rohou": {
+            "value": 1,
+            "note": "Privilégie les compétences administratives et propose de limiter les consultants privés, sans définir une interdiction générale.",
+            "measureIds": [
+              "rohou-fin-limitation-cabinets-conseil"
+            ],
+            "sourceIds": [
+              "mei-2026-12-09-reponses-sans-trains"
             ]
           }
         }
@@ -80722,6 +81255,16 @@
             ],
             "sourceIds": [
               "publicsenat-2026-12-07-grand-oral-liberte-informer"
+            ]
+          },
+          "villepin": {
+            "value": -1,
+            "note": "Recherche un financement stable par une fraction de l’impôt sur le revenu ; ne chiffre pas son évolution par rapport au budget actuel.",
+            "measureIds": [
+              "villepin-inst-financement-audiovisuel-ir"
+            ],
+            "sourceIds": [
+              "lafrancehumaniste-nd-programme-chapitre-3"
             ]
           }
         }
@@ -95285,17 +95828,17 @@
       "fieldworkStart": "2026-12-14",
       "fieldworkEnd": "2026-12-16",
       "publishedAt": "2026-12-16",
-      "population": "1 605 inscrits sur les listes électorales issus de 1 703 adultes représentatifs de la population française âgée de 18 ans et plus. Résultats en suffrages exprimés ; effectifs exprimés par hypothèse non indiqués dans le rapport.",
+      "population": "1 605 inscrits issus de 1 703 adultes représentatifs de la France métropolitaine (18 ans et plus). Bases exprimées et certains de voter propres à chaque hypothèse dans la notice ; résultats en suffrages exprimés.",
       "sampleSize": 1605,
-      "method": "Questionnaire auto-administré en ligne, quotas de sexe, âge et profession, stratification par région et catégorie d’agglomération. Baromètre des intentions de vote, vague 9.",
-      "margin": "Tableau de référence à 95 % du rapport : 1,1 à 2,5 points pour 1 500 personnes, 1,0 à 2,2 pour 2 000. Pas de marge ni de base exprimée spécifique à chaque hypothèse indiquée ; aucune interpolation ajoutée.",
+      "method": "Questionnaire auto-administré en ligne, quotas de sexe, âge et profession, stratification par région et catégorie d’agglomération. Baromètre des intentions de vote, vague 9. Redressement politique : premier tour 2022, européennes 2024 et premier tour des législatives 2024, selon la notice.",
+      "margin": "Notice : marges propres aux scores, de 0,4 à 2,9 points dans l’offre élargie, de 0,6 à 2,9 avec Philippe et Lisnard, de 0,4 à 3,0 avec Philippe seul et de 0,9 à 2,9 avec Lisnard seul.",
       "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
       "id": "ifop-fiducial-2026-12-16-t1",
       "round": 1,
       "hypotheses": [
         {
           "id": "ifop-1216-offre-elargie",
-          "label": "Offre élargie avec Attal, Philippe, Lisnard, Retailleau, Villepin, Polony et Riner, sans Tondelier.",
+          "label": "Offre élargie avec Attal, Philippe, Lisnard, Retailleau, Villepin, Polony et Riner, sans Tondelier. Notice : 1225 exprimés, dont 1000 certains de voter ; ne sait pas 16.1 %, abstention 2.7 %, blanc ou nul 4.9 %.",
           "results": [
             {
               "candidateId": "arthaud",
@@ -95357,7 +95900,7 @@
         },
         {
           "id": "ifop-1216-philippe-lisnard",
-          "label": "Philippe et Lisnard ; sans Attal, Retailleau, Polony, Riner ni Tondelier. Arthaud : tiret dans le rapport, sans valeur numérique saisie.",
+          "label": "Philippe et Lisnard ; sans Attal, Retailleau, Polony, Riner ni Tondelier. Arthaud : tiret dans le rapport, sans valeur numérique saisie. Notice : 1228 exprimés, dont 1006 certains de voter ; ne sait pas 15 %, abstention 2.7 %, blanc ou nul 5.8 %.",
           "results": [
             {
               "candidateId": "melenchon",
@@ -95399,7 +95942,7 @@
         },
         {
           "id": "ifop-1216-philippe",
-          "label": "Philippe, sans Attal, Lisnard, Retailleau, Villepin, Polony, Riner ni Tondelier.",
+          "label": "Philippe, sans Attal, Lisnard, Retailleau, Villepin, Polony, Riner ni Tondelier. Notice : 1158 exprimés, dont 949 certains de voter ; ne sait pas 16.8 %, abstention 3.5 %, blanc ou nul 7.5 %.",
           "results": [
             {
               "candidateId": "arthaud",
@@ -95437,7 +95980,7 @@
         },
         {
           "id": "ifop-1216-lisnard",
-          "label": "Lisnard, sans Attal, Philippe, Retailleau, Villepin, Polony, Riner ni Tondelier. Arthaud : tiret dans le rapport, sans valeur numérique saisie.",
+          "label": "Lisnard, sans Attal, Philippe, Retailleau, Villepin, Polony, Riner ni Tondelier. Arthaud : tiret dans le rapport, sans valeur numérique saisie. Notice : 1216 exprimés, dont 997 certains de voter ; ne sait pas 15 %, abstention 2.9 %, blanc ou nul 6.4 %.",
           "results": [
             {
               "candidateId": "melenchon",
@@ -95469,7 +96012,8 @@
             }
           ]
         }
-      ]
+      ],
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
     },
     {
       "institute": "Ifop-Fiducial",
@@ -95481,17 +96025,17 @@
       "fieldworkStart": "2026-12-14",
       "fieldworkEnd": "2026-12-16",
       "publishedAt": "2026-12-16",
-      "population": "1 605 inscrits sur les listes électorales issus de 1 703 adultes représentatifs de la population française âgée de 18 ans et plus. Résultats en suffrages exprimés ; effectifs exprimés par hypothèse non indiqués dans le rapport.",
+      "population": "1 605 inscrits issus de 1 703 adultes représentatifs de la France métropolitaine (18 ans et plus). Bases exprimées et certains de voter propres à chaque hypothèse dans la notice ; résultats en suffrages exprimés.",
       "sampleSize": 1605,
-      "method": "Questionnaire auto-administré en ligne, quotas de sexe, âge et profession, stratification par région et catégorie d’agglomération. Baromètre des intentions de vote, vague 9.",
-      "margin": "Tableau de référence à 95 % du rapport : 1,1 à 2,5 points pour 1 500 personnes, 1,0 à 2,2 pour 2 000. Pas de marge ni de base exprimée spécifique à chaque hypothèse indiquée ; aucune interpolation ajoutée.",
+      "method": "Questionnaire auto-administré en ligne, quotas de sexe, âge et profession, stratification par région et catégorie d’agglomération. Baromètre des intentions de vote, vague 9. Redressement politique : premier tour 2022, européennes 2024 et premier tour des législatives 2024, selon la notice.",
+      "margin": "Notice : ±3,2 points pour Mélenchon–Le Pen et Glucksmann–Le Pen, ±3,3 pour Philippe–Le Pen, ±3,4 pour Lisnard–Le Pen.",
       "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
       "id": "ifop-fiducial-2026-12-16-t2",
       "round": 2,
       "hypotheses": [
         {
           "id": "ifop-1216-melenchon-lepen",
-          "label": "Jean-Luc Mélenchon – Marine Le Pen",
+          "label": "Jean-Luc Mélenchon – Marine Le Pen Notice : 1022 exprimés, dont 821 certains de voter ; ne sait pas 9.2 %, abstention 6.4 %, blanc ou nul 20.8 %.",
           "results": [
             {
               "candidateId": "melenchon",
@@ -95505,7 +96049,7 @@
         },
         {
           "id": "ifop-1216-glucksmann-lepen",
-          "label": "Raphaël Glucksmann – Marine Le Pen",
+          "label": "Raphaël Glucksmann – Marine Le Pen Notice : 1149 exprimés, dont 922 certains de voter ; ne sait pas 9.2 %, abstention 5 %, blanc ou nul 14.2 %.",
           "results": [
             {
               "candidateId": "glucksmann",
@@ -95519,7 +96063,7 @@
         },
         {
           "id": "ifop-1216-philippe-lepen",
-          "label": "Édouard Philippe – Marine Le Pen",
+          "label": "Édouard Philippe – Marine Le Pen Notice : 1105 exprimés, dont 886 certains de voter ; ne sait pas 8.5 %, abstention 6.4 %, blanc ou nul 16.2 %.",
           "results": [
             {
               "candidateId": "philippe",
@@ -95533,7 +96077,7 @@
         },
         {
           "id": "ifop-1216-lisnard-lepen",
-          "label": "David Lisnard – Marine Le Pen",
+          "label": "David Lisnard – Marine Le Pen Notice : 1026 exprimés, dont 821 certains de voter ; ne sait pas 11 %, abstention 6 %, blanc ou nul 19.1 %.",
           "results": [
             {
               "candidateId": "lisnard",
@@ -95542,6 +96086,437 @@
             {
               "candidateId": "lepen",
               "value": 51
+            }
+          ]
+        }
+      ],
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
+    },
+    {
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldworkStart": "2026-12-09",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-17",
+      "sampleSize": 1045,
+      "population": "1 135 adultes représentatifs de la population française (18 ans et plus), dont 1 045 inscrits. Résultats parmi les inscrits décidés pour un candidat, hors certains de ne pas voter ; bases brutes et pondérées propres à chaque scénario.",
+      "method": "Panel propriétaire en ligne. Pondération : genre, âge, région, CSP, diplôme, intérêt politique, habitat et vote présidentiel 2022 ; intentions de vote également pondérées par âge, participation en 2022 et intention de voter (échelle 0–10).",
+      "margin": "Notice : ±1,4 à ±3,1 points pour les résultats d’ensemble ; tableaux à 95 % selon l’effectif, jusqu’à ±3,7 pour 700, ±4,0 pour 600 et ±4,4 pour 500 personnes. Les bases par scénario sont indiquées ; aucune marge interpolée.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "reportUrl": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+      "id": "yougov-huffpost-2026-12-17-t1",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "yg-1217-offre-elargie",
+          "label": "Offre élargie, Tondelier testée malgré son retrait survenu pendant le terrain. Base : 784 exprimés bruts, 712 pondérés ; 228 inscrits sans choix, 25 certains de ne pas voter ; 8 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "philippe",
+              "value": 5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "attal",
+              "value": 4
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 15
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 2
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 15
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-attal-lisnard",
+          "label": "Attal avec Lisnard et Villepin, sans Philippe ni Retailleau ; Tondelier testée. Base : 778 exprimés bruts, 698 pondérés ; 234 inscrits sans choix, 25 certains de ne pas voter ; 8 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 15
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-philippe-lisnard",
+          "label": "Philippe avec Lisnard et Villepin, sans Attal ni Retailleau ; Tondelier testée. Base : 781 exprimés bruts, 700 pondérés ; 233 inscrits sans choix, 25 certains de ne pas voter ; 6 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 14
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 2
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "villepin",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-lisnard",
+          "label": "Lisnard sans Attal, Philippe, Retailleau ni Tondelier ; Villepin testé. Base : 765 exprimés bruts, 684 pondérés ; 250 inscrits sans choix, 25 certains de ne pas voter ; 5 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 20
+            },
+            {
+              "candidateId": "villepin",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-philippe",
+          "label": "Philippe sans Attal, Lisnard, Retailleau ni Tondelier ; Villepin testé. Base : 746 exprimés bruts, 670 pondérés ; 268 inscrits sans choix, 25 certains de ne pas voter ; 6 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 12
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "lepen",
+              "value": 39
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 2
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 4
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "villepin",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-offre-elargie-riner-polony",
+          "label": "Offre élargie avec Riner et Polony ; Tondelier testée. Base : 786 exprimés bruts, 703 pondérés ; 227 inscrits sans choix, 25 certains de ne pas voter ; 7 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 13
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 14
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldworkStart": "2026-12-09",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-17",
+      "sampleSize": 1045,
+      "population": "1 135 adultes représentatifs de la population française (18 ans et plus), dont 1 045 inscrits. Résultats parmi les inscrits décidés pour un candidat, hors certains de ne pas voter ; bases brutes et pondérées propres à chaque scénario.",
+      "method": "Panel propriétaire en ligne. Pondération : genre, âge, région, CSP, diplôme, intérêt politique, habitat et vote présidentiel 2022 ; intentions de vote également pondérées par âge, participation en 2022 et intention de voter (échelle 0–10).",
+      "margin": "Notice : ±1,4 à ±3,1 points pour les résultats d’ensemble ; tableaux à 95 % selon l’effectif, jusqu’à ±3,7 pour 700, ±4,0 pour 600 et ±4,4 pour 500 personnes. Les bases par scénario sont indiquées ; aucune marge interpolée.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "reportUrl": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+      "id": "yougov-huffpost-2026-12-17-t2",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "yg-1217-philippe-lepen",
+          "label": "Édouard Philippe – Marine Le Pen. Base : 669 exprimés bruts, 594 pondérés ; 345 inscrits sans choix, 23 certains de ne pas voter ; 8 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 42
+            },
+            {
+              "candidateId": "lepen",
+              "value": 58
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-lepen-glucksmann",
+          "label": "Marine Le Pen – Raphaël Glucksmann. Base : 733 exprimés bruts, 647 pondérés ; 282 inscrits sans choix, 23 certains de ne pas voter ; 7 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "lepen",
+              "value": 56
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 44
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-melenchon-lepen",
+          "label": "Jean-Luc Mélenchon – Marine Le Pen. Base : 669 exprimés bruts, 597 pondérés ; 346 inscrits sans choix, 23 certains de ne pas voter ; 7 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 33
+            },
+            {
+              "candidateId": "lepen",
+              "value": 67
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-attal-lepen",
+          "label": "Gabriel Attal – Marine Le Pen. Base : 658 exprimés bruts, 583 pondérés ; 359 inscrits sans choix, 23 certains de ne pas voter ; 5 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "attal",
+              "value": 40
+            },
+            {
+              "candidateId": "lepen",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-philippe-melenchon",
+          "label": "Édouard Philippe – Jean-Luc Mélenchon. Base : 520 exprimés bruts, 461 pondérés ; 494 inscrits sans choix, 23 certains de ne pas voter ; 8 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 62
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 38
+            }
+          ]
+        },
+        {
+          "id": "yg-1217-lepen-lisnard",
+          "label": "Marine Le Pen – David Lisnard. Base : 633 exprimés bruts, 561 pondérés ; 385 inscrits sans choix, 23 certains de ne pas voter ; 4 pondérations non calculables exclues.",
+          "results": [
+            {
+              "candidateId": "lepen",
+              "value": 53
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 47
             }
           ]
         }
@@ -97661,9 +98636,25 @@
       "sourceIds": [
         "ouest-france-2026-12-16-batho-ecologie"
       ]
+    },
+    {
+      "id": "evt-melenchon-ralliement-2026-12-17",
+      "date": "2026-12-17",
+      "type": "ralliement",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Reçoit le soutien du mouvement L’Après après une consultation interne approuvant l’appel à voter pour lui à 67,2 %, avec 63,3 % de participation.",
+      "sourceIds": [
+        "afp-2026-12-17-apres-soutien-melenchon"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-17",
+      "text": "Veille du 17 décembre depuis le journal du 16, avec recherche web en direct et ouverture des sources le jour même. Mesures : 20 ajouts, Rohou 16, Villepin 2, Mlekuz 1, Glucksmann 1. Rohou : rattrapage des trois réponses officielles publiées le 9 décembre sur pesticides, rail et bois, téléchargées et lues directement après des échecs intermittents du lecteur web. La date est confirmée par les métadonnées et l’index officiel ; elle n’est pas présentée comme une annonce du jour. Les MAEC et le plan de vieillissement forestier existants reçoivent une confirmation sans doublon. Les 5 Md€ de régénération ferroviaire sont distingués de l’objectif de 4,5 Md€ en 2028 ; aucune hausse globale des subventions au rail déduite. Villepin : complément ciblé du chapitre 3 non daté, observé aujourd’hui, sur financement et contrôle citoyen de l’audiovisuel ; les 4 % concernent une part de l’impôt et non un taux supplémentaire. Mlekuz : engagement de départ après le processus constituant ajouté à partir du programme officiel non daté ; les étapes proposées ne sont pas des échéances officielles de l’élection. Chevé : une mesure précisée avec historique du jour sur traçabilité et réponse motivée ; rattrapage documentaire, sans changement de position supposé. Glucksmann : objectif industriel annoncé à Florange, sans calendrier inventé. Questionnaire : une position du test (Rohou, qualité des importations) et deux de banque (Rohou, cabinets de conseil ; Villepin, financement audiovisuel), adhésions ou opposition partielles car le périmètre complet ou l’évolution budgétaire ne sont pas établis. Rotation agriculture, écologie et transports, énergie et forêt, fiscalité, finances publiques, entreprises et institutions ; aucun énoncé ni version modifié. Campagne : un ralliement ajouté, soutien du mouvement L’Après à Mélenchon après consultation interne ; aucune alliance législative ni décision personnelle d’Autain déduite de ce vote collectif. Cazeneuve : Le Parisien annonce une officialisation future, aucun retrait ou ralliement acquis enregistré aujourd’hui. Hollande maintient une possibilité conditionnelle pour janvier ; statut conservé. Les demandes de retrait de Muselier ne sont pas des retraits d’Attal ou Retailleau. Le calendrier judiciaire de Le Pen ne constitue pas un changement de statut. Sondages : une enquête YouGov pour Le HuffPost ajoutée en deux objets, six hypothèses de premier tour et six duels, terrain du 9 au 15 décembre, publication du 17. Rapport original et notice 10436 ouverts, téléchargés et recoupés pour chaque hypothèse. Valeurs pondérées reprises, bases brutes et pondérées et exclusions distinguées ; aucune conversion des exclus en scores ni moyenne calculée. Tondelier reste dans les scénarios où elle était testée pendant le terrain, malgré son retrait. Notice Ifop 10434 ajoutée aux deux objets du 16 décembre : bases et certains de voter, non-exprimés et marges propres aux scénarios complétés, aucun score modifié. Notices CSA 10435 et Elabe 10438 examinées : enquêtes thématiques, pas d’intentions de vote supplémentaires. Rotation complémentaire sur les pages officielles ouvertes : Arthaud, Philippot, Bertrand, Lassalle et Cazeneuve ; aucun changement relevé dans ces pages, sans transcription exhaustive des documents ou vidéos liés. Panorama du Parisien, daté du 25 novembre, et recherche nominative pour Breton, Pigasse, Borne, Valls et Rousseau : pas de modification sur des résultats de recherche seuls. L’invitation de Chenu à Breton et Lisnard n’établit aucun accord. Mélenchon et Tondelier : texte officiel de coalition consulté, sans réécriture des faits déjà publiés ni transcription intégrale de ses propositions. Les autres candidats restent dans la rotation hebdomadaire documentée par les journaux précédents. Parrainages : aucun nouveau total daté vérifié ; accueils et formulaires ne valent pas promesses d’élus. Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte identifié sur l’accueil, sans prétendre vérifier exhaustivement toutes les publications. Agenda : info.gouv.fr contrôlé ; consultations gouvernementales encore en cours selon Le Parisien, aucune modification des dates ou nouvelle échéance officielle confirmée. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques publiés conservés. Les trois sources déjà non référencées sont conservées ; avertissement préexistant examiné."
+    },
     {
       "date": "2026-12-16",
       "text": "Veille du 16 décembre depuis le journal du 15, avec recherche web en direct et ouverture des sources le jour même. Mesures : 32 ajouts (Polony 27, Glucksmann 4, Lisnard 1). Polony : complément documentaire des pages 13 à 19 du livret officiel de décembre, non daté au jour près, constaté aujourd’hui ; justice, immigration, santé, petite enfance, eau et financement. Les 30 Md€ sur les niches et 5 Md€ sur les patrimoines ne sont pas annualisés ; leurs modalités ne sont pas inventées. Les soins, l’accès au droit et les contrôles sont distingués ; aucun mécanisme juridique proposé n’est présenté comme déjà applicable. La renégociation de Schengen ne vaut pas sortie, et les conditions du regroupement familial ne valent pas suspension. Glucksmann : rattrapage ciblé du passage numérique du discours du 6 décembre, replay BFMTV avec transcription ouvert, date confirmée sur le site officiel ; le repérage du 16 décembre par un comparateur n’est pas traité comme une annonce nouvelle du jour. Lisnard : objectif éducatif vérifié dans la partie accessible de Valeurs actuelles ; aucune mesure déduite de la partie réservée. Aucun texte de mesure existante modifié. Questionnaire : une position du test (peines planchers, Polony) et deux de banque (asile hors territoire, adhésion partielle faute de modalités de dépôt et d’examen ; délit de séjour irrégulier, Polony). Rotation sécurité, immigration, protection sociale et famille, santé, écologie et eau, numérique, fiscalité ; pas d’autre position précise déduite des orientations générales. Aucun énoncé ni version changé. Vie de la campagne : trois déclarations, Batho, Lisnard et Le Pen, premières de la semaine du 14 décembre pour chacun ; pas de seconde déclaration pour Philippe ou Retailleau. Les ouvertures de Lisnard à des soutiens ne sont pas une alliance conclue. La partie accessible de l’entretien de Batho confirme sa candidature distincte ; le reste est réservé. L’audience des QPC de Le Pen et les scénarios de calendrier ne justifient aucun changement de statut ; la décision officielle n’a pas été vérifiée, le site de la Cour de cassation exigeant JavaScript et des cookies. Aucun statut modifié. Sondages : deux enquêtes ajoutées, OpinionWay pour CNEWS, publiée le 15 décembre, et Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publiée le 16, en quatre objets séparant les tours : une et quatre hypothèses de premier tour, trois et quatre duels respectivement. Rapports complets ouverts puis téléchargés et lus ; notice OpinionWay 10433 recoupée. Arthaud à moins de 1 % chez OpinionWay et les tirets chez Ifop ne deviennent ni zéro ni estimation. Bases exprimées et marges OpinionWay propres aux duels conservées ; absence de bases exprimées spécifiques chez Ifop explicitée, aucune marge interpolée. La notice Ifop de cette nouvelle vague n’est pas encore repérée dans l’index de la Commission : rapport publié retenu et notice à compléter. Aucun score d’agrégateur ni moyenne repris. Agenda : quatre échéances documentées ajoutées, transmission électronique des parrainages au 1er janvier, équité Arcom au 4 janvier, équité renforcée au 16 mars et ouverture prévue de la campagne au 5 avril. La possibilité de transmettre un parrainage n’est pas l’ouverture de sa collecte. Les dates des 18 avril et 2 mai restent celles annoncées, sous réserve du décret de convocation ; Service Public et le compte rendu officiel du 9 décembre contrôlés. La divergence entre la date de liste évoquée par l’Arcom et le 26 mars de l’agenda n’est pas arbitrée sans nouvelle vérification du Conseil constitutionnel. Rotation complémentaire : Becht (accueil et journal du tour), Billetdoux, Riner, Legendre, Revillon d’Apreval, Saforcada et Collovati sur les pages officielles ouvertes ; aucun changement relevé dans ces pages, sans prétendre à une lecture exhaustive des documents liés. Retailleau : index et fiches de protection de l’enfance examinés, propositions déjà suivies le 15, aucun doublon. Philippe dans le direct du Monde : pas de mesure chiffrée nouvelle retenue sur la simplification du droit du travail. Repérage nominatif Platret et Bonnal : pas d’ajout fondé sur les seuls résultats de recherche ou comparateurs. Rohou et Chevé restent à approfondir, leurs pages n’ayant pas pu être ouvertes par le lecteur web. Parrainages : pages de Billetdoux, Riner, Legendre et Revillon d’Apreval examinées ; objectifs, soutiens citoyens et formulaires ne valent pas annonce chiffrée datée. Conseil constitutionnel inaccessible au lecteur web : aucun nouveau décompte officiel déclaré vérifié. Cette passe poursuit la rotation hebdomadaire documentée ; les autres candidats restent à revoir. Aucun candidat, mesure, question, source, sondage ou événement supprimé, aucun historique réécrit. Les trois sources déjà non référencées sont conservées ; les deux avertissements attendus d’absence de notice Ifop sont explicités."
