@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T20:07:27Z",
+  "updatedAt": "2026-12-18T20:05:40Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -7058,6 +7058,73 @@
       "url": "https://www.tradebox.fr/fr/actualites/categorie/politique/les-anciens-insoumis-de-l-apres-appellent-a-voter-melenchon-pour-la-presidentielle-afp-1c38de2ba5c1fed1eab5159373db0332d5b464d2",
       "kind": "presse",
       "date": "2026-12-17"
+    },
+    "ouestfrance-2026-12-16-cazeneuve-renonce": {
+      "title": "Présidentielle 2027. « Ma candidature n’est pas d’actualité » : Bernard Cazeneuve officialisera son soutien à Raphaël Glucksmann vendredi",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67",
+      "kind": "entretien",
+      "date": "2026-12-16"
+    },
+    "lcp-2026-12-18-cazeneuve-soutien-glucksmann": {
+      "title": "Présidentielle: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+      "publisher": "LCP – Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael",
+      "kind": "presse",
+      "date": "2026-12-18"
+    },
+    "attal-2026-12-18-ukraine-soutien": {
+      "title": "« L’Ukraine pourra toujours compter sur la France » : pourquoi Gabriel Attal se rend en Ukraine",
+      "publisher": "Gabriel Attal – site de campagne",
+      "url": "https://attalpresident.fr/actualites/pourquoi-gabriel-attal-se-rend-en-ukraine",
+      "kind": "programme",
+      "date": "2026-12-18"
+    },
+    "attal-2026-12-18-projet-ecole": {
+      "title": "« L’école, c’est ce qu’il y a de plus important » : le projet de Gabriel Attal pour l’École",
+      "publisher": "Gabriel Attal – site de campagne",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-projet-ecole",
+      "kind": "programme",
+      "date": "2026-12-18"
+    },
+    "attal-2026-09-09-ministre-education-cinq-ans": {
+      "title": "Un seul ministre de l’Éducation pendant cinq ans",
+      "publisher": "Gabriel Attal – site de campagne",
+      "url": "https://attalpresident.fr/programme/mesures/un-seul-ministre-education",
+      "kind": "programme",
+      "date": "2026-09-09"
+    },
+    "attal-2026-07-23-test-pme": {
+      "title": "Rendre obligatoire un test PME avant chaque loi",
+      "publisher": "Gabriel Attal – site de campagne",
+      "url": "https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi",
+      "kind": "programme",
+      "date": "2026-07-23"
+    },
+    "pcf-2026-12-resume-plan-climat": {
+      "title": "Plan climat Empreinte2050 – Résumé du document complet",
+      "publisher": "Parti communiste français / revue Progressistes",
+      "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+      "kind": "programme"
+    },
+    "ouestfrance-2026-12-18-melenchon-eau-guadeloupe": {
+      "title": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d’euros pour venir à bout de la crise de l’eau en Guadeloupe",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6",
+      "kind": "presse",
+      "date": "2026-12-18"
+    },
+    "marinelepen-nd-deplacements": {
+      "title": "Les déplacements.",
+      "publisher": "Marine Le Pen – site de campagne",
+      "url": "https://www.marinelepen.com/deplacements",
+      "kind": "programme"
+    },
+    "dubuisson-nd-outre-mer": {
+      "title": "La vision des Outre-mer",
+      "publisher": "Emmanuel Dubuisson – site de campagne",
+      "url": "https://dubuisson2027.fr/dossiers/7-outre-mer",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -8058,13 +8125,14 @@
           "themeKey": "def",
           "subthemeKey": "def-industrie",
           "title": "Dissuasion nucléaire « avancée »",
-          "detail": "Gabriel Attal propose une dissuasion nucléaire « avancée ». Figure sur son site de campagne, rubrique « Frontières ».",
+          "detail": "Propose d’étendre la protection nucléaire française aux alliés européens, en maintenant la décision finale entre les mains du président français. Précision du site de campagne du 18 décembre sur la dissuasion « avancée » déjà suivie.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-18",
           "sourceIds": [
-            "attalpresident-nd-programme-de-gabriel-attal-frontieres"
+            "attalpresident-nd-programme-de-gabriel-attal-frontieres",
+            "attal-2026-12-18-ukraine-soutien"
           ],
           "history": [
             {
@@ -8074,6 +8142,16 @@
                 "attalpresident-nd-programme-de-gabriel-attal-frontieres"
               ],
               "note": "Source non datée : date d'entrée dans le fichier."
+            },
+            {
+              "date": "2026-12-18",
+              "type": "modification",
+              "before": "Dissuasion nucléaire « avancée » — Gabriel Attal propose une dissuasion nucléaire « avancée ». Figure sur son site de campagne, rubrique « Frontières ».",
+              "after": "Dissuasion nucléaire « avancée » — Propose d’étendre la protection nucléaire française aux alliés européens, en maintenant la décision finale entre les mains du président français. Précision du site de campagne du 18 décembre sur la dissuasion « avancée » déjà suivie.",
+              "note": "Précision documentaire sur le périmètre européen et la décision finale ; aucun changement de position supposé.",
+              "sourceIds": [
+                "attal-2026-12-18-ukraine-soutien"
+              ]
             }
           ]
         },
@@ -8472,7 +8550,8 @@
           "lastChanged": "2026-08-25",
           "sourceIds": [
             "lcp-2026-08-25-presidentielle-retour-du-certificat-d-etudes",
-            "attalpresident-2026-10-06-lci-face-aux-lyceens"
+            "attalpresident-2026-10-06-lci-face-aux-lyceens",
+            "attal-2026-12-18-projet-ecole"
           ],
           "history": [
             {
@@ -8489,14 +8568,15 @@
           "id": "attal-edu-loi-programmation-ecole",
           "themeKey": "edu",
           "subthemeKey": "edu-ecole",
-          "title": "Loi de programmation pour l'école portée par un ministre en poste cinq ans",
-          "detail": "Gabriel Attal propose une loi de programmation pluriannuelle pour l'école, conduite par un ministre « qui restera en poste cinq ans ». Entretien au Monde rapporté par LCP, 25 août 2026.",
+          "title": "Loi de programmation pour l’école portée par un ministre en poste cinq ans",
+          "detail": "Propose un ministre de l’Éducation nommé pour cinq ans, numéro deux du gouvernement, et une loi de programmation scolaire votée dès 2027, fixant objectifs et moyens du mandat.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-25",
-          "lastChanged": "2026-08-25",
+          "lastChanged": "2026-12-18",
           "sourceIds": [
-            "lcp-2026-08-25-presidentielle-retour-du-certificat-d-etudes"
+            "lcp-2026-08-25-presidentielle-retour-du-certificat-d-etudes",
+            "attal-2026-09-09-ministre-education-cinq-ans"
           ],
           "history": [
             {
@@ -8504,6 +8584,16 @@
               "type": "ajout",
               "sourceIds": [
                 "lcp-2026-08-25-presidentielle-retour-du-certificat-d-etudes"
+              ]
+            },
+            {
+              "date": "2026-12-18",
+              "type": "modification",
+              "before": "Loi de programmation pour l'école portée par un ministre en poste cinq ans — Gabriel Attal propose une loi de programmation pluriannuelle pour l'école, conduite par un ministre « qui restera en poste cinq ans ». Entretien au Monde rapporté par LCP, 25 août 2026.",
+              "after": "Loi de programmation pour l’école portée par un ministre en poste cinq ans — Propose un ministre de l’Éducation nommé pour cinq ans, numéro deux du gouvernement, et une loi de programmation scolaire votée dès 2027, fixant objectifs et moyens du mandat.",
+              "note": "Rattrapage de la fiche datée du 9 septembre, mise à jour le 12 décembre ; rang du ministre et calendrier précisés.",
+              "sourceIds": [
+                "attal-2026-09-09-ministre-education-cinq-ans"
               ]
             }
           ]
@@ -8908,7 +8998,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "attalpresident-nd-programme-de-gabriel-attal-frontieres"
+            "attalpresident-nd-programme-de-gabriel-attal-frontieres",
+            "attal-2026-12-18-ukraine-soutien"
           ],
           "history": [
             {
@@ -11442,6 +11533,172 @@
               "sourceIds": [
                 "attal-2026-12-02-interdiction-territoire"
               ]
+            }
+          ]
+        },
+        {
+          "id": "attal-etr-mobilisation-avoirs-russes",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Mobilisation des avoirs russes gelés pour l’Ukraine",
+          "detail": "Propose de mobiliser les avoirs russes gelés en Europe pour soutenir l’Ukraine. Aucun montant ni mécanisme de saisie n’est précisé dans cette page de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "attal-2026-12-18-ukraine-soutien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-18-ukraine-soutien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-autonomie-chefs-etablissement",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Autonomie accrue des chefs d’établissement",
+          "detail": "Propose de laisser les chefs d’établissement expérimenter et organiser les remplacements et la permanence des enseignements, dans le cadre d’objectifs nationaux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "attal-2026-12-18-projet-ecole"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-18-projet-ecole"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-inst-evaluation-publique-annuelle",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Évaluation publique annuelle des mesures",
+          "detail": "Propose de publier chaque année une évaluation de chaque mesure gouvernementale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-09-09",
+          "lastChanged": "2026-09-09",
+          "sourceIds": [
+            "attal-2026-09-09-ministre-education-cinq-ans"
+          ],
+          "history": [
+            {
+              "date": "2026-09-09",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-09-09-ministre-education-cinq-ans"
+              ],
+              "note": "Rattrapage documentaire : fiche datée du 9 septembre, ouverte le 18 décembre ; aucun changement de position daté du jour supposé."
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-loi-programmation-energie",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Loi de programmation pour l’énergie",
+          "detail": "Propose une loi de programmation pour l’énergie.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-09-09",
+          "lastChanged": "2026-09-09",
+          "sourceIds": [
+            "attal-2026-09-09-ministre-education-cinq-ans"
+          ],
+          "history": [
+            {
+              "date": "2026-09-09",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-09-09-ministre-education-cinq-ans"
+              ],
+              "note": "Rattrapage documentaire : fiche datée du 9 septembre, ouverte le 18 décembre ; aucun changement de position daté du jour supposé."
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-loi-programmation-adaptation",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Loi de programmation pour l’adaptation climatique",
+          "detail": "Propose une loi de programmation pour l’adaptation au changement climatique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-09-09",
+          "lastChanged": "2026-09-09",
+          "sourceIds": [
+            "attal-2026-09-09-ministre-education-cinq-ans"
+          ],
+          "history": [
+            {
+              "date": "2026-09-09",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-09-09-ministre-education-cinq-ans"
+              ],
+              "note": "Rattrapage documentaire : fiche datée du 9 septembre, ouverte le 18 décembre ; aucun changement de position daté du jour supposé."
+            }
+          ]
+        },
+        {
+          "id": "attal-sec-loi-programmation-justice",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Loi de programmation pour la justice",
+          "detail": "Propose une loi de programmation pour la justice.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-09-09",
+          "lastChanged": "2026-09-09",
+          "sourceIds": [
+            "attal-2026-09-09-ministre-education-cinq-ans"
+          ],
+          "history": [
+            {
+              "date": "2026-09-09",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-09-09-ministre-education-cinq-ans"
+              ],
+              "note": "Rattrapage documentaire : fiche datée du 9 septembre, ouverte le 18 décembre ; aucun changement de position daté du jour supposé."
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-test-pme-avant-loi",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Test PME obligatoire avant chaque loi",
+          "detail": "Propose une évaluation préalable des coûts et obligations de chaque nouvelle loi pour les petites entreprises.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-07-23",
+          "lastChanged": "2026-07-23",
+          "sourceIds": [
+            "attal-2026-07-23-test-pme"
+          ],
+          "history": [
+            {
+              "date": "2026-07-23",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-07-23-test-pme"
+              ],
+              "note": "Rattrapage d’une fiche ancienne retrouvée depuis le compte rendu de campagne du 18 décembre."
             }
           ]
         }
@@ -16684,13 +16941,10 @@
       "sortName": "cazeneuve",
       "party": "La Convention",
       "partyShort": "La Convention",
-      "status": "pressenti",
-      "statusDate": "2026-05-19",
+      "status": "retire",
+      "statusDate": "2026-12-16",
       "statusSourceIds": [
-        "lcp-2026-05-19-presidentielle-2027-bernard-cazeneuve-fait-pa",
-        "lcp-2026-07-16-presidentielle-2027-pret-a-se-lancer",
-        "la-convention-2026-07-15-lettre-aux-francais",
-        "publicsenat-2026-10-14-election-presidentielle-2027-qui-sont"
+        "ouestfrance-2026-12-16-cazeneuve-renonce"
       ],
       "statusHistory": [
         {
@@ -16700,6 +16954,14 @@
           "sourceIds": [
             "lcp-2026-05-19-presidentielle-2027-bernard-cazeneuve-fait-pa"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "status": "retire",
+          "sourceIds": [
+            "ouestfrance-2026-12-16-cazeneuve-renonce"
+          ],
+          "note": "Écarte sa propre candidature dans un entretien à Ouest-France et annonce son soutien à Raphaël Glucksmann ; soutien officialisé le 18 décembre."
         }
       ],
       "bio": "Premier ministre de décembre 2016 à mai 2017, après avoir été ministre de l'Intérieur de 2014 à 2016. Maire de Cherbourg-Octeville de 2001 à 2012. Avocat, il a lancé en 2023 le mouvement La Convention après avoir quitté le Parti socialiste en 2022.",
@@ -18800,6 +19062,30 @@
               "sourceIds": [
                 "dubuisson2027-2026-10-19-dossier-justice-probite"
               ]
+            }
+          ]
+        },
+        {
+          "id": "dubuisson-inst-strategies-territoriales-outre-mer",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Stratégies de développement propres à chaque territoire ultramarin",
+          "detail": "Propose de construire avec chaque territoire ultramarin une stratégie adaptée aux besoins locaux de production, d’échanges et de services publics. Aucun budget ni échéance chiffrée précisés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "dubuisson-nd-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "dubuisson-nd-outre-mer"
+              ],
+              "note": "Page de programme non datée, observée le 18 décembre ; aucun changement de position daté du jour supposé."
             }
           ]
         }
@@ -29919,6 +30205,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-14-direct-presidentielle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-ecol-geothermie-extraction-lithium",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Soutien à la géothermie couplée à l’extraction de lithium",
+          "detail": "Soutient la géothermie, notamment associée à l’extraction de lithium, lors de la visite du site Arverne à Schwabwiller le 18 décembre. Aucun objectif chiffré annoncé sur cette page.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "marinelepen-nd-deplacements"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "marinelepen-nd-deplacements"
               ]
             }
           ]
@@ -42116,6 +42425,75 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-12-07-grand-oral-liberte-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-ecol-eau-guadeloupe-23-milliards",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Plan de 2,3 milliards d’euros pour l’eau en Guadeloupe",
+          "detail": "Propose 2,3 Md€ sur le quinquennat pour l’eau et l’assainissement, dont 670 M€ la première année d’exécution. Annonce du 17 décembre rapportée par Ouest-France.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-ecol-dettes-eau-guadeloupe",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Annulation de certaines dettes d’eau en Guadeloupe",
+          "detail": "Propose d’annuler les dettes d’eau des usagers liées aux anciens opérateurs ou à des services non rendus. Annonce du 17 décembre rapportée par Ouest-France.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-ecol-operation-interet-national-eau-guadeloupe",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Opération d’intérêt national sur l’eau en Guadeloupe",
+          "detail": "Propose une opération d’intérêt national de sept ans pour l’eau en Guadeloupe. Annonce du 17 décembre rapportée par Ouest-France.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
               ]
             }
           ]
@@ -59549,6 +59927,198 @@
               ]
             }
           ]
+        },
+        {
+          "id": "roussel-ecol-autoroutes-publiques-fin-concessions",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Gestion publique des autoroutes à la fin des concessions",
+          "detail": "Propose une entreprise publique autoroutière à l’expiration des concessions, entre 2031 et 2035, avec baisse des péages.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-14",
+          "lastChanged": "2026-12-14",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ],
+              "note": "Rattrapage des annonces du 14 décembre relatées sur le site officiel, consulté le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-ent-deux-cv-electrique-poissy",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Production d’une 2 CV électrique à Poissy",
+          "detail": "Propose une 2 CV électrique produite à Poissy, vendue moins de 10 000 €, avec 4 000 à 5 000 emplois créés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-14",
+          "lastChanged": "2026-12-14",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ],
+              "note": "Rattrapage des annonces du 14 décembre relatées sur le site officiel, consulté le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-ent-clio-electrique-flins",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Production d’une Clio électrique à Flins",
+          "detail": "Propose une Clio électrique produite à Flins, avec 4 000 à 5 000 emplois créés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-14",
+          "lastChanged": "2026-12-14",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ],
+              "note": "Rattrapage des annonces du 14 décembre relatées sur le site officiel, consulté le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-ent-industrie-15-pib-2035",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Industrie portée à 15 % du PIB en 2035",
+          "detail": "Propose de porter la part industrielle de 10 % à 15 % du PIB d’ici 2035.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-14",
+          "lastChanged": "2026-12-14",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ],
+              "note": "Rattrapage des annonces du 14 décembre relatées sur le site officiel, consulté le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-ent-deux-millions-emplois-industrie",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Création de deux millions d’emplois industriels",
+          "detail": "Annonce deux millions d’emplois dans son projet de reconquête industrielle.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-14",
+          "lastChanged": "2026-12-14",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ],
+              "note": "Rattrapage des annonces du 14 décembre relatées sur le site officiel, consulté le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-fin-relance-transition-500-milliards",
+          "themeKey": "fin",
+          "subthemeKey": "fin-economies",
+          "title": "Relance de 500 milliards d’euros sur cinq ans",
+          "detail": "Propose 500 milliards d’euros de relance sur cinq ans pour la transition.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-14",
+          "lastChanged": "2026-12-14",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ],
+              "note": "Rattrapage des annonces du 14 décembre relatées sur le site officiel, consulté le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-ecol-demonstrateur-neutrons-rapides",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Démonstrateur nucléaire à neutrons rapides dans les années 2040",
+          "detail": "Le plan du PCF prévoit un démonstrateur à neutrons rapides dans la décennie 2040 pour fermer le cycle du combustible.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "pcf-2026-12-resume-plan-climat"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "pcf-2026-12-resume-plan-climat"
+              ],
+              "note": "Résumé du plan lié par le site de campagne, non daté au jour près ; observé le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-ecol-reacteurs-minimum-70-ans",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Prolongation des centrales nucléaires jusqu’à au moins 70 ans",
+          "detail": "Le plan du PCF prévoit une durée de fonctionnement d’au moins 70 ans, sous contrôle de l’autorité de sûreté et avec adaptation au réchauffement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "pcf-2026-12-resume-plan-climat"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "pcf-2026-12-resume-plan-climat"
+              ],
+              "note": "Résumé du plan lié par le site de campagne, non daté au jour près ; observé le 18 décembre."
+            }
+          ]
         }
       ]
     },
@@ -71437,12 +72007,13 @@
         "stances": {
           "attal": {
             "value": 2,
-            "note": "Propose une dissuasion nucléaire « avancée ».",
+            "note": "Propose une protection nucléaire des alliés européens, avec décision finale française.",
             "measureIds": [
               "attal-def-dissuasion-avancee"
             ],
             "sourceIds": [
-              "attalpresident-nd-programme-de-gabriel-attal-frontieres"
+              "attalpresident-nd-programme-de-gabriel-attal-frontieres",
+              "attal-2026-12-18-ukraine-soutien"
             ]
           },
           "villepin": {
@@ -72293,6 +72864,16 @@
             ],
             "sourceIds": [
               "generationecologie-2026-02-24-soutien-ukraine"
+            ]
+          },
+          "attal": {
+            "value": 1,
+            "note": "Propose de mobiliser les avoirs gelés, sans préciser le mécanisme de saisie.",
+            "measureIds": [
+              "attal-etr-mobilisation-avoirs-russes"
+            ],
+            "sourceIds": [
+              "attal-2026-12-18-ukraine-soutien"
             ]
           }
         },
@@ -80370,6 +80951,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch13-s3-organiser-le-100-denergies"
             ]
+          },
+          "roussel": {
+            "value": 2,
+            "note": "Le plan du PCF prévoit au moins 70 ans sous contrôle de sûreté.",
+            "measureIds": [
+              "roussel-ecol-reacteurs-minimum-70-ans"
+            ],
+            "sourceIds": [
+              "pcf-2026-12-resume-plan-climat"
+            ]
           }
         }
       },
@@ -80682,6 +81273,16 @@
             ],
             "sourceIds": [
               "nouspresident-2026-07-17-pour-renouer-avec-le-temps-des-loisirs"
+            ]
+          },
+          "roussel": {
+            "value": 2,
+            "note": "Propose une gestion publique à l’échéance des concessions.",
+            "measureIds": [
+              "roussel-ecol-autoroutes-publiques-fin-concessions"
+            ],
+            "sourceIds": [
+              "roussel-nd-accueil-grand-oral-batiment"
             ]
           }
         }
@@ -98648,9 +99249,51 @@
       "sourceIds": [
         "afp-2026-12-17-apres-soutien-melenchon"
       ]
+    },
+    {
+      "id": "evt-cazeneuve-retrait-2026-12-16",
+      "date": "2026-12-16",
+      "type": "retrait",
+      "candidateIds": [
+        "cazeneuve"
+      ],
+      "text": "Écarte sa propre candidature dans un entretien à Ouest-France.",
+      "sourceIds": [
+        "ouestfrance-2026-12-16-cazeneuve-renonce"
+      ]
+    },
+    {
+      "id": "evt-cazeneuve-ralliement-2026-12-18",
+      "date": "2026-12-18",
+      "type": "ralliement",
+      "candidateIds": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "text": "Officialise son soutien à Raphaël Glucksmann lors d’une conférence de presse commune à Paris.",
+      "sourceIds": [
+        "lcp-2026-12-18-cazeneuve-soutien-glucksmann"
+      ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-17",
+      "date": "2026-12-17",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Se prononce sur les investissements pour l’eau en Guadeloupe lors de son déplacement à Capesterre-Belle-Eau.",
+      "sourceIds": [
+        "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+      ],
+      "quote": "« Il faut prendre une décision et mettre les moyens immédiatement »"
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-18",
+      "text": "Veille du 18 décembre depuis le journal du 17, par recherche web en direct et ouverture des sources le jour même. Candidatures : Bernard Cazeneuve passe de pressenti à retiré, renonciation datée du 16 décembre selon son entretien à Ouest-France désormais ouvert ; le soutien à Glucksmann est officialisé le 18 selon LCP et l’AFP. Deux événements distincts, retrait le 16 et soutien le 18 ; le terme technique ralliement décrit ce soutien, sans ignorer que Cazeneuve récuse ce mot dans la dépêche AFP. Aucune mesure de Cazeneuve transférée à Glucksmann. Mesures : 20 ajouts (Attal 7, Roussel 8, Mélenchon 3, Le Pen 1, Dubuisson 1) et deux précisions d’Attal avec historique du jour. Attal : mobilisation des avoirs russes, autonomie scolaire, test PME, évaluation annuelle et trois lois de programmation. Les fiches datées de juillet et septembre sont un rattrapage documentaire, pas des annonces nouvelles du jour. Dissuasion : décision finale française précisée ; école : ministre numéro deux et loi dès 2027. L’article sur le Medef confirme les propositions de sa porte-parole ; le quart du temps différencié et l’assistant IA sont déjà suivis, sans doublon. Roussel : rattrapage des annonces du 14 décembre sur autoroutes, automobile, industrie et relance ; la page officielle n’est pas datée mais ses comptes rendus le sont. Résumé officiel du plan climat téléchargé et lu après échec du lecteur web : prolongation sous contrôle de sûreté et démonstrateur nucléaire complétés. Les 500 Md€ sur cinq ans annoncés sur le site ne sont ni annualisés ni présentés comme la somme des circuits financiers du PDF ; les deux millions d’emplois n’ont pas de calendrier propre précisé. Mélenchon : trois objets distingués, enveloppe sur le quinquennat avec première tranche, dettes des usagers et opération de sept ans ; aucun élargissement de l’annulation des dettes au-delà du périmètre publié. Le Pen : soutien à la géothermie et au lithium vérifié sur son site, sans cible de production déduite. Dubuisson : complément de sa page Outre-mer non datée, sans inventer de budget ; dossiers référendum et fiscalité relus, propositions déjà suivies. Questionnaire : une position du test ajoutée pour Attal sur les avoirs russes, adhésion partielle car mobilisation ne précise pas la saisie ; deux positions de banque pour Roussel sur autoroutes et prolongation des réacteurs. Note et source de la position déjà connue d’Attal sur la dissuasion précisées, sans changement de valeur. Rotation défense, Europe, affaires étrangères, éducation, entreprises, finances publiques, écologie et institutions ; pas de position sur l’armée européenne déduite des orientations générales. Aucun énoncé ni version modifié. Campagne : une déclaration de Mélenchon du 17 décembre ajoutée, première de la semaine ; aucune seconde déclaration pour Attal, Le Pen ou Retailleau déjà suivis. Rotation complémentaire sur pages ouvertes : Arthaud, Batho, Labib (accueil et index présidentiel), Lisnard, Retailleau, Platret (France 2050 et communiqué du 16 repris par Creusot Infos), Ruffin et Cazeneuve. Aucun changement relevé pour eux dans ce périmètre, hors Cazeneuve ; les recommandations du rapport signé Olivier Vial ne sont pas assimilées à un programme personnel de Platret. Breton : article du Monde ouvert, refus de devenir ministre de Le Pen, aucune alliance déduite des rencontres ou de l’invitation de Chenu. Recherche nominative complémentaire Bonnal et Philippe sans ajout sur des résultats seuls. Sondages : index de la Commission ouvert, dernière enquête d’intentions de vote YouGov du 17 déjà intégrée ; notice 10439 Odoxa ouverte, discussions familiales et non intentions de vote. Le baromètre Verian décrit par Le Monde porte sur l’image du RN, aucun score électoral ajouté. Aucun nouveau sondage intégré. Parrainages : espace élus de Dubuisson vérifié, aucun total de promesses ; accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web, aucun nouveau décompte identifié sur cette page, sans prétendre à une vérification exhaustive. Agenda : Service Public et info.gouv.fr contrôlés, dates annoncées des 18 avril et 2 mai conservées dans l’attente du décret ; ni réunion de campagne ni hypothèse de changement de date ajoutée comme échéance officielle. La revue poursuit la rotation hebdomadaire documentée ; elle ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques conservés. Quatre sources restent non référencées : les trois préexistantes et une ancienne source de statut de Cazeneuve, après actualisation de ses références courantes. Elles sont conservées pour stabilité ; avertissement examiné."
+    },
     {
       "date": "2026-12-17",
       "text": "Veille du 17 décembre depuis le journal du 16, avec recherche web en direct et ouverture des sources le jour même. Mesures : 20 ajouts, Rohou 16, Villepin 2, Mlekuz 1, Glucksmann 1. Rohou : rattrapage des trois réponses officielles publiées le 9 décembre sur pesticides, rail et bois, téléchargées et lues directement après des échecs intermittents du lecteur web. La date est confirmée par les métadonnées et l’index officiel ; elle n’est pas présentée comme une annonce du jour. Les MAEC et le plan de vieillissement forestier existants reçoivent une confirmation sans doublon. Les 5 Md€ de régénération ferroviaire sont distingués de l’objectif de 4,5 Md€ en 2028 ; aucune hausse globale des subventions au rail déduite. Villepin : complément ciblé du chapitre 3 non daté, observé aujourd’hui, sur financement et contrôle citoyen de l’audiovisuel ; les 4 % concernent une part de l’impôt et non un taux supplémentaire. Mlekuz : engagement de départ après le processus constituant ajouté à partir du programme officiel non daté ; les étapes proposées ne sont pas des échéances officielles de l’élection. Chevé : une mesure précisée avec historique du jour sur traçabilité et réponse motivée ; rattrapage documentaire, sans changement de position supposé. Glucksmann : objectif industriel annoncé à Florange, sans calendrier inventé. Questionnaire : une position du test (Rohou, qualité des importations) et deux de banque (Rohou, cabinets de conseil ; Villepin, financement audiovisuel), adhésions ou opposition partielles car le périmètre complet ou l’évolution budgétaire ne sont pas établis. Rotation agriculture, écologie et transports, énergie et forêt, fiscalité, finances publiques, entreprises et institutions ; aucun énoncé ni version modifié. Campagne : un ralliement ajouté, soutien du mouvement L’Après à Mélenchon après consultation interne ; aucune alliance législative ni décision personnelle d’Autain déduite de ce vote collectif. Cazeneuve : Le Parisien annonce une officialisation future, aucun retrait ou ralliement acquis enregistré aujourd’hui. Hollande maintient une possibilité conditionnelle pour janvier ; statut conservé. Les demandes de retrait de Muselier ne sont pas des retraits d’Attal ou Retailleau. Le calendrier judiciaire de Le Pen ne constitue pas un changement de statut. Sondages : une enquête YouGov pour Le HuffPost ajoutée en deux objets, six hypothèses de premier tour et six duels, terrain du 9 au 15 décembre, publication du 17. Rapport original et notice 10436 ouverts, téléchargés et recoupés pour chaque hypothèse. Valeurs pondérées reprises, bases brutes et pondérées et exclusions distinguées ; aucune conversion des exclus en scores ni moyenne calculée. Tondelier reste dans les scénarios où elle était testée pendant le terrain, malgré son retrait. Notice Ifop 10434 ajoutée aux deux objets du 16 décembre : bases et certains de voter, non-exprimés et marges propres aux scénarios complétés, aucun score modifié. Notices CSA 10435 et Elabe 10438 examinées : enquêtes thématiques, pas d’intentions de vote supplémentaires. Rotation complémentaire sur les pages officielles ouvertes : Arthaud, Philippot, Bertrand, Lassalle et Cazeneuve ; aucun changement relevé dans ces pages, sans transcription exhaustive des documents ou vidéos liés. Panorama du Parisien, daté du 25 novembre, et recherche nominative pour Breton, Pigasse, Borne, Valls et Rousseau : pas de modification sur des résultats de recherche seuls. L’invitation de Chenu à Breton et Lisnard n’établit aucun accord. Mélenchon et Tondelier : texte officiel de coalition consulté, sans réécriture des faits déjà publiés ni transcription intégrale de ses propositions. Les autres candidats restent dans la rotation hebdomadaire documentée par les journaux précédents. Parrainages : aucun nouveau total daté vérifié ; accueils et formulaires ne valent pas promesses d’élus. Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte identifié sur l’accueil, sans prétendre vérifier exhaustivement toutes les publications. Agenda : info.gouv.fr contrôlé ; consultations gouvernementales encore en cours selon Le Parisien, aucune modification des dates ou nouvelle échéance officielle confirmée. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques publiés conservés. Les trois sources déjà non référencées sont conservées ; avertissement préexistant examiné."
