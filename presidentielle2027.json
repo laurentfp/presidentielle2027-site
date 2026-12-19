@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:05:40Z",
+  "updatedAt": "2026-12-19T20:05:32Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -7125,6 +7125,26 @@
       "publisher": "Emmanuel Dubuisson – site de campagne",
       "url": "https://dubuisson2027.fr/dossiers/7-outre-mer",
       "kind": "programme"
+    },
+    "equinoxe-nd-reforme-retraites": {
+      "title": "Chaque génération compte",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/reforme-retraites/",
+      "kind": "programme"
+    },
+    "lemonde-2026-12-19-villepin-martinique": {
+      "title": "Présidentielle 2027 : à la Martinique, la visite au pas de charge de Dominique de Villepin, en quête de parrainages",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
+      "kind": "presse",
+      "date": "2026-12-19"
+    },
+    "outremers360-2026-12-19-villepin-outremer": {
+      "title": "Présidentielle 2027 : En Martinique, Dominique de Villepin esquisse son programme pour l'Outre-mer",
+      "publisher": "Outremers360 avec AFP",
+      "url": "https://www.outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+      "kind": "presse",
+      "date": "2026-12-19"
     }
   },
   "candidates": [
@@ -18850,6 +18870,167 @@
               ]
             }
           ]
+        },
+        {
+          "id": "delmur-san-reouverture-lits",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Réouverture ciblée de lits hospitaliers",
+          "detail": "Adapter les réouvertures aux besoins des territoires (livret, p. 15).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-unites-convalescence",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Création d’unités intermédiaires de convalescence",
+          "detail": "Accueillir les patients sans besoin de soins lourds qui ne peuvent rentrer chez eux (p. 15).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-san-formation-premiers-secours",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Généralisation de la formation aux premiers secours",
+          "detail": "Renforcer son enseignement scolaire et l’accès des adultes et des entreprises aux formations (p. 15).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-eco-gratuite-couches-protections",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Gratuité des couches et des protections menstruelles",
+          "detail": "Rendre gratuits ces produits de nécessité (p. 18).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-fis-tva-zero-hygiene",
+          "themeKey": "fis",
+          "subthemeKey": "fis-consommation",
+          "title": "TVA à 0 % sur un panier d’hygiène de base",
+          "detail": "Inclure notamment gel douche et dentifrice (p. 19).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-log-encadrement-loyers",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Encadrement des loyers",
+          "detail": "Instaurer un bouclier logement ; modalités territoriales non précisées (p. 18).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-eco-tarif-social-energie",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Tarif social de l’électricité et du gaz",
+          "detail": "Un volume vital à prix réduit pour les foyers modestes (p. 18).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://parti-asdecoeur.fr/",
@@ -21642,11 +21823,11 @@
           "themeKey": "inst",
           "subthemeKey": "inst-decentralisation",
           "title": "Délégation obligatoire des compétences demandées par les collectivités",
-          "detail": "Clara Egger propose que l'État soit tenu d'accorder une compétence à la collectivité la plus petite qui la revendique, en priorité les communes, hors domaines régaliens (nationalité, défense, justice pénale, monnaie, droit électoral notamment), sans dérogation possible à la loi ou au règlement. Figure dans la présentation de sa candidature publiée par Solution démocratique (page non datée, consultée le 19 octobre 2026).",
+          "detail": "Déléguer à leur demande des compétences aux collectivités, en privilégiant le plus petit échelon en cas de conflit. Le texte proposé autorise les dérogations à la loi ou au règlement et retire l’exclusion générale des domaines régaliens ; il interdit les délégations affectant des dispositions constitutionnellement garanties. Page non datée de Solution Démocratique, relue le 19 décembre 2026 en distinguant les passages barrés des ajouts.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-19",
           "sourceIds": [
             "solutiondemocratique-nd-parrainage-2027"
           ],
@@ -21654,6 +21835,16 @@
             {
               "date": "2026-10-19",
               "type": "ajout",
+              "sourceIds": [
+                "solutiondemocratique-nd-parrainage-2027"
+              ]
+            },
+            {
+              "date": "2026-12-19",
+              "type": "modification",
+              "before": "Clara Egger propose que l'État soit tenu d'accorder une compétence à la collectivité la plus petite qui la revendique, en priorité les communes, hors domaines régaliens (nationalité, défense, justice pénale, monnaie, droit électoral notamment), sans dérogation possible à la loi ou au règlement. Figure dans la présentation de sa candidature publiée par Solution démocratique (page non datée, consultée le 19 octobre 2026).",
+              "after": "Déléguer à leur demande des compétences aux collectivités, en privilégiant le plus petit échelon en cas de conflit. Le texte proposé autorise les dérogations à la loi ou au règlement et retire l’exclusion générale des domaines régaliens ; il interdit les délégations affectant des dispositions constitutionnellement garanties. Page non datée de Solution Démocratique, relue le 19 décembre 2026 en distinguant les passages barrés des ajouts.",
+              "note": "Correction documentaire de la lecture du texte proposé : les exclusions présentées comme maintenues étaient barrées. Aucune date de changement de position établie.",
               "sourceIds": [
                 "solutiondemocratique-nd-parrainage-2027"
               ]
@@ -21816,6 +22007,75 @@
           "history": [
             {
               "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-inst-opposition-49-3-hors-urgence",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Opposition au recours au 49.3 hors urgences exceptionnelles",
+          "detail": "S’y opposer en Conseil des ministres, sauf urgences particulièrement flagrantes (programme, p. 11).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-inst-refus-ordonnances-sans-debat",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Refus de signer les ordonnances privant le Parlement d’un débat",
+          "detail": "Refuser les ordonnances qui le priveraient d’un débat lui revenant (p. 11).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-inst-lois-justice-referendum",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum sur les lois affectant le pouvoir judiciaire",
+          "detail": "Soumettre ces lois au vote des citoyens pour garantir l’indépendance judiciaire (p. 11).",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
               "type": "ajout",
               "sourceIds": [
                 "egger-nd-programme-presidentielle-2027"
@@ -43281,6 +43541,144 @@
               "type": "ajout",
               "sourceIds": [
                 "equinoxe-nd-souverainete-production"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ret-comptes-notionnels-2029",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Comptes notionnels par répartition à partir de 2029",
+          "detail": "Inscrire les cotisations sur un compte de droits, sans placement individuel. Convertir les droits acquis des moins de 40 ans ; pour les autres, conserver une part calculée selon les anciennes règles. Revaloriser comptes et nouvelles pensions comme la masse salariale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "equinoxe-nd-reforme-retraites"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-reforme-retraites"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ret-minimum-63-reference-evolutif",
+          "themeKey": "ret",
+          "subthemeKey": "ret-age",
+          "title": "Départ dès 63 ans et âge de référence évolutif",
+          "detail": "Fixer le minimum à 63 ans, sauf santé ou usure. Référence : 64 ans, 65 en 2050, 66 vers 2070. Avant cet âge, exiger une pension dépassant le minimum garanti.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "equinoxe-nd-reforme-retraites"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-reforme-retraites"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ret-solidarite-financee-impot",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Solidarité des retraites financée par l’impôt",
+          "detail": "Financer par des lignes votées les interruptions de carrière, enfants, pénibilité et minima ; maintenir au moins quatre points de PIB de solidarité selon le calibrage proposé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "equinoxe-nd-reforme-retraites"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-reforme-retraites"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ret-fonds-reserve-27-milliards",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Fonds collectif de réserve de 27 Md€ par an en moyenne",
+          "detail": "L’alimenter quarante ans et commencer les versements en 2065 ; la campagne retient un rendement réel hypothétique de 3 %. Les comptes individuels restent en répartition.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "equinoxe-nd-reforme-retraites"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-reforme-retraites"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ret-enveloppe-12-7-pib",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Effort public pour les retraites fixé à 12,7 % du PIB",
+          "detail": "Stabiliser cette enveloppe de prélèvements ; le fonds couvrirait les dépenses dépassant ce niveau.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "equinoxe-nd-reforme-retraites"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-reforme-retraites"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-ret-baisse-differenciee-2032",
+          "themeKey": "ret",
+          "subthemeKey": "ret-pensions",
+          "title": "Baisse différenciée des pensions anciennes jusqu’en 2032",
+          "detail": "Viser une baisse moyenne de 10 % des pensions nettes, progressive de 2027 à 2032, hors petites pensions. Prévoir pour celles-ci un complément atteignant 200 € mensuels ; montants présentés en pouvoir d’achat.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-19",
+          "lastChanged": "2026-12-19",
+          "sourceIds": [
+            "equinoxe-nd-reforme-retraites"
+          ],
+          "history": [
+            {
+              "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-reforme-retraites"
               ]
             }
           ]
@@ -67330,6 +67728,125 @@
               ]
             }
           ]
+        },
+        {
+          "id": "villepin-ecol-institut-sargasses-antilles",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Institut de recherche sur les sargasses aux Antilles",
+          "detail": "Créer un institut environnemental dans les Antilles françaises ; proposition du 18 décembre rapportée par la presse le 19.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "lemonde-2026-12-19-villepin-martinique",
+            "outremers360-2026-12-19-villepin-outremer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-19-villepin-martinique",
+                "outremers360-2026-12-19-villepin-outremer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ecol-mutualisation-sargasses",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Mutualisation internationale de la lutte contre les sargasses",
+          "detail": "Partager efforts de recherche et coûts face aux échouages, selon Le Monde.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "lemonde-2026-12-19-villepin-martinique"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-19-villepin-martinique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-def-trois-prefets-maritimes-outremer",
+          "themeKey": "def",
+          "subthemeKey": "def-industrie",
+          "title": "Installation de trois préfets maritimes outre-mer",
+          "detail": "À Fort-de-France, Saint-Denis de La Réunion et Papeete, pour les enjeux sécuritaires et environnementaux.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "lemonde-2026-12-19-villepin-martinique",
+            "outremers360-2026-12-19-villepin-outremer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-19-villepin-martinique",
+                "outremers360-2026-12-19-villepin-outremer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-fis-refonte-fiscalite-outremer",
+          "themeKey": "fis",
+          "subthemeKey": "fis-consommation",
+          "title": "Refonte de la fiscalité ultramarine",
+          "detail": "Privilégier une remise à plat fiscale plutôt que la suppression de l’octroi de mer, selon l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "outremers360-2026-12-19-villepin-outremer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "outremers360-2026-12-19-villepin-outremer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ecol-tarif-resident-avion-outremer",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Tarif résident pour les billets d’avion outre-mer",
+          "detail": "Faciliter les déplacements des résidents ; montant non précisé dans le compte rendu de l’AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "outremers360-2026-12-19-villepin-outremer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "outremers360-2026-12-19-villepin-outremer"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://lafrancehumaniste.fr/",
@@ -70610,6 +71127,16 @@
             "sourceIds": [
               "collovati-programme-constat-2026-12-12"
             ]
+          },
+          "mikolajczak": {
+            "value": 1,
+            "note": "Propose un fonds collectif capitalisé en complément du financement par répartition, sans capitalisation des comptes individuels.",
+            "measureIds": [
+              "mikolajczak-ret-fonds-reserve-27-milliards"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-reforme-retraites"
+            ]
           }
         }
       },
@@ -70704,6 +71231,16 @@
             ],
             "sourceIds": [
               "polony-nd-quinze-mesures-decembre-2026"
+            ]
+          },
+          "mikolajczak": {
+            "value": -1,
+            "note": "Prévoit une baisse du pouvoir d’achat des pensions anciennes, en épargnant les plus petites.",
+            "measureIds": [
+              "mikolajczak-ret-baisse-differenciee-2032"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-reforme-retraites"
             ]
           }
         },
@@ -75238,6 +75775,16 @@
             "sourceIds": [
               "polony-nd-quinze-mesures-decembre-2026"
             ]
+          },
+          "delmur": {
+            "value": 1,
+            "note": "Propose un encadrement, sans préciser qu’il couvrirait tout le territoire.",
+            "measureIds": [
+              "delmur-log-encadrement-loyers"
+            ],
+            "sourceIds": [
+              "asdecoeur-nd-programme-2027-livret"
+            ]
           }
         }
       },
@@ -77163,6 +77710,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch6-s5-faire-la-revolution-fiscale"
+            ]
+          },
+          "delmur": {
+            "value": 1,
+            "note": "Propose une TVA nulle sur un panier d’hygiène de base, sans généralisation à tous les produits de première nécessité.",
+            "measureIds": [
+              "delmur-fis-tva-zero-hygiene"
+            ],
+            "sourceIds": [
+              "asdecoeur-nd-programme-2027-livret"
             ]
           }
         }
@@ -99290,6 +99847,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-19",
+      "text": "Veille du 19 décembre depuis le journal du 18, avec recherche web en direct et ouverture des sources le jour même. Mesures : 21 ajouts, Delmur 7, Egger 3, Mikolajczak 6, Villepin 5 ; une correction documentaire d’Egger avec historique du jour. Delmur : complément ciblé santé et pouvoir d’achat du livret officiel, pages 15 et 18-19, téléchargé et lu directement après échec du lecteur web. Egger : complément des engagements institutionnels du programme officiel ; opposition conditionnelle au 49.3, sans suppression de cet article déduite. Correction de la délégation de compétences après lecture du HTML original de la page parrainage : les exclusions régaliennes et l’interdiction de déroger à la loi étaient barrées ; la réserve sur les dispositions constitutionnellement garanties est conservée. Il s’agit d’une correction de lecture, sans changement de position daté du jour supposé. Mikolajczak : première saisie ciblée de la réforme des retraites liée depuis le programme officiel ; les hypothèses de rendement ne sont pas des rendements garantis. Le fonds collectif est distingué des comptes notionnels ; l’effort public et les dépenses couvertes par le fonds ne sont pas confondus. Ces trois documents de programme ne sont pas datés au jour près : ajouts datés du constat documentaire, sans prétendre à des annonces nouvelles du jour ni à une transcription exhaustive. Villepin : propositions du déplacement du 18 décembre en Martinique, rapportées le 19 par Le Monde et Outremers360 avec AFP ; aucune confusion entre recherche sur les sargasses et institut de santé environnementale évoqué ailleurs. Questionnaire : trois positions du test, deux pour Mikolajczak et une pour Delmur, ainsi qu’une de banque pour Delmur ; adhésions ou opposition partielles selon le périmètre établi. Rotation retraites, santé, pouvoir d’achat, logement et institutions, complétée par fiscalité, écologie et défense. Aucun énoncé ni version changé. Candidatures et campagne : aucun changement de statut ni événement ajouté ; Retailleau évoque une responsabilité future, aucun retrait acquis. Le calendrier judiciaire de Le Pen ne constitue pas un retrait. Les déclarations d’Attal, Philippe, Le Pen, Lisnard et Retailleau ne donnent pas lieu à une seconde déclaration de la semaine. Le direct de La Dépêche couvre aussi Mélenchon, Glucksmann, Cazeneuve, Bayrou, Faure et Darmanin ; les soutiens de personnes non candidates ne sont pas assimilés à des retraits de candidats. Rotation complémentaire sur pages ouvertes : Markovic, Asselineau, Zemmour et Dupont-Aignan, sans changement établi dans le périmètre lu. Pour Markovic, les programmes 2022 et européens 2024 ne sont pas traités comme une nouvelle publication présidentielle 2027. Les vidéos liées par l’UPR et Dupont-Aignan ne sont pas transcrites à partir de leurs seuls titres. Parrainages : appels de Markovic et Asselineau, formulaire non engageant d’Egger et page de Zemmour examinés, sans total chiffré daté ajouté ; les objectifs et intérêts de maires ne sont pas des décomptes. Conseil constitutionnel téléchargé et lu directement : aucun nouveau relevé repéré sur son accueil, sans contrôle exhaustif de toutes ses publications. Sondages : index de la Commission ouvert, dernière intention de vote YouGov du 17 déjà intégrée ; aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés ; dates annoncées des 18 avril et 2 mai maintenues dans l’attente du décret, aucune nouvelle échéance officielle confirmée. La revue poursuit la rotation hebdomadaire des journaux précédents ; elle ne vaut pas revue exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques et entrées antérieures du journal conservés. Les quatre sources déjà non référencées sont conservées ; avertissement préexistant examiné."
+    },
     {
       "date": "2026-12-18",
       "text": "Veille du 18 décembre depuis le journal du 17, par recherche web en direct et ouverture des sources le jour même. Candidatures : Bernard Cazeneuve passe de pressenti à retiré, renonciation datée du 16 décembre selon son entretien à Ouest-France désormais ouvert ; le soutien à Glucksmann est officialisé le 18 selon LCP et l’AFP. Deux événements distincts, retrait le 16 et soutien le 18 ; le terme technique ralliement décrit ce soutien, sans ignorer que Cazeneuve récuse ce mot dans la dépêche AFP. Aucune mesure de Cazeneuve transférée à Glucksmann. Mesures : 20 ajouts (Attal 7, Roussel 8, Mélenchon 3, Le Pen 1, Dubuisson 1) et deux précisions d’Attal avec historique du jour. Attal : mobilisation des avoirs russes, autonomie scolaire, test PME, évaluation annuelle et trois lois de programmation. Les fiches datées de juillet et septembre sont un rattrapage documentaire, pas des annonces nouvelles du jour. Dissuasion : décision finale française précisée ; école : ministre numéro deux et loi dès 2027. L’article sur le Medef confirme les propositions de sa porte-parole ; le quart du temps différencié et l’assistant IA sont déjà suivis, sans doublon. Roussel : rattrapage des annonces du 14 décembre sur autoroutes, automobile, industrie et relance ; la page officielle n’est pas datée mais ses comptes rendus le sont. Résumé officiel du plan climat téléchargé et lu après échec du lecteur web : prolongation sous contrôle de sûreté et démonstrateur nucléaire complétés. Les 500 Md€ sur cinq ans annoncés sur le site ne sont ni annualisés ni présentés comme la somme des circuits financiers du PDF ; les deux millions d’emplois n’ont pas de calendrier propre précisé. Mélenchon : trois objets distingués, enveloppe sur le quinquennat avec première tranche, dettes des usagers et opération de sept ans ; aucun élargissement de l’annulation des dettes au-delà du périmètre publié. Le Pen : soutien à la géothermie et au lithium vérifié sur son site, sans cible de production déduite. Dubuisson : complément de sa page Outre-mer non datée, sans inventer de budget ; dossiers référendum et fiscalité relus, propositions déjà suivies. Questionnaire : une position du test ajoutée pour Attal sur les avoirs russes, adhésion partielle car mobilisation ne précise pas la saisie ; deux positions de banque pour Roussel sur autoroutes et prolongation des réacteurs. Note et source de la position déjà connue d’Attal sur la dissuasion précisées, sans changement de valeur. Rotation défense, Europe, affaires étrangères, éducation, entreprises, finances publiques, écologie et institutions ; pas de position sur l’armée européenne déduite des orientations générales. Aucun énoncé ni version modifié. Campagne : une déclaration de Mélenchon du 17 décembre ajoutée, première de la semaine ; aucune seconde déclaration pour Attal, Le Pen ou Retailleau déjà suivis. Rotation complémentaire sur pages ouvertes : Arthaud, Batho, Labib (accueil et index présidentiel), Lisnard, Retailleau, Platret (France 2050 et communiqué du 16 repris par Creusot Infos), Ruffin et Cazeneuve. Aucun changement relevé pour eux dans ce périmètre, hors Cazeneuve ; les recommandations du rapport signé Olivier Vial ne sont pas assimilées à un programme personnel de Platret. Breton : article du Monde ouvert, refus de devenir ministre de Le Pen, aucune alliance déduite des rencontres ou de l’invitation de Chenu. Recherche nominative complémentaire Bonnal et Philippe sans ajout sur des résultats seuls. Sondages : index de la Commission ouvert, dernière enquête d’intentions de vote YouGov du 17 déjà intégrée ; notice 10439 Odoxa ouverte, discussions familiales et non intentions de vote. Le baromètre Verian décrit par Le Monde porte sur l’image du RN, aucun score électoral ajouté. Aucun nouveau sondage intégré. Parrainages : espace élus de Dubuisson vérifié, aucun total de promesses ; accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web, aucun nouveau décompte identifié sur cette page, sans prétendre à une vérification exhaustive. Agenda : Service Public et info.gouv.fr contrôlés, dates annoncées des 18 avril et 2 mai conservées dans l’attente du décret ; ni réunion de campagne ni hypothèse de changement de date ajoutée comme échéance officielle. La revue poursuit la rotation hebdomadaire documentée ; elle ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques conservés. Quatre sources restent non référencées : les trois préexistantes et une ancienne source de statut de Cazeneuve, après actualisation de ses références courantes. Elles sont conservées pour stabilité ; avertissement examiné."
