@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:05:32Z",
+  "updatedAt": "2026-12-20T20:05:25Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -7145,6 +7145,62 @@
       "url": "https://www.outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
       "kind": "presse",
       "date": "2026-12-19"
+    },
+    "sudradio-2026-12-20-pigasse-renoncement": {
+      "title": "« Je n’ai aucune leçon à recevoir de la part de Sarah Knafo » : Matthieu Pigasse défend Pierre-Emmanuel Barré après sa blague polémique",
+      "publisher": "Sud Radio",
+      "url": "https://www.sudradio.fr/sud-radio/je-nai-aucune-lecon-a-recevoir-de-la-part-de-sarah-knafo-matthieu-pigasse-defend-pierre-emmanuel-barre",
+      "kind": "entretien",
+      "date": "2026-12-20"
+    },
+    "leparisien-afp-2026-12-20-pigasse-retrait": {
+      "title": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php",
+      "kind": "presse",
+      "date": "2026-12-20"
+    },
+    "attal-2026-12-20-lettre-medecins": {
+      "title": "Lettre aux médecins et aux soignants, par Jean-François Rousset",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/jean-francois-rousset-lettre-medecins-soignants",
+      "kind": "programme",
+      "date": "2026-12-20"
+    },
+    "attal-2026-09-24-assistant-medical": {
+      "title": "Un assistant médical IA pour chaque Français et plus de temps médical",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/assistant-medical-ia",
+      "kind": "programme",
+      "date": "2026-09-24"
+    },
+    "attal-2026-08-25-tuteur-numerique": {
+      "title": "Un tuteur numérique souverain et gratuit pour chaque élève",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/tuteur-numerique-souverain",
+      "kind": "programme",
+      "date": "2026-08-25"
+    },
+    "attal-2026-06-19-plan-ia": {
+      "title": "Investir 200 milliards d’euros pour l’IA",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+      "kind": "programme",
+      "date": "2026-06-19"
+    },
+    "attal-2026-06-19-piac": {
+      "title": "Mener une politique européenne commune de l’intelligence artificielle",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+      "kind": "programme",
+      "date": "2026-06-19"
+    },
+    "lemonde-2026-12-20-hollande-centre": {
+      "title": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html",
+      "kind": "presse",
+      "date": "2026-12-20"
     }
   },
   "candidates": [
@@ -9932,13 +9988,15 @@
           "themeKey": "num",
           "subthemeKey": "num-etat",
           "title": "Assistant IA souverain pour chaque élève et chaque patient",
-          "detail": "Gabriel Attal propose un assistant d'intelligence artificielle souverain pour chaque élève et chaque patient. Mesure présentée au meeting de Lyon du 10 octobre 2026.",
+          "detail": "Propose un tuteur IA gratuit, souverain et validé par l’Éducation nationale pour chaque élève, et un assistant médical IA en appui des médecins. L’État commande ces outils à des entreprises privées. Le professeur décide de l’usage en classe.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-11",
-          "lastChanged": "2026-10-11",
+          "lastChanged": "2026-12-20",
           "sourceIds": [
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-08-25-tuteur-numerique",
+            "attal-2026-09-24-assistant-medical"
           ],
           "history": [
             {
@@ -9946,6 +10004,17 @@
               "type": "ajout",
               "sourceIds": [
                 "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "type": "modification",
+              "before": "Gabriel Attal propose un assistant d'intelligence artificielle souverain pour chaque élève et chaque patient. Mesure présentée au meeting de Lyon du 10 octobre 2026.",
+              "after": "Propose un tuteur IA gratuit, souverain et validé par l’Éducation nationale pour chaque élève, et un assistant médical IA en appui des médecins. L’État commande ces outils à des entreprises privées. Le professeur décide de l’usage en classe.",
+              "note": "Complément documentaire des fiches datées d’août et septembre ; aucun changement de position annoncé aujourd’hui.",
+              "sourceIds": [
+                "attal-2026-08-25-tuteur-numerique",
+                "attal-2026-09-24-assistant-medical"
               ]
             }
           ]
@@ -11719,6 +11788,194 @@
                 "attal-2026-07-23-test-pme"
               ],
               "note": "Rattrapage d’une fiche ancienne retrouvée depuis le compte rendu de campagne du 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "attal-san-plus-20000-assistants-medicaux",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Plus de 20 000 assistants médicaux",
+          "detail": "Propose des assistants pour décharger les médecins des tâches administratives.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-09-24",
+          "lastChanged": "2026-09-24",
+          "sourceIds": [
+            "attal-2026-09-24-assistant-medical",
+            "attal-2026-12-20-lettre-medecins"
+          ],
+          "history": [
+            {
+              "date": "2026-09-24",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-09-24-assistant-medical",
+                "attal-2026-12-20-lettre-medecins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-developpement-telemedecine",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Développement de la télémédecine",
+          "detail": "Propose de développer la télémédecine sans remplacer l’examen médical.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-09-24",
+          "lastChanged": "2026-09-24",
+          "sourceIds": [
+            "attal-2026-09-24-assistant-medical",
+            "attal-2026-12-20-lettre-medecins"
+          ],
+          "history": [
+            {
+              "date": "2026-09-24",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-09-24-assistant-medical",
+                "attal-2026-12-20-lettre-medecins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-3000-docteurs-juniors",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Répartition de 3 000 docteurs juniors dans les territoires sous-dotés",
+          "detail": "Propose d’affecter ces docteurs là où les médecins manquent.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "attal-2026-12-20-lettre-medecins"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-20-lettre-medecins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-fin-tarification-activite",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Suppression de la tarification hospitalière à l’activité",
+          "detail": "Propose de sortir de ce mode de financement hospitalier.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "attal-2026-12-20-lettre-medecins"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-20-lettre-medecins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-revalorisation-metiers-hopital",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Revalorisation des métiers hospitaliers",
+          "detail": "Propose une revalorisation, sans montant précisé dans la lettre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "attal-2026-12-20-lettre-medecins"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-20-lettre-medecins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-maisons-medicales-hopitaux",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Maisons médicales adossées aux hôpitaux",
+          "detail": "Propose ces structures pour désengorger les urgences.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "attal-2026-12-20-lettre-medecins"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-20-lettre-medecins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-num-politique-europeenne-commune",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Politique européenne commune de l’IA",
+          "detail": "Propose un financement par le budget européen et un endettement commun, avec un objectif de 20 % de la puissance de calcul mondiale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-06-19",
+          "lastChanged": "2026-06-19",
+          "sourceIds": [
+            "attal-2026-06-19-piac"
+          ],
+          "history": [
+            {
+              "date": "2026-06-19",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-06-19-piac"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-num-electricite-stable-cinq-ans",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Prix de l’électricité stabilisés pendant cinq ans pour les centres de calcul",
+          "detail": "Propose cette stabilité pour attirer les infrastructures de calcul.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-06-19",
+          "lastChanged": "2026-06-19",
+          "sourceIds": [
+            "attal-2026-06-19-plan-ia"
+          ],
+          "history": [
+            {
+              "date": "2026-06-19",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-06-19-plan-ia"
+              ]
             }
           ]
         }
@@ -16824,6 +17081,121 @@
                 "ruches-nd-le-projet-2027-programme-en-6"
               ],
               "note": "Page non datée, consultée le 15 décembre 2026 ; complément documentaire, sans date de publication supposée."
+            }
+          ]
+        },
+        {
+          "id": "branco-san-regulation-installation-decennale",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Régulation décennale de l’installation médicale",
+          "detail": "Propose une régulation décennale de l’installation et des obligations d’exercice en zones sous-dotées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-san-corps-generalistes-etat",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Corps de médecins généralistes et ambulatoires d’État",
+          "detail": "Propose de créer ce corps public.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-san-referendum-depassements-honoraires",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Référendum sur la suppression des dépassements d’honoraires",
+          "detail": "Propose de soumettre leur suppression au vote.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-san-remboursement-soins-dentaires",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Remboursement intégral des soins dentaires",
+          "detail": "Propose de rembourser intégralement ces soins et de renforcer les contrôles des praticiens.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "branco-san-remboursement-psychologues",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Remboursement intégral des consultations chez le psychologue",
+          "detail": "Propose ce remboursement et un examen national pour accéder à la profession.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-20",
+          "lastChanged": "2026-12-20",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-20",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ]
             }
           ]
         }
@@ -24759,6 +25131,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lcp-2026-08-27-francois-hollande-propose-la-retraite-a-63-ans"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hollande-inst-vote-16-ans",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Droit de vote dès 16 ans",
+          "detail": "Propose cette ouverture lors de sa rencontre à Sarcelles le 16 décembre, rapportée par Le Monde le 20.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "lemonde-2026-12-20-hollande-centre"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-20-hollande-centre"
               ]
             }
           ]
@@ -35601,11 +35996,11 @@
           "themeKey": "fin",
           "subthemeKey": "fin-economies",
           "title": "Publication et contrôle indépendant du budget du processus constituant",
-          "detail": "Propose de publier dépenses, contrats et indemnisations, avec rapports réguliers, contrôle financier et évaluation indépendante. Page non datée observée aujourd’hui.",
+          "detail": "Propose de publier dépenses, contrats et indemnisations, avec rapports réguliers, contrôle financier et évaluation indépendante. Les documents préparatoires du candidat estiment la convention à 17–33 M€ et un référendum à 150–220 M€, soit 167–253 M€ au total. Ce total associe une convention et un référendum ; il ne chiffre pas séparément les deux votes proposés. Page non datée consultée le 20 décembre 2026.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-12-08",
-          "lastChanged": "2026-12-08",
+          "lastChanged": "2026-12-20",
           "sourceIds": [
             "benoitmathieu-nd-programme-transition"
           ],
@@ -35613,6 +36008,16 @@
             {
               "date": "2026-12-08",
               "type": "ajout",
+              "sourceIds": [
+                "benoitmathieu-nd-programme-transition"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "type": "modification",
+              "before": "Propose de publier dépenses, contrats et indemnisations, avec rapports réguliers, contrôle financier et évaluation indépendante. Page non datée observée aujourd’hui.",
+              "after": "Propose de publier dépenses, contrats et indemnisations, avec rapports réguliers, contrôle financier et évaluation indépendante. Les documents préparatoires du candidat estiment la convention à 17–33 M€ et un référendum à 150–220 M€, soit 167–253 M€ au total. Ce total associe une convention et un référendum ; il ne chiffre pas séparément les deux votes proposés. Page non datée consultée le 20 décembre 2026.",
+              "note": "Complément documentaire du chiffrage préparatoire ; aucune validation indépendante de ce coût ni annonce nouvelle du jour supposée.",
               "sourceIds": [
                 "benoitmathieu-nd-programme-transition"
               ]
@@ -49402,11 +49807,11 @@
       "sortName": "pigasse",
       "party": "Sans étiquette",
       "partyShort": "SE",
-      "status": "pressenti",
-      "statusDate": "2026-01-14",
+      "status": "retire",
+      "statusDate": "2026-12-20",
       "statusSourceIds": [
-        "lcp-2026-08-24-presidentielle-2027-qui-sera-sur-la",
-        "ladepeche-2026-09-01-presidentielle-2027-matthieu-pigasse-ca"
+        "sudradio-2026-12-20-pigasse-renoncement",
+        "leparisien-afp-2026-12-20-pigasse-retrait"
       ],
       "statusHistory": [
         {
@@ -49415,6 +49820,15 @@
           "note": "Déclare vouloir « peser » sur la présidentielle de 2027 et « n'exclure jamais rien ».",
           "sourceIds": [
             "bfmtv-2026-01-14-je-n-exclus-jamais-rien-le"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "status": "retire",
+          "note": "Renonce à se présenter sur Sud Radio et appelle à une coalition conduite par Jean-Luc Mélenchon.",
+          "sourceIds": [
+            "sudradio-2026-12-20-pigasse-renoncement",
+            "leparisien-afp-2026-12-20-pigasse-retrait"
           ]
         }
       ],
@@ -58972,13 +59386,14 @@
           "themeKey": "ent",
           "subthemeKey": "ent-dialogue",
           "title": "Parité entre salariés et actionnaires dans les conseils d'administration",
-          "detail": "Fabien Roussel propose qu'il y ait autant de représentants des salariés que des actionnaires dans les conseils d'administration. Formulé lors de son discours à la Fête de l'Humanité 2026.",
+          "detail": "Fabien Roussel propose qu'il y ait autant de représentants des salariés que des actionnaires dans les conseils d'administration. Formulé lors de son discours à la Fête de l'Humanité 2026. À Échirolles le 15 décembre, il propose aussi d’attribuer aux salariés 50 % des droits de vote dans ces conseils, selon son site de campagne.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-09-15",
-          "lastChanged": "2026-09-15",
+          "lastChanged": "2026-12-20",
           "sourceIds": [
-            "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+            "pcf-2026-09-15-fete-de-l-humanite-2026-discours",
+            "roussel-nd-accueil-grand-oral-batiment"
           ],
           "history": [
             {
@@ -58986,6 +59401,16 @@
               "type": "ajout",
               "sourceIds": [
                 "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "type": "modification",
+              "before": "Fabien Roussel propose qu'il y ait autant de représentants des salariés que des actionnaires dans les conseils d'administration. Formulé lors de son discours à la Fête de l'Humanité 2026.",
+              "after": "Fabien Roussel propose qu'il y ait autant de représentants des salariés que des actionnaires dans les conseils d'administration. Formulé lors de son discours à la Fête de l'Humanité 2026. À Échirolles le 15 décembre, il propose aussi d’attribuer aux salariés 50 % des droits de vote dans ces conseils, selon son site de campagne.",
+              "note": "Complément documentaire : droits de vote distingués du nombre de représentants déjà suivi.",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
               ]
             }
           ]
@@ -60515,6 +60940,29 @@
                 "pcf-2026-12-resume-plan-climat"
               ],
               "note": "Résumé du plan lié par le site de campagne, non daté au jour près ; observé le 18 décembre."
+            }
+          ]
+        },
+        {
+          "id": "roussel-sec-amnistie-jeunes-manifestants",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Loi d’amnistie pour les jeunes poursuivis pour avoir manifesté",
+          "detail": "Promet cette loi à Échirolles le 15 décembre, selon son site de campagne.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "roussel-nd-accueil-grand-oral-batiment"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-accueil-grand-oral-batiment"
+              ]
             }
           ]
         }
@@ -72121,6 +72569,16 @@
             "sourceIds": [
               "philippe-2026-11-30-programme-sante"
             ]
+          },
+          "branco": {
+            "value": 1,
+            "note": "Propose une régulation décennale et des obligations en zones sous-dotées, sans préciser l’autorisation en zones déjà bien dotées.",
+            "measureIds": [
+              "branco-san-regulation-installation-decennale"
+            ],
+            "sourceIds": [
+              "ruches-nd-le-projet-2027-programme-en-6"
+            ]
           }
         },
         "core": false
@@ -79330,6 +79788,16 @@
             "sourceIds": [
               "becht2027-nd-refondation-sante"
             ]
+          },
+          "attal": {
+            "value": 2,
+            "note": "Propose de supprimer la tarification hospitalière à l’activité.",
+            "measureIds": [
+              "attal-san-fin-tarification-activite"
+            ],
+            "sourceIds": [
+              "attal-2026-12-20-lettre-medecins"
+            ]
           }
         }
       },
@@ -82152,6 +82620,16 @@
             ],
             "sourceIds": [
               "bfm-2026-12-04-barrot-vote-16-ans"
+            ]
+          },
+          "hollande": {
+            "value": 2,
+            "note": "Propose le droit de vote dès 16 ans.",
+            "measureIds": [
+              "hollande-inst-vote-16-ans"
+            ],
+            "sourceIds": [
+              "lemonde-2026-12-20-hollande-centre"
             ]
           }
         }
@@ -99844,9 +100322,40 @@
         "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
       ],
       "quote": "« Il faut prendre une décision et mettre les moyens immédiatement »"
+    },
+    {
+      "id": "evt-pigasse-retrait-2026-12-20",
+      "date": "2026-12-20",
+      "type": "retrait",
+      "candidateIds": [
+        "pigasse"
+      ],
+      "text": "Annonce sur Sud Radio qu’il ne se présentera pas à la présidentielle.",
+      "sourceIds": [
+        "sudradio-2026-12-20-pigasse-renoncement",
+        "leparisien-afp-2026-12-20-pigasse-retrait"
+      ]
+    },
+    {
+      "id": "evt-pigasse-ralliement-2026-12-20",
+      "date": "2026-12-20",
+      "type": "ralliement",
+      "candidateIds": [
+        "pigasse",
+        "melenchon"
+      ],
+      "text": "Appelle sur Sud Radio à une coalition conduite par Jean-Luc Mélenchon.",
+      "sourceIds": [
+        "sudradio-2026-12-20-pigasse-renoncement",
+        "leparisien-afp-2026-12-20-pigasse-retrait"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-20",
+      "text": "Veille du 20 décembre depuis le journal du 19, avec recherche web en direct et ouverture des sources le jour même. Candidatures : Pigasse passe de pressenti à retiré après son entretien à Sud Radio, recoupé avec Le Parisien/AFP ; retrait et soutien à Mélenchon enregistrés séparément, sans alliance collective conclue déduite de son appel à une coalition. Mesures : 15 ajouts, Attal 8, Branco 5, Hollande 1 et Roussel 1. Attal : santé et infrastructures d’IA ; lettre du 20 décembre attribuée à son ambassadeur thématique Rousset. Les fiches datées de juin, août et septembre constituent un rattrapage documentaire. Tuteur et assistant médical précisés avec historique, sans nouveau doublon. Branco : complément ciblé du chapitre santé de La Voie, non daté ; ajouts datés du constat documentaire, sans annonce nouvelle du jour supposée. Hollande : vote à 16 ans, proposition de Sarcelles le 16 rapportée le 20 ; statut pressenti conservé. Roussel : amnistie des jeunes manifestants ; droits de vote des salariés précisés, distincts du nombre de représentants déjà suivi. Mathieu : estimation préparatoire du coût complétée avec historique ; le total publié correspond à une convention et un référendum, alors que le programme propose deux votes. Aucun coût global des deux votes ni validation externe déduit. Questionnaire : une position du test pour Branco, adhésion partielle faute d’autorisation précisée ; deux positions de banque pour Attal et Hollande. Rotation santé, numérique, Europe, institutions, finances publiques, entreprises et sécurité. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Arthaud, Herlin, Kazib, Barrot, Bertrand et Philippe. Aucun changement établi dans ce périmètre ; les annonces futures ne sont pas des candidatures déjà déclarées ni des retraits. Le compte rendu du MoDem sur Barrot est daté du 1er décembre, sans annonce présidentielle nouvelle. Philippe et Attal ont déjà une déclaration cette semaine : aucune seconde entrée. Sondages : nouvelle enquête Toluna pour M6, RTL et L’Express publiée le 20, terrain du 15 au 17 décembre, repérée chez RTL et BFMTV. Aucun chiffre ajouté : rapport complet non trouvé dans les pages de l’institut consultées, publication X inaccessible et notice absente de l’index de la Commission ouvert aujourd’hui. À reprendre dès accès au rapport ; aucune donnée d’agrégateur reprise. Dernière intention de vote dans cet index : YouGov du 17 déjà intégrée. Parrainages : pages de Kazib, Branco et Mathieu examinées ; aucun total chiffré daté de promesses. Le seuil de 500 et les formulaires ne valent pas décompte. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Agenda : comptes rendus gouvernementaux des 9 et 17 décembre et annonce de Nuñez du 20 rapportée par AFP/Wargny consultés ; décision encore à venir, aucune date officielle changée. La date mentionnée par une page de campagne n’est pas une source officielle pour l’agenda. La revue poursuit la rotation hebdomadaire des journaux précédents et ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques et journal antérieurs conservés. Cinq sources restent non référencées : les quatre préexistantes et une ancienne source de statut de Pigasse après actualisation de ses références courantes. Elles sont conservées pour stabilité ; avertissement examiné."
+    },
     {
       "date": "2026-12-19",
       "text": "Veille du 19 décembre depuis le journal du 18, avec recherche web en direct et ouverture des sources le jour même. Mesures : 21 ajouts, Delmur 7, Egger 3, Mikolajczak 6, Villepin 5 ; une correction documentaire d’Egger avec historique du jour. Delmur : complément ciblé santé et pouvoir d’achat du livret officiel, pages 15 et 18-19, téléchargé et lu directement après échec du lecteur web. Egger : complément des engagements institutionnels du programme officiel ; opposition conditionnelle au 49.3, sans suppression de cet article déduite. Correction de la délégation de compétences après lecture du HTML original de la page parrainage : les exclusions régaliennes et l’interdiction de déroger à la loi étaient barrées ; la réserve sur les dispositions constitutionnellement garanties est conservée. Il s’agit d’une correction de lecture, sans changement de position daté du jour supposé. Mikolajczak : première saisie ciblée de la réforme des retraites liée depuis le programme officiel ; les hypothèses de rendement ne sont pas des rendements garantis. Le fonds collectif est distingué des comptes notionnels ; l’effort public et les dépenses couvertes par le fonds ne sont pas confondus. Ces trois documents de programme ne sont pas datés au jour près : ajouts datés du constat documentaire, sans prétendre à des annonces nouvelles du jour ni à une transcription exhaustive. Villepin : propositions du déplacement du 18 décembre en Martinique, rapportées le 19 par Le Monde et Outremers360 avec AFP ; aucune confusion entre recherche sur les sargasses et institut de santé environnementale évoqué ailleurs. Questionnaire : trois positions du test, deux pour Mikolajczak et une pour Delmur, ainsi qu’une de banque pour Delmur ; adhésions ou opposition partielles selon le périmètre établi. Rotation retraites, santé, pouvoir d’achat, logement et institutions, complétée par fiscalité, écologie et défense. Aucun énoncé ni version changé. Candidatures et campagne : aucun changement de statut ni événement ajouté ; Retailleau évoque une responsabilité future, aucun retrait acquis. Le calendrier judiciaire de Le Pen ne constitue pas un retrait. Les déclarations d’Attal, Philippe, Le Pen, Lisnard et Retailleau ne donnent pas lieu à une seconde déclaration de la semaine. Le direct de La Dépêche couvre aussi Mélenchon, Glucksmann, Cazeneuve, Bayrou, Faure et Darmanin ; les soutiens de personnes non candidates ne sont pas assimilés à des retraits de candidats. Rotation complémentaire sur pages ouvertes : Markovic, Asselineau, Zemmour et Dupont-Aignan, sans changement établi dans le périmètre lu. Pour Markovic, les programmes 2022 et européens 2024 ne sont pas traités comme une nouvelle publication présidentielle 2027. Les vidéos liées par l’UPR et Dupont-Aignan ne sont pas transcrites à partir de leurs seuls titres. Parrainages : appels de Markovic et Asselineau, formulaire non engageant d’Egger et page de Zemmour examinés, sans total chiffré daté ajouté ; les objectifs et intérêts de maires ne sont pas des décomptes. Conseil constitutionnel téléchargé et lu directement : aucun nouveau relevé repéré sur son accueil, sans contrôle exhaustif de toutes ses publications. Sondages : index de la Commission ouvert, dernière intention de vote YouGov du 17 déjà intégrée ; aucune enquête nouvelle ajoutée. Agenda : Service Public et info.gouv.fr contrôlés ; dates annoncées des 18 avril et 2 mai maintenues dans l’attente du décret, aucune nouvelle échéance officielle confirmée. La revue poursuit la rotation hebdomadaire des journaux précédents ; elle ne vaut pas revue exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques et entrées antérieures du journal conservés. Les quatre sources déjà non référencées sont conservées ; avertissement préexistant examiné."
