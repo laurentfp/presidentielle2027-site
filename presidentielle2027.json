@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:05:25Z",
+  "updatedAt": "2026-12-21T20:08:34Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -7199,6 +7199,45 @@
       "title": "Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
       "publisher": "Le Monde",
       "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html",
+      "kind": "presse",
+      "date": "2026-12-20"
+    },
+    "trajectoire-nd-programme-detaille-pdf": {
+      "title": "Programme Trajectoire",
+      "publisher": "Trajectoire",
+      "url": "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf",
+      "kind": "programme"
+    },
+    "mei-2026-12-18-reponse-violences": {
+      "title": "Réponse d’Erwan Rohou sur les violences du 17 octobre 2026",
+      "publisher": "Mouvement écologiste indépendant",
+      "url": "https://les-ecologistes-mei.org/reponse-derwan-rohou-sur-les-violences-du-17-octobre-2026/",
+      "kind": "programme",
+      "date": "2026-12-18"
+    },
+    "dubuisson-nd-dossier-sante": {
+      "title": "Santé publique et médecine | Dossier 3 | Dubuisson 2027",
+      "publisher": "Emmanuel Dubuisson",
+      "url": "https://dubuisson2027.fr/dossiers/3-sante-publique-medecine",
+      "kind": "programme"
+    },
+    "cheve-nd-programme-joelcheve": {
+      "title": "Programme de Joël Chevé · Présidentielle 2027",
+      "publisher": "Joël Chevé — La France Adulte",
+      "url": "https://joelcheve.fr/programme/",
+      "kind": "programme"
+    },
+    "leparisien-2026-12-21-polony-324-promesses": {
+      "title": "Présidentielle 2027 : « Ma candidature ne clive pas » assure Natacha Polony, qui revendique déjà 324 parrainages",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ma-candidature-ne-clive-pas-assure-natacha-polony-qui-revendique-deja-324-parrainages-21-12-2026-ZLTM74B2HNHEBGCSX2H55EV77I.php",
+      "kind": "presse",
+      "date": "2026-12-21"
+    },
+    "jdd-2026-12-20-promesses-parrainages": {
+      "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+      "publisher": "Le Journal du dimanche",
+      "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
       "kind": "presse",
       "date": "2026-12-20"
     }
@@ -18501,7 +18540,7 @@
         "Président de La France Adulte",
         "Kinésithérapeute"
       ],
-      "websiteUrl": "https://www.lafranceadulte.fr/",
+      "websiteUrl": "https://joelcheve.fr/",
       "measures": [
         {
           "id": "cheve-inst-remontee-citoyenne",
@@ -18514,7 +18553,8 @@
           "firstSeen": "2026-12-12",
           "lastChanged": "2026-12-17",
           "sourceIds": [
-            "cheve-programme-constat-2026-12-12"
+            "cheve-programme-constat-2026-12-12",
+            "cheve-nd-programme-joelcheve"
           ],
           "history": [
             {
@@ -18606,7 +18646,7 @@
           ]
         }
       ],
-      "programmeUrl": "https://www.lafranceadulte.fr/programme/"
+      "programmeUrl": "https://joelcheve.fr/programme/"
     },
     {
       "id": "collovati",
@@ -19639,6 +19679,75 @@
                 "dubuisson-nd-outre-mer"
               ],
               "note": "Page de programme non datée, observée le 18 décembre ; aucun changement de position daté du jour supposé."
+            }
+          ]
+        },
+        {
+          "id": "dubuisson-san-simplification-parcours-soins",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Simplification du parcours de soins et des démarches des soignants",
+          "detail": "Propose de réduire les démarches inutiles et de mieux coordonner les services de santé et les pharmacies ; aucun dispositif chiffré n’est précisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "dubuisson-nd-dossier-sante"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "dubuisson-nd-dossier-sante"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dubuisson-sec-maintien-cour-justice-republique",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Maintien de la Cour de justice de la République",
+          "detail": "Conserve cette juridiction pour les actes ministériels et sa composition constitutionnelle : douze parlementaires et trois magistrats de la Cour de cassation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "dubuisson2027-2026-10-19-dossier-justice-probite"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "dubuisson2027-2026-10-19-dossier-justice-probite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dubuisson-sec-transparence-cour-justice",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Transparence accrue des procédures devant la Cour de justice de la République",
+          "detail": "Propose la publication des étapes, leur traçabilité et le contrôle des conflits d’intérêts.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "dubuisson2027-2026-10-19-dossier-justice-probite"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "dubuisson2027-2026-10-19-dossier-justice-probite"
+              ]
             }
           ]
         }
@@ -44125,14 +44234,15 @@
           "themeKey": "inst",
           "subthemeKey": "inst-constitution",
           "title": "Assemblée constituante tirée au sort et nouvelle Constitution soumise à référendum",
-          "detail": "Manolo Mlekuz propose de convoquer une assemblée constituante composée d'un échantillon représentatif de la population, chargée de rédiger en deux ans une nouvelle Constitution soumise ensuite à référendum ; en cas de rejet, la Constitution de 1958 serait conservée. Mesure rapportée par Journal Info le 27 mai 2026 et détaillée sur le site de Trajectoire. Le calendrier officiel consulté le 8 décembre 2026 prévoit les travaux de novembre 2027 à l’été ou l’automne 2028, puis un référendum en décembre 2028 ; la promulgation au 1er janvier 2029 est présentée sous réserve de l’adoption du texte. Page non datée : précision documentaire, sans date de changement de position établie.",
+          "detail": "Propose une assemblée de 200 citoyens tirés au sort, travaillant neuf à douze mois, puis un référendum sur la nouvelle Constitution. Le calendrier prévoit le premier vote d’adoption en décembre 2028. Après un refus, le document prévoit trois à six mois de réécriture et un nouveau vote, jusqu’à trois propositions ; le processus s’arrête après trois refus. Ce PDF non daté, lié par le programme de Trajectoire et marqué « version non définitive », reprend le livre blanc de Démocratie Ouverte. Lecture documentaire du 21 décembre 2026.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-05-27",
-          "lastChanged": "2026-12-08",
+          "lastChanged": "2026-12-21",
           "sourceIds": [
             "journal-info-2026-05-27-a-20-ans-manolo-mlekuz-veut",
-            "trajectoire2027-nd-programme"
+            "trajectoire2027-nd-programme",
+            "trajectoire-nd-programme-detaille-pdf"
           ],
           "history": [
             {
@@ -44150,6 +44260,16 @@
               "note": "Précision du calendrier proposé sur la page officielle, observée aujourd’hui ; les échéances conditionnelles ne sont pas inscrites à l’agenda officiel.",
               "sourceIds": [
                 "trajectoire2027-nd-programme"
+              ]
+            },
+            {
+              "date": "2026-12-21",
+              "type": "modification",
+              "before": "Manolo Mlekuz propose de convoquer une assemblée constituante composée d'un échantillon représentatif de la population, chargée de rédiger en deux ans une nouvelle Constitution soumise ensuite à référendum ; en cas de rejet, la Constitution de 1958 serait conservée. Mesure rapportée par Journal Info le 27 mai 2026 et détaillée sur le site de Trajectoire. Le calendrier officiel consulté le 8 décembre 2026 prévoit les travaux de novembre 2027 à l’été ou l’automne 2028, puis un référendum en décembre 2028 ; la promulgation au 1er janvier 2029 est présentée sous réserve de l’adoption du texte. Page non datée : précision documentaire, sans date de changement de position établie.",
+              "after": "Propose une assemblée de 200 citoyens tirés au sort, travaillant neuf à douze mois, puis un référendum sur la nouvelle Constitution. Le calendrier prévoit le premier vote d’adoption en décembre 2028. Après un refus, le document prévoit trois à six mois de réécriture et un nouveau vote, jusqu’à trois propositions ; le processus s’arrête après trois refus. Ce PDF non daté, lié par le programme de Trajectoire et marqué « version non définitive », reprend le livre blanc de Démocratie Ouverte. Lecture documentaire du 21 décembre 2026.",
+              "note": "Précision documentaire de la composition et correction du traitement du rejet : le PDF prévoit des reprises avant un arrêt au troisième refus. Aucun changement de position daté du jour déduit ; version non définitive distinguée des institutions en vigueur.",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
               ]
             }
           ]
@@ -44219,6 +44339,144 @@
               "type": "ajout",
               "sourceIds": [
                 "trajectoire2027-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mlekuz-inst-comite-pilotage-constituant",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Comité de pilotage du processus constituant",
+          "detail": "Prévoit six membres initialement, puis huit avec deux constituants ; son rôle porte sur la méthode, sans décider du contenu.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "trajectoire-nd-programme-detaille-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mlekuz-inst-garants-processus-constituant",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Garants indépendants du processus constituant",
+          "detail": "Prévoit trois garants nommés par le président, puis deux désignés par la constituante ; ils pourraient révoquer le comité de pilotage.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "trajectoire-nd-programme-detaille-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mlekuz-inst-colleges-consultatifs",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Six collèges consultatifs auprès de la constituante",
+          "detail": "Prévoit quinze membres par collège, sans voix décisionnelle, pour éclairer les travaux des 200 constituants.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "trajectoire-nd-programme-detaille-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mlekuz-inst-panel-citoyen-1500",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Panel de 1 500 citoyens auprès de la constituante",
+          "detail": "Prévoit un second tirage au sort pour recueillir des avis sur les propositions, distinct de l’assemblée décisionnelle.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "trajectoire-nd-programme-detaille-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mlekuz-inst-conge-citoyen-constituants",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Congé citoyen et rémunération des constituants",
+          "detail": "Prévoit un retour à poste égal, le remboursement des transports et du logement, et environ 7 500 € bruts mensuels, sans autres indemnités.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "trajectoire-nd-programme-detaille-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mlekuz-fin-financement-public-constituante",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Financement exclusivement public de la constituante",
+          "detail": "Exclut les financements privés et le parrainage financier d’entreprises ou de philanthropes ; budget fixé par la loi pré-constituante proposée.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "trajectoire-nd-programme-detaille-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "trajectoire-nd-programme-detaille-pdf"
               ]
             }
           ]
@@ -52549,6 +52807,14 @@
             "ladepeche-2026-12-12-direct-campagne",
             "tf1info-2026-12-12-polony-meeting"
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "count": 324,
+          "kind": "annonce",
+          "sourceIds": [
+            "leparisien-2026-12-21-polony-324-promesses"
+          ]
         }
       ],
       "websiteUrl": "https://www.npolony.fr/"
@@ -58270,6 +58536,144 @@
               "type": "ajout",
               "sourceIds": [
                 "mei-2026-12-09-filiere-bois"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-sec-formation-maintien-ordre",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Formation des agents et de leur encadrement au maintien de l’ordre",
+          "detail": "Demande une préparation proportionnée des opérations et une formation des encadrants aux droits et devoirs des agents.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "mei-2026-12-18-reponse-violences"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-18-reponse-violences"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-sec-operations-quartiers-cooperation",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Opérations de police coordonnées dans les quartiers de reconquête républicaine",
+          "detail": "Propose des opérations de grande ampleur et une coopération renforcée entre services.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "mei-2026-12-18-reponse-violences"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-18-reponse-violences"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-sec-simplification-procedures-judiciaires",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Simplification des textes pour accélérer les procédures judiciaires",
+          "detail": "Privilégie l’application des peines existantes plutôt que leur durcissement systématique.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "mei-2026-12-18-reponse-violences"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-2026-12-18-reponse-violences"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-log-renovation-batiments-prioritaire",
+          "themeKey": "log",
+          "subthemeKey": "log-construction",
+          "title": "Priorité à la rénovation des bâtiments les moins performants",
+          "detail": "Porte le projet 2027 du MEI, qui en fait un chantier national ; aucune hausse chiffrée des aides n’est précisée.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "mei-nd-projet-politique-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-nd-projet-politique-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ecol-fret-ferroviaire-fluvial",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Développement du fret ferroviaire et fluvial",
+          "detail": "Porte le projet 2027 du MEI, qui prévoit ces alternatives à la route là où les infrastructures le permettent.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "mei-nd-projet-politique-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-nd-projet-politique-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rohou-ret-maintien-repartition",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Maintien du système de retraite par répartition",
+          "detail": "Le projet 2027 du MEI réaffirme la solidarité entre générations ; il ne tranche pas ici la question d’un complément par capitalisation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "mei-nd-projet-politique-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "mei-nd-projet-politique-2027"
               ]
             }
           ]
@@ -69415,7 +69819,17 @@
           ]
         }
       ],
-      "websiteUrl": "https://www.ericzemmour.fr/"
+      "websiteUrl": "https://www.ericzemmour.fr/",
+      "sponsorships": [
+        {
+          "date": "2026-12-20",
+          "count": 350,
+          "kind": "annonce",
+          "sourceIds": [
+            "jdd-2026-12-20-promesses-parrainages"
+          ]
+        }
+      ]
     }
   ],
   "questionnaire": {
@@ -98157,6 +98571,242 @@
           ]
         }
       ]
+    },
+    {
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-17",
+      "publishedAt": "2026-12-20",
+      "population": "2 059 inscrits sur les listes électorales issus de 2 388 adultes représentatifs de la population française. Résultats parmi les inscrits certains de voter et exprimant un choix ; bases propres aux hypothèses.",
+      "sampleSize": 2059,
+      "method": "Enquête en ligne sur le panel propriétaire Toluna Harris Interactive ; quotas et redressement selon sexe, âge, catégorie socioprofessionnelle, région et comportements électoraux antérieurs. Rapport complet inclus dans la notice 10442, datée du 21 décembre ; diffusion initiale le 20 décembre confirmée par RTL.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "reportUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf#page=29",
+      "id": "toluna-harris-2026-12-20-t1",
+      "round": 1,
+      "margin": "Rapport, pages 36, 37, 40 et 43 : ±1,4 à ±2,9 points selon le score. Mention générale de la notice : ±1,4 à ±3,1 points. Tableau indicatif d’intervalles à 95 % ; aucune marge recalculée.",
+      "hypotheses": [
+        {
+          "id": "thi-1220-attal-philippe",
+          "label": "Attal et Philippe, avec Lisnard et Retailleau ; 1 347 exprimés. Notice : blanc ou nul 9 %, abstention 3 %, NSP 0 %. Tondelier non testée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "thi-1220-philippe",
+          "label": "Philippe sans Attal, avec Lisnard et Retailleau ; 1 345 exprimés. Notice : blanc ou nul 9 %, abstention 3 %, NSP 0 %. Tondelier non testée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "thi-1220-attal",
+          "label": "Attal sans Philippe, avec Lisnard et Retailleau ; 1 341 exprimés. Notice : blanc ou nul 9 %, abstention 4 %, NSP 0 %. Tondelier non testée.",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-17",
+      "publishedAt": "2026-12-20",
+      "population": "2 059 inscrits sur les listes électorales issus de 2 388 adultes représentatifs de la population française. Résultats parmi les inscrits certains de voter et exprimant un choix ; bases propres aux hypothèses.",
+      "sampleSize": 2059,
+      "method": "Enquête en ligne sur le panel propriétaire Toluna Harris Interactive ; quotas et redressement selon sexe, âge, catégorie socioprofessionnelle, région et comportements électoraux antérieurs. Rapport complet inclus dans la notice 10442, datée du 21 décembre ; diffusion initiale le 20 décembre confirmée par RTL.",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "reportUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf#page=29",
+      "id": "toluna-harris-2026-12-20-t2",
+      "round": 2,
+      "margin": "Rapport, pages 51 et 54 : ±2,9 points pour Mélenchon–Le Pen et ±3,1 points pour Lisnard–Le Pen. Intervalles indicatifs à 95 % ; bases exprimées distinctes.",
+      "hypotheses": [
+        {
+          "id": "thi-1220-melenchon-lepen",
+          "label": "Jean-Luc Mélenchon – Marine Le Pen ; 1 135 exprimés. Notice : blanc ou nul 25 %, abstention 5 %, NSP 0 %.",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 34
+            },
+            {
+              "candidateId": "lepen",
+              "value": 66
+            }
+          ]
+        },
+        {
+          "id": "thi-1220-lisnard-lepen",
+          "label": "David Lisnard – Marine Le Pen ; 1 103 exprimés. Notice : blanc ou nul 25 %, abstention 7 %, NSP 0 %.",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 50
+            },
+            {
+              "candidateId": "lepen",
+              "value": 50
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -100349,9 +100999,26 @@
         "sudradio-2026-12-20-pigasse-renoncement",
         "leparisien-afp-2026-12-20-pigasse-retrait"
       ]
+    },
+    {
+      "id": "evt-rohou-declaration-2026-12-18",
+      "date": "2026-12-18",
+      "type": "declaration",
+      "candidateIds": [
+        "rohou"
+      ],
+      "text": "Dans une réponse à Christian Demuynck publiée le 18 décembre par le MEI, défend l’indépendance de la justice et précise ses propositions de maintien de l’ordre.",
+      "quote": "« La justice ne prend pas ses ordres de l’Élysée ou de Matignon. »",
+      "sourceIds": [
+        "mei-2026-12-18-reponse-violences"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-21",
+      "text": "Veille du 21 décembre depuis le journal du 20, par recherche web en direct et ouverture des sources le jour même. Sondages : enquête Toluna Harris Interactive pour M6, RTL et L’Express, diffusée le 20 décembre, ajoutée en deux objets : trois hypothèses de premier tour et deux duels. Notice 10442 nouvellement accessible, datée du 21, contenant le rapport complet de l’institut ; document téléchargé et lu, scores recoupés entre récapitulatifs et fiches par hypothèse. Publication initiale vérifiée sur RTL. Bases exprimées, non-exprimés et marges propres aux tours conservés, sans moyenne ni interpolation. La notice Ipsos BVA 10441 est un baromètre de popularité, pas une enquête d’intentions de vote ; non ajoutée. Parrainages : deux relevés annoncés au 20 décembre, Polony 324 sur LCI selon Le Parisien, Zemmour 350 selon un proche cité par Le JDD. Aucun décompte officiel ni franchissement des 500 déduit ; le nombre d’élus d’un parti ne vaut pas promesses. Mesures : 15 ajouts, Mlekuz 6, Rohou 6 et Dubuisson 3. Mlekuz : complément documentaire du PDF lié par Trajectoire, marqué version non définitive et issu du livre blanc de Démocratie Ouverte. Composition, garanties, participation et financement public distingués. Mesure constituante précisée avec historique : après un rejet, reprise et nouveaux votes jusqu’à trois propositions, non abandon immédiat. Ces modalités ne constituent pas des échéances officielles. Rohou : trois propositions de maintien de l’ordre et de justice dans sa réponse publiée le 18 décembre, puis rénovation, fret et répartition dans le projet 2027 non daté. Une déclaration ajoutée au 18 décembre, première de sa semaine ; date de publication vérifiée dans les métadonnées et l’index, sans supposer la date de rédaction de la lettre. Dubuisson : simplification du parcours de soins, maintien de la Cour de justice de la République et transparence de ses procédures ; le parquet national déjà suivi n’est pas dupliqué. Les compléments non datés sont saisis au jour du constat, sans annonce nouvelle du jour supposée. Chevé : nouvelles adresses du site et du programme vérifiées directement après échec du lecteur web ; source de confirmation ajoutée à la Remontée Citoyenne, anciennes sources et URLs conservées. Le PDF résumé a également été téléchargé et lu. Revue complémentaire sur pages ouvertes : Mathieu et Legendre, sans autre changement établi ; invitation officielle du 16 décembre à une présentation collective avec Mlekuz et Thibaut Damien le 22, sans candidat commun désigné ni réunion future traitée comme déjà tenue. Bonnal : fiche Librinova relue, publication Instagram repérée via un comparateur mais inaccessible, aucune proposition reprise de seconde main. Glucksmann : déplacement avec Kessaci annoncé par Le Monde pour le 22, sans ralliement acquis ni retrait de candidat déduit. Polony et Zemmour : pages de campagne ou presse nationale consultées pour les promesses ; pas de nouveau statut établi. Questionnaire : rotation institutions, sécurité et justice, santé, retraites, logement, écologie, emploi et finances publiques dans le test et la banque. Aucune position supplémentaire suffisamment précise : soutien à la répartition ne vaut pas opposition à tout complément de capitalisation, rénovation prioritaire ne chiffre pas une hausse des aides, adoption d’une nouvelle Constitution par référendum ne définit pas la règle de toute révision future. Aucun énoncé ni version changé. Agenda : Service Public et info.gouv.fr contrôlés, dates annoncées des 18 avril et 2 mai maintenues ; décret de convocation encore présenté comme à publier. Accueil du Conseil constitutionnel téléchargé et lu directement : aucun nouveau décompte repéré dans cette page, sans vérification exhaustive de ses publications. Cette passe poursuit la rotation hebdomadaire des journaux précédents ; elle ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé, aucun historique antérieur réécrit. Les cinq sources préexistantes non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-20",
       "text": "Veille du 20 décembre depuis le journal du 19, avec recherche web en direct et ouverture des sources le jour même. Candidatures : Pigasse passe de pressenti à retiré après son entretien à Sud Radio, recoupé avec Le Parisien/AFP ; retrait et soutien à Mélenchon enregistrés séparément, sans alliance collective conclue déduite de son appel à une coalition. Mesures : 15 ajouts, Attal 8, Branco 5, Hollande 1 et Roussel 1. Attal : santé et infrastructures d’IA ; lettre du 20 décembre attribuée à son ambassadeur thématique Rousset. Les fiches datées de juin, août et septembre constituent un rattrapage documentaire. Tuteur et assistant médical précisés avec historique, sans nouveau doublon. Branco : complément ciblé du chapitre santé de La Voie, non daté ; ajouts datés du constat documentaire, sans annonce nouvelle du jour supposée. Hollande : vote à 16 ans, proposition de Sarcelles le 16 rapportée le 20 ; statut pressenti conservé. Roussel : amnistie des jeunes manifestants ; droits de vote des salariés précisés, distincts du nombre de représentants déjà suivi. Mathieu : estimation préparatoire du coût complétée avec historique ; le total publié correspond à une convention et un référendum, alors que le programme propose deux votes. Aucun coût global des deux votes ni validation externe déduit. Questionnaire : une position du test pour Branco, adhésion partielle faute d’autorisation précisée ; deux positions de banque pour Attal et Hollande. Rotation santé, numérique, Europe, institutions, finances publiques, entreprises et sécurité. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Arthaud, Herlin, Kazib, Barrot, Bertrand et Philippe. Aucun changement établi dans ce périmètre ; les annonces futures ne sont pas des candidatures déjà déclarées ni des retraits. Le compte rendu du MoDem sur Barrot est daté du 1er décembre, sans annonce présidentielle nouvelle. Philippe et Attal ont déjà une déclaration cette semaine : aucune seconde entrée. Sondages : nouvelle enquête Toluna pour M6, RTL et L’Express publiée le 20, terrain du 15 au 17 décembre, repérée chez RTL et BFMTV. Aucun chiffre ajouté : rapport complet non trouvé dans les pages de l’institut consultées, publication X inaccessible et notice absente de l’index de la Commission ouvert aujourd’hui. À reprendre dès accès au rapport ; aucune donnée d’agrégateur reprise. Dernière intention de vote dans cet index : YouGov du 17 déjà intégrée. Parrainages : pages de Kazib, Branco et Mathieu examinées ; aucun total chiffré daté de promesses. Le seuil de 500 et les formulaires ne valent pas décompte. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Agenda : comptes rendus gouvernementaux des 9 et 17 décembre et annonce de Nuñez du 20 rapportée par AFP/Wargny consultés ; décision encore à venir, aucune date officielle changée. La date mentionnée par une page de campagne n’est pas une source officielle pour l’agenda. La revue poursuit la rotation hebdomadaire des journaux précédents et ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé ; historiques et journal antérieurs conservés. Cinq sources restent non référencées : les quatre préexistantes et une ancienne source de statut de Pigasse après actualisation de ses références courantes. Elles sont conservées pour stabilité ; avertissement examiné."
