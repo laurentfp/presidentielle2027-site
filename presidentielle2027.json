@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:08:34Z",
+  "updatedAt": "2026-12-22T20:06:37Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -7240,6 +7240,58 @@
       "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
       "kind": "presse",
       "date": "2026-12-20"
+    },
+    "attal-2026-12-22-annie-vidal-securite-sociale": {
+      "title": "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
+      "kind": "programme",
+      "date": "2026-12-22"
+    },
+    "attal-2026-12-21-recit-ukraine": {
+      "title": "Trois jours en Ukraine : le récit du déplacement de Gabriel Attal à Kyiv",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
+      "kind": "programme",
+      "date": "2026-12-21"
+    },
+    "becht2027-nd-refondation-sociale": {
+      "title": "La refondation sociale",
+      "publisher": "Campagne d’Olivier Becht",
+      "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+      "kind": "programme"
+    },
+    "reussirensemble-nd-candidature-agnelli": {
+      "title": "Réussir Ensemble ! – Le parti citoyen pour 2027",
+      "publisher": "Réussir Ensemble !",
+      "url": "https://www.parti-reussirensemble.fr/",
+      "kind": "discours"
+    },
+    "reussirensemble-nd-programme-agriculture": {
+      "title": "Agriculture et souveraineté alimentaire : nos propositions pour 2027",
+      "publisher": "Réussir Ensemble !",
+      "url": "https://www.parti-reussirensemble.fr/programme/agriculture/",
+      "kind": "programme"
+    },
+    "ouestfrance-2026-12-21-riner-retour-campagne": {
+      "title": "Présidentielle 2027 : après un trou de vingt jours dans son agenda, le candidat Teddy Riner de retour dans les écrans radar",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/apres-un-trou-de-vingt-jours-dans-son-agenda-le-candidat-a-la-presidentielle-teddy-riner-de-retour-dans-les-ecrans-radar-fc1ba5be-fd29-11f1-a606-fb5dc38b9a4b",
+      "kind": "presse",
+      "date": "2026-12-21"
+    },
+    "zieba-2026-12-07-nouveau-depart": {
+      "title": "Nouveau départ (n°601)",
+      "publisher": "Pierre-Frédéric Zieba — lasalsadumacron",
+      "url": "https://pfzieba.wixsite.com/lasalsadumacron/post/nouveau-d%C3%A9part-n-601-1",
+      "kind": "discours",
+      "date": "2026-12-07"
+    },
+    "2027presidentielle-nd-zieba-presentation": {
+      "title": "Pierre-Frédéric Zieba — Soutiens Présidentielle 2027",
+      "publisher": "2027Presidentielle.fr",
+      "url": "https://2027presidentielle.fr/pierre-frederic-zieba",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -8215,14 +8267,15 @@
           "id": "attal-def-amplification-rearmement",
           "themeKey": "def",
           "subthemeKey": "def-budget",
-          "title": "Amplification du réarmement",
-          "detail": "Gabriel Attal propose d'amplifier l'effort de réarmement. Figure sur son site de campagne, rubrique « Frontières ».",
+          "title": "Effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035",
+          "detail": "Précise ces deux objectifs de dépenses militaires.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-22",
           "sourceIds": [
-            "attalpresident-nd-programme-de-gabriel-attal-frontieres"
+            "attalpresident-nd-programme-de-gabriel-attal-frontieres",
+            "attal-2026-12-21-recit-ukraine"
           ],
           "history": [
             {
@@ -8232,6 +8285,16 @@
                 "attalpresident-nd-programme-de-gabriel-attal-frontieres"
               ],
               "note": "Source non datée : date d'entrée dans le fichier."
+            },
+            {
+              "date": "2026-12-22",
+              "type": "modification",
+              "before": "Amplification du réarmement — Gabriel Attal propose d'amplifier l'effort de réarmement. Figure sur son site de campagne, rubrique « Frontières ».",
+              "after": "Effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035 — Précise ces deux objectifs de dépenses militaires.",
+              "note": "Précision documentaire ; aucune nouvelle date de changement de position supposée.",
+              "sourceIds": [
+                "attal-2026-12-21-recit-ukraine"
+              ]
             }
           ]
         },
@@ -12017,6 +12080,144 @@
               ]
             }
           ]
+        },
+        {
+          "id": "attal-san-vaccination-papillomavirus-obligatoire",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Vaccination obligatoire contre les papillomavirus de 11 à 14 ans",
+          "detail": "Propose cette obligation vaccinale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "attal-2026-12-22-annie-vidal-securite-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-22-annie-vidal-securite-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-sport-sur-ordonnance",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Développement du sport sur ordonnance",
+          "detail": "Propose de développer ce dispositif.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "attal-2026-12-22-annie-vidal-securite-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-22-annie-vidal-securite-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-deux-bilans-sante-mentale-mineurs",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Deux bilans de santé mentale au moins avant 18 ans",
+          "detail": "Propose de garantir ces bilans.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "attal-2026-12-22-annie-vidal-securite-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-22-annie-vidal-securite-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-remboursement-psychologues",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Remboursement des psychologues",
+          "detail": "Propose leur remboursement, sans taux précisé dans cette page.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "attal-2026-12-22-annie-vidal-securite-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-22-annie-vidal-securite-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-def-dome-fer-europeen",
+          "themeKey": "def",
+          "subthemeKey": "def-europe",
+          "title": "Création d’un bouclier européen contre les missiles et les drones",
+          "detail": "Propose un « dôme de fer européen ».",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "attal-2026-12-21-recit-ukraine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-21-recit-ukraine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-eur-adhesion-progressive-ukraine",
+          "themeKey": "eur",
+          "subthemeKey": "eur-institutions",
+          "title": "Adhésion progressive de l’Ukraine à l’Union européenne",
+          "detail": "Défend une adhésion progressive, sans calendrier précisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "attal-2026-12-21-recit-ukraine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-21-recit-ukraine"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -13137,14 +13338,15 @@
           "id": "becht-ent-contrat-unique",
           "themeKey": "ent",
           "subthemeKey": "ent-chomage",
-          "title": "Nouveau contrat social portable, attaché à la personne",
-          "detail": "Olivier Becht propose un « nouveau contrat social » protégeant les personnes de la naissance à la mort, y compris contre le chômage, portable d'une entreprise à l'autre et restant attaché à la personne pendant les périodes sans emploi. Proposé dans un entretien à Sud Radio le 11 octobre 2026.",
+          "title": "Contrat unique portable avec revenu au moins égal au salaire minimum",
+          "detail": "Le contrat remplacerait les contrats existants et garantirait un revenu permanent au moins égal au salaire minimum.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-10-11",
-          "lastChanged": "2026-10-11",
+          "lastChanged": "2026-12-22",
           "sourceIds": [
-            "sudradio-2026-10-11-olivier-becht-je-suis-candidat-a"
+            "sudradio-2026-10-11-olivier-becht-je-suis-candidat-a",
+            "becht2027-nd-refondation-sociale"
           ],
           "history": [
             {
@@ -13152,6 +13354,16 @@
               "type": "ajout",
               "sourceIds": [
                 "sudradio-2026-10-11-olivier-becht-je-suis-candidat-a"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "type": "modification",
+              "before": "Nouveau contrat social portable, attaché à la personne — Olivier Becht propose un « nouveau contrat social » protégeant les personnes de la naissance à la mort, y compris contre le chômage, portable d'une entreprise à l'autre et restant attaché à la personne pendant les périodes sans emploi. Proposé dans un entretien à Sud Radio le 11 octobre 2026.",
+              "after": "Contrat unique portable avec revenu au moins égal au salaire minimum — Le contrat remplacerait les contrats existants et garantirait un revenu permanent au moins égal au salaire minimum.",
+              "note": "Précision documentaire ; aucune nouvelle date de changement de position supposée.",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
               ]
             }
           ]
@@ -13750,6 +13962,213 @@
               "type": "ajout",
               "sourceIds": [
                 "becht-nd-projet-france-partie-8"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-ret-allocations-premier-enfant",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Allocations familiales dès le premier enfant",
+          "detail": "Propose leur versement dès le premier enfant.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-ret-accueil-enfants-gratuit",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Crèches, relais d’assistantes maternelles et périscolaire gratuits",
+          "detail": "Propose un maillage de ces structures gratuites.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-ent-annee-sabbatique-contrat-unique",
+          "themeKey": "ent",
+          "subthemeKey": "ent-chomage",
+          "title": "Année sabbatique dans le contrat unique",
+          "detail": "Prévoit cette possibilité dans le contrat portable.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-log-maisons-vie-intergenerationnelles",
+          "themeKey": "log",
+          "subthemeKey": "log-territoires",
+          "title": "Création de Maisons de Vie intergénérationnelles",
+          "detail": "Lieux locaux animés par les collectivités et des bénévoles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-ret-points-retraite-benevoles",
+          "themeKey": "ret",
+          "subthemeKey": "ret-pensions",
+          "title": "Points de retraite pour les bénévoles des Maisons de Vie",
+          "detail": "Propose de reconnaître ainsi leur engagement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-edu-maisons-mentors",
+          "themeKey": "edu",
+          "subthemeKey": "edu-jeunesse",
+          "title": "Maisons de mentors pour les jeunes en décrochage",
+          "detail": "Prévoit ces structures d’accompagnement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-edu-revalorisation-salaires",
+          "themeKey": "edu",
+          "subthemeKey": "edu-enseignants",
+          "title": "Revalorisation du salaire des enseignants",
+          "detail": "Aucun montant précisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-edu-pret-etudiant-garanti-etat",
+          "themeKey": "edu",
+          "subthemeKey": "edu-sup",
+          "title": "Prêt étudiant garanti par l’État",
+          "detail": "Propose cette garantie publique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-edu-moyens-recherche-superieur",
+          "themeKey": "edu",
+          "subthemeKey": "edu-sup",
+          "title": "Moyens supplémentaires pour le supérieur et la recherche",
+          "detail": "Prévoit des moyens humains et financiers supplémentaires.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "becht2027-nd-refondation-sociale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "becht2027-nd-refondation-sociale"
               ]
             }
           ]
@@ -18763,6 +19182,213 @@
           "history": [
             {
               "date": "2026-12-12",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-num-assistant-ia-demarches",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "Assistant IA pour les démarches publiques",
+          "detail": "Prévoit la sécurisation des accès et des données.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-num-moratoire-data-centers-non-europeens",
+          "themeKey": "num",
+          "subthemeKey": "num-souverainete",
+          "title": "Moratoire sur les centres de données des sociétés non européennes",
+          "detail": "Priorité aux données relevant de la souveraineté nationale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-num-ia-premier-ministre",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "Pilotage de l’IA par le Premier ministre",
+          "detail": "S’oppose à un ministère dédié à l’IA.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-def-production-drones-ia",
+          "themeKey": "def",
+          "subthemeKey": "def-industrie",
+          "title": "Production de drones tactiques et d’attaque équipés d’IA",
+          "detail": "Programme industriel proposé, sans volume chiffré.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-log-baisse-loyers-30-pourcent",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Baisse des loyers de 30 %",
+          "detail": "Aucune modalité précisée.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-edu-fin-uniforme",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Fin de l’uniforme scolaire",
+          "detail": "Propose de mettre fin à cette mesure.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-fin-departs-retraite-non-remplaces",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Réduction des effectifs publics par des départs non remplacés",
+          "detail": "Selon les ministères et sans perte de compétences ; réduction explicitement dissociée de l’IA.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-log-suppression-loi-sru",
+          "themeKey": "log",
+          "subthemeKey": "log-social",
+          "title": "Suppression de la loi SRU",
+          "detail": "Propose son abrogation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-san-affectation-medecins-remboursement",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Affectation des médecins diplômés ou remboursement des études",
+          "detail": "Choix sur classement parmi les places disponibles, notamment dans les déserts médicaux ; sinon remboursement intégral de la scolarité.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
               "type": "ajout",
               "sourceIds": [
                 "collovati-programme-constat-2026-12-12"
@@ -69830,6 +70456,137 @@
           ]
         }
       ]
+    },
+    {
+      "id": "agnelli",
+      "firstName": "Philippe",
+      "lastName": "Agnelli",
+      "sortName": "agnelli",
+      "party": "Réussir Ensemble !",
+      "partyShort": "Réussir Ensemble !",
+      "status": "declare",
+      "statusDate": "2026-12-22",
+      "statusSourceIds": [
+        "reussirensemble-nd-candidature-agnelli"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-12-22",
+          "status": "declare",
+          "note": "Se présente comme candidat sur le site de Réussir Ensemble !, constaté le 22 décembre 2026 ; la date de l’annonce initiale n’est pas vérifiée.",
+          "sourceIds": [
+            "reussirensemble-nd-candidature-agnelli"
+          ]
+        }
+      ],
+      "bio": "Philippe Agnelli est ingénieur et entrepreneur. Ancien conseiller municipal d’Isola, il préside le parti Réussir Ensemble ! et a fondé le groupe de réflexion Élysée Conseils.",
+      "currentRoles": [
+        "Président de Réussir Ensemble !"
+      ],
+      "websiteUrl": "https://www.parti-reussirensemble.fr/",
+      "measures": [
+        {
+          "id": "agnelli-agr-pac-travail-premiers-hectares",
+          "themeKey": "agr",
+          "subthemeKey": "agr-revenus",
+          "title": "Aides de la PAC orientées vers le travail et les premiers hectares",
+          "detail": "Prévoit un plafonnement selon la taille et le maintien dans la PAC européenne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "reussirensemble-nd-programme-agriculture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "reussirensemble-nd-programme-agriculture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "agnelli-agr-contrat-objectifs-cinq-ans",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Contrat agricole de cinq ans remplaçant le dossier PAC annuel",
+          "detail": "Prévoit une revue à mi-parcours.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "reussirensemble-nd-programme-agriculture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "reussirensemble-nd-programme-agriculture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "agnelli-agr-securite-sociale-alimentation-ciblee",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Sécurité sociale de l’alimentation ciblée",
+          "detail": "À enveloppe constante, à partir des aides déjà versées, pour des produits de l’agriculture française respectueuse de l’environnement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "reussirensemble-nd-programme-agriculture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "reussirensemble-nd-programme-agriculture"
+              ]
+            }
+          ]
+        }
+      ],
+      "programmeUrl": "https://www.parti-reussirensemble.fr/programme/"
+    },
+    {
+      "id": "zieba",
+      "firstName": "Pierre-Frédéric",
+      "lastName": "Zieba",
+      "sortName": "zieba",
+      "party": "Indépendant",
+      "partyShort": "Indépendant",
+      "status": "declare",
+      "statusDate": "2026-12-07",
+      "statusSourceIds": [
+        "zieba-2026-12-07-nouveau-depart",
+        "2027presidentielle-nd-zieba-presentation"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-12-07",
+          "status": "declare",
+          "note": "Fait état de sa candidature dans un billet de son blog publié le 7 décembre 2026 ; cette date atteste une campagne en cours et ne fixe pas l’annonce initiale.",
+          "sourceIds": [
+            "zieba-2026-12-07-nouveau-depart",
+            "2027presidentielle-nd-zieba-presentation"
+          ]
+        }
+      ],
+      "bio": "Pierre-Frédéric Zieba publie le blog « lasalsadumacron ». Il y relate ses déplacements auprès des Gilets jaunes et sa campagne présidentielle en décembre 2026.",
+      "currentRoles": [
+        "Auteur du blog « lasalsadumacron »"
+      ],
+      "websiteUrl": "https://pfzieba.wixsite.com/lasalsadumacron",
+      "measures": []
     }
   ],
   "questionnaire": {
@@ -71410,6 +72167,16 @@
             ],
             "sourceIds": [
               "publicsenat-2026-11-12-grand-oral-services-publics"
+            ]
+          },
+          "collovati": {
+            "value": 2,
+            "note": "Propose des départs non remplacés selon les ministères.",
+            "measureIds": [
+              "collovati-fin-departs-retraite-non-remplaces"
+            ],
+            "sourceIds": [
+              "collovati-programme-constat-2026-12-12"
             ]
           }
         }
@@ -77158,6 +77925,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch15-s4-en-finir-avec-la-malbouffe"
             ]
+          },
+          "agnelli": {
+            "value": 1,
+            "note": "Propose un dispositif ciblé fondé sur les aides existantes, sans régime universel annoncé.",
+            "measureIds": [
+              "agnelli-agr-securite-sociale-alimentation-ciblee"
+            ],
+            "sourceIds": [
+              "reussirensemble-nd-programme-agriculture"
+            ]
           }
         }
       },
@@ -79364,6 +80141,16 @@
               "avecretailleau-nd-projet-de-bruno-retailleau-travail-et",
               "avecretailleau-nd-projet-famille"
             ]
+          },
+          "becht": {
+            "value": 2,
+            "note": "Propose ces allocations dès le premier enfant.",
+            "measureIds": [
+              "becht-ret-allocations-premier-enfant"
+            ],
+            "sourceIds": [
+              "becht2027-nd-refondation-sociale"
+            ]
           }
         }
       },
@@ -80006,6 +80793,16 @@
             ],
             "sourceIds": [
               "asdecoeur-nd-chapitres-programme"
+            ]
+          },
+          "collovati": {
+            "value": -2,
+            "note": "Propose la fin de l’uniforme.",
+            "measureIds": [
+              "collovati-edu-fin-uniforme"
+            ],
+            "sourceIds": [
+              "collovati-programme-constat-2026-12-12"
             ]
           }
         }
@@ -83658,6 +84455,16 @@
             "sourceIds": [
               "frandroid-2026-12-04-debat-ia"
             ]
+          },
+          "collovati": {
+            "value": -2,
+            "note": "Dissocie explicitement la baisse des effectifs de l’IA.",
+            "measureIds": [
+              "collovati-fin-departs-retraite-non-remplaces"
+            ],
+            "sourceIds": [
+              "collovati-programme-constat-2026-12-12"
+            ]
           }
         }
       },
@@ -84721,6 +85528,16 @@
             "sourceIds": [
               "agra-2026-10-07-eric-zemmour-et-la-production"
             ]
+          },
+          "agnelli": {
+            "value": -2,
+            "note": "Défend une réforme de l’intérieur de la PAC européenne.",
+            "measureIds": [
+              "agnelli-agr-pac-travail-premiers-hectares"
+            ],
+            "sourceIds": [
+              "reussirensemble-nd-programme-agriculture"
+            ]
           }
         }
       },
@@ -84771,6 +85588,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch13-s5-souverainete-alimentaire"
+            ]
+          },
+          "agnelli": {
+            "value": 1,
+            "note": "Privilégie le travail et les premiers hectares, sans supprimer le critère de surface.",
+            "measureIds": [
+              "agnelli-agr-pac-travail-premiers-hectares"
+            ],
+            "sourceIds": [
+              "reussirensemble-nd-programme-agriculture"
             ]
           }
         }
@@ -101012,9 +101839,51 @@
       "sourceIds": [
         "mei-2026-12-18-reponse-violences"
       ]
+    },
+    {
+      "id": "evt-agnelli-candidature-2026-12-22",
+      "date": "2026-12-22",
+      "type": "candidature",
+      "candidateIds": [
+        "agnelli"
+      ],
+      "text": "Se présente comme candidat sur le site de Réussir Ensemble !, constaté le 22 décembre 2026 ; la date de l’annonce initiale n’est pas vérifiée.",
+      "sourceIds": [
+        "reussirensemble-nd-candidature-agnelli"
+      ]
+    },
+    {
+      "id": "evt-zieba-candidature-2026-12-07",
+      "date": "2026-12-07",
+      "type": "candidature",
+      "candidateIds": [
+        "zieba"
+      ],
+      "text": "Fait état de sa candidature dans un billet de son blog publié le 7 décembre 2026 ; cette date atteste une campagne en cours et ne fixe pas l’annonce initiale.",
+      "sourceIds": [
+        "zieba-2026-12-07-nouveau-depart",
+        "2027presidentielle-nd-zieba-presentation"
+      ]
+    },
+    {
+      "id": "evt-riner-declaration-2026-12-21",
+      "date": "2026-12-21",
+      "type": "declaration",
+      "candidateIds": [
+        "riner"
+      ],
+      "text": "Réaffirme dans Ouest-France sa détermination à poursuivre sa campagne après une pause.",
+      "quote": "« Ma détermination est intacte »",
+      "sourceIds": [
+        "ouestfrance-2026-12-21-riner-retour-campagne"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-22",
+      "text": "Veille du 22 décembre depuis le journal du 21, avec recherche web en direct et ouverture des sources le jour même. Deux candidatures ajoutées après remontée aux sources primaires : Philippe Agnelli, déclaration non datée sur le site de Réussir Ensemble !, constatée aujourd’hui ; Pierre-Frédéric Zieba, candidature attestée par son billet du 7 décembre, date et année confirmées dans les métadonnées. Les dates d’annonce initiales ne sont pas établies : ni le jour du constat d’Agnelli ni le 7 décembre de Zieba ne sont présentés comme celles-ci. Pour Zieba, la fiche de 2027Presidentielle.fr sert de recoupement d’identité et de présentation, son blog apporte la preuve primaire ; aucun nombre de soutiens du comparateur ne devient un parrainage. Deux faits de candidature correspondants ajoutés. Mesures : 27 ajouts, Attal 6, Becht 9, Collovati 9 et Agnelli 3. Attal : santé, défense et Europe, à partir des pages officielles des 21 et 22 ; la table ronde évoquée par la publication du 22 s’est tenue le 23 novembre. Becht et Collovati : compléments ciblés de pages de programme non datées, saisis au constat, sans annonce nouvelle du jour supposée. Agnelli : première saisie ciblée de trois propositions agricoles de son parti ; le programme open source d’Élysée Conseils est explicitement repris par Réussir Ensemble !. Les chiffrages du parti ne sont pas présentés comme validés extérieurement. Deux précisions de mesures existantes avec historique du jour : trajectoire de défense d’Attal et garantie du contrat portable de Becht. Aucune mesure abandonnée ni supprimée. Questionnaire : deux positions du test et cinq dans la banque ; rotation santé, défense, Europe, famille et protection sociale, emploi, éducation, logement, numérique, finances publiques et agriculture. Adhésions partielles pour les aides PAC et l’alimentation d’Agnelli ; aucune position sur une autorisation de tous les centres de données déduite du moratoire de Collovati visant les seules sociétés non européennes. Aucun énoncé ni version modifié. Campagne : une déclaration de Riner dans Ouest-France le 21, première de la semaine, après lecture de l’original ; ses priorités générales ne sont pas transformées en mesures chiffrées. Revue complémentaire sur pages ouvertes : Saforcada (économie et agriculture, propositions déjà suivies), Revillon d’Apreval (accueil et présentation du manifeste, sans relecture intégrale du PDF), Billetdoux (déclaration et témoignages, pas de programme textuel nouveau), Lalanne (presse locale, sans assimiler une annonce de réunion à sa tenue), Durif (Cryptoast, financement de campagne : pas de mesure de politique publique isolable ni lien certain avec les jetons cités), Le Pen (RTL, controverse judiciaire et plainte rapportées, pas de retrait ni décision définitive nouvelle établis). Attal : page Hugo Weber relue, orientations générales sans nouvelle mesure isolable. Riner : accueil et actualités officiels relus en complément de l’entretien. Glucksmann/Kessaci : rapprochement repéré, mais l’article de Marsactu ne s’ouvre pas ; aucun événement ajouté sur un résultat de recherche seul. Hénin : présentation fournie au comparateur et site personnel ouverts, candidature non recoupée dans ce dernier ; dossier non ajouté sur la seule fiche d’agrégateur. Le PDF de programme de Zieba, sans texte exploitable dans le lecteur et inaccessible au téléchargement direct, n’est pas transcrit. Les articles du Monde sur Le Pen et la police ne s’ouvrent pas ; aucun fait repris de leurs seuls extraits. Sondages : index de la Commission et notice Verian 10443 consultés ; cette dernière est un baromètre d’image, non une intention de vote. Dernière intention de vote de l’index : Toluna du 20, déjà intégrée ; aucune enquête ajoutée. Parrainages : aucune nouvelle annonce chiffrée vérifiée dans cette rotation ; ni objectif de 500, ni témoignage, ni vote en ligne ne vaut promesse d’élu. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de toutes ses publications. Agenda : Service Public et info.gouv.fr ouverts, dates annoncées conservées ; décret encore présenté comme à publier. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive de tous les programmes. Aucun candidat, question, source, sondage ou événement antérieur supprimé ; historiques et journaux antérieurs conservés. Les cinq sources préexistantes non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-21",
       "text": "Veille du 21 décembre depuis le journal du 20, par recherche web en direct et ouverture des sources le jour même. Sondages : enquête Toluna Harris Interactive pour M6, RTL et L’Express, diffusée le 20 décembre, ajoutée en deux objets : trois hypothèses de premier tour et deux duels. Notice 10442 nouvellement accessible, datée du 21, contenant le rapport complet de l’institut ; document téléchargé et lu, scores recoupés entre récapitulatifs et fiches par hypothèse. Publication initiale vérifiée sur RTL. Bases exprimées, non-exprimés et marges propres aux tours conservés, sans moyenne ni interpolation. La notice Ipsos BVA 10441 est un baromètre de popularité, pas une enquête d’intentions de vote ; non ajoutée. Parrainages : deux relevés annoncés au 20 décembre, Polony 324 sur LCI selon Le Parisien, Zemmour 350 selon un proche cité par Le JDD. Aucun décompte officiel ni franchissement des 500 déduit ; le nombre d’élus d’un parti ne vaut pas promesses. Mesures : 15 ajouts, Mlekuz 6, Rohou 6 et Dubuisson 3. Mlekuz : complément documentaire du PDF lié par Trajectoire, marqué version non définitive et issu du livre blanc de Démocratie Ouverte. Composition, garanties, participation et financement public distingués. Mesure constituante précisée avec historique : après un rejet, reprise et nouveaux votes jusqu’à trois propositions, non abandon immédiat. Ces modalités ne constituent pas des échéances officielles. Rohou : trois propositions de maintien de l’ordre et de justice dans sa réponse publiée le 18 décembre, puis rénovation, fret et répartition dans le projet 2027 non daté. Une déclaration ajoutée au 18 décembre, première de sa semaine ; date de publication vérifiée dans les métadonnées et l’index, sans supposer la date de rédaction de la lettre. Dubuisson : simplification du parcours de soins, maintien de la Cour de justice de la République et transparence de ses procédures ; le parquet national déjà suivi n’est pas dupliqué. Les compléments non datés sont saisis au jour du constat, sans annonce nouvelle du jour supposée. Chevé : nouvelles adresses du site et du programme vérifiées directement après échec du lecteur web ; source de confirmation ajoutée à la Remontée Citoyenne, anciennes sources et URLs conservées. Le PDF résumé a également été téléchargé et lu. Revue complémentaire sur pages ouvertes : Mathieu et Legendre, sans autre changement établi ; invitation officielle du 16 décembre à une présentation collective avec Mlekuz et Thibaut Damien le 22, sans candidat commun désigné ni réunion future traitée comme déjà tenue. Bonnal : fiche Librinova relue, publication Instagram repérée via un comparateur mais inaccessible, aucune proposition reprise de seconde main. Glucksmann : déplacement avec Kessaci annoncé par Le Monde pour le 22, sans ralliement acquis ni retrait de candidat déduit. Polony et Zemmour : pages de campagne ou presse nationale consultées pour les promesses ; pas de nouveau statut établi. Questionnaire : rotation institutions, sécurité et justice, santé, retraites, logement, écologie, emploi et finances publiques dans le test et la banque. Aucune position supplémentaire suffisamment précise : soutien à la répartition ne vaut pas opposition à tout complément de capitalisation, rénovation prioritaire ne chiffre pas une hausse des aides, adoption d’une nouvelle Constitution par référendum ne définit pas la règle de toute révision future. Aucun énoncé ni version changé. Agenda : Service Public et info.gouv.fr contrôlés, dates annoncées des 18 avril et 2 mai maintenues ; décret de convocation encore présenté comme à publier. Accueil du Conseil constitutionnel téléchargé et lu directement : aucun nouveau décompte repéré dans cette page, sans vérification exhaustive de ses publications. Cette passe poursuit la rotation hebdomadaire des journaux précédents ; elle ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement supprimé, aucun historique antérieur réécrit. Les cinq sources préexistantes non référencées sont conservées ; avertissement examiné."
