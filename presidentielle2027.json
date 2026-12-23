@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T20:06:37Z",
+  "updatedAt": "2026-12-23T20:07:15Z",
   "election": {
     "name": "Élection présidentielle 2027",
-    "round1": "2027-04-18",
-    "round2": "2027-05-02",
-    "round1Overseas": "2027-04-17",
-    "round2Overseas": "2027-05-01",
+    "round1": "2027-04-11",
+    "round2": "2027-04-25",
+    "round1Overseas": "2027-04-10",
+    "round2Overseas": "2027-04-24",
     "sourceIds": [
-      "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-      "info-gouv-2026-11-24-participer-vote"
+      "elysee-2026-12-23-nouvelles-dates-presidentielle",
+      "info-gouv-2026-12-23-dates-officielles"
     ]
   },
   "themes": [
@@ -7292,6 +7292,69 @@
       "publisher": "2027Presidentielle.fr",
       "url": "https://2027presidentielle.fr/pierre-frederic-zieba",
       "kind": "presse"
+    },
+    "elysee-2026-12-23-nouvelles-dates-presidentielle": {
+      "title": "Communiqué de presse.",
+      "publisher": "Présidence de la République",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+      "kind": "officiel",
+      "date": "2026-12-23"
+    },
+    "info-gouv-2026-12-23-dates-officielles": {
+      "title": "Présidentielle 2027 : les dates officielles",
+      "publisher": "Service d’information du Gouvernement (info.gouv.fr)",
+      "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+      "kind": "officiel",
+      "date": "2026-12-23"
+    },
+    "servicepublic-2026-12-23-inscription-presidentielle": {
+      "title": "Jusqu’à quelle date peut-on s’inscrire sur les listes électorales pour pouvoir voter à l’élection présidentielle de 2027 ?",
+      "publisher": "Service Public / DILA",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240",
+      "kind": "officiel",
+      "date": "2026-12-23"
+    },
+    "leparisien-2026-05-06-borne-reveillons-nous": {
+      "title": "« Je ne crée pas le parti des mécontents » : Élisabeth Borne s’émancipe de Renaissance",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/politique/je-ne-cree-pas-le-parti-des-mecontents-elisabeth-borne-semancipe-de-renaissance-06-05-2026-TKS6PKHESBE6XIZSE2ETACPOWU.php",
+      "kind": "presse",
+      "date": "2026-05-06"
+    },
+    "batho-2026-12-17-engagements-renouvelables": {
+      "title": "Énergies renouvelables : l’État doit respecter ses engagements",
+      "publisher": "Delphine Batho",
+      "url": "https://www.delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/",
+      "kind": "programme",
+      "date": "2026-12-17"
+    },
+    "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic": {
+      "title": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html",
+      "kind": "presse",
+      "date": "2026-12-22"
+    },
+    "ici-2026-12-14-lassalle-campagne-parrainages": {
+      "title": "VIDÉO – Présidentielle 2027 : \"Ça me manquait\", Jean Lassalle repart en campagne mais doit réunir suffisamment d’argent",
+      "publisher": "ICI Béarn Bigorre / Radio France",
+      "url": "https://www.ici.fr/emissions/l-invite-de-la-redaction-de-ici-bearn-bigorre/presidentielle-2027-ca-me-manquait-jean-lassalle-repart-en-campagne-mais-doit-reunir-suffisamment-d-argent-8570491",
+      "kind": "entretien",
+      "date": "2026-12-14"
+    },
+    "leparisien-2026-12-23-becht-promesses-parrainages": {
+      "title": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
+      "kind": "presse",
+      "date": "2026-12-23"
+    },
+    "attal-2026-12-23-frappes-russes-ukraine": {
+      "title": "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l'Europe »",
+      "publisher": "Gabriel Attal — rédaction de la campagne",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
+      "kind": "programme",
+      "date": "2026-12-23"
     }
   },
   "candidates": [
@@ -13192,6 +13255,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "batho-ecol-maintien-contrats-photovoltaiques-s06-s10",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Opposition à la résiliation des contrats photovoltaïques S06 et S10",
+          "detail": "Delphine Batho s’oppose à la rupture par l’État des contrats d’achat photovoltaïque fondés sur les tarifs de 2006 et 2010. Son communiqué du 17 décembre 2026 demande la censure des dispositions budgétaires concernées ; aucune décision du Conseil constitutionnel n’est déduite de cette demande.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-17",
+          "lastChanged": "2026-12-17",
+          "sourceIds": [
+            "batho-2026-12-17-engagements-renouvelables"
+          ],
+          "history": [
+            {
+              "date": "2026-12-17",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-2026-12-17-engagements-renouvelables"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-ecol-maintien-exoneration-accise-autoconsommation",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Maintien de l’exonération d’accise pour l’autoconsommation collective",
+          "detail": "Delphine Batho s’oppose à la fin de l’exonération d’accise des projets d’autoconsommation collective dans son communiqué du 17 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-17",
+          "lastChanged": "2026-12-17",
+          "sourceIds": [
+            "batho-2026-12-17-engagements-renouvelables"
+          ],
+          "history": [
+            {
+              "date": "2026-12-17",
+              "type": "ajout",
+              "sourceIds": [
+                "batho-2026-12-17-engagements-renouvelables"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://www.delphinebatho.fr/"
@@ -14174,7 +14283,17 @@
           ]
         }
       ],
-      "websiteUrl": "https://becht2027.fr/"
+      "websiteUrl": "https://becht2027.fr/",
+      "sponsorships": [
+        {
+          "date": "2026-12-22",
+          "count": 200,
+          "kind": "annonce",
+          "sourceIds": [
+            "leparisien-2026-12-23-becht-promesses-parrainages"
+          ]
+        }
+      ]
     },
     {
       "id": "berger",
@@ -14766,7 +14885,100 @@
         "Dirigeante de Bâtissons Ensemble"
       ],
       "birthYear": 1961,
-      "measures": []
+      "measures": [
+        {
+          "id": "borne-ret-retraites-par-points",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Retraites calculées par points",
+          "detail": "Élisabeth Borne propose un calcul des pensions par points dans son livre « Réveillons-nous ! », selon Le Parisien du 6 mai 2026. Le passage accessible ne précise pas le périmètre des régimes concernés.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-05-06",
+          "lastChanged": "2026-05-06",
+          "sourceIds": [
+            "leparisien-2026-05-06-borne-reveillons-nous"
+          ],
+          "history": [
+            {
+              "date": "2026-05-06",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-05-06-borne-reveillons-nous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "borne-imm-ministere-immigration-integration",
+          "themeKey": "imm",
+          "subthemeKey": "imm-integration",
+          "title": "Création d’un ministère de l’Immigration et de l’Intégration",
+          "detail": "Élisabeth Borne propose de réunir immigration et intégration dans un ministère, selon la présentation de son livre par Le Parisien le 6 mai 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-05-06",
+          "lastChanged": "2026-05-06",
+          "sourceIds": [
+            "leparisien-2026-05-06-borne-reveillons-nous"
+          ],
+          "history": [
+            {
+              "date": "2026-05-06",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-05-06-borne-reveillons-nous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "borne-inst-septennat-non-renouvelable",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Mandat présidentiel de sept ans non renouvelable",
+          "detail": "Élisabeth Borne propose une présidence limitée à un mandat de sept ans, selon Le Parisien du 6 mai 2026 présentant son livre.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-05-06",
+          "lastChanged": "2026-05-06",
+          "sourceIds": [
+            "leparisien-2026-05-06-borne-reveillons-nous"
+          ],
+          "history": [
+            {
+              "date": "2026-05-06",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-05-06-borne-reveillons-nous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "borne-inst-retour-partiel-cumul-mandats",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Rétablissement partiel du cumul des mandats",
+          "detail": "Élisabeth Borne propose d’autoriser de nouveau certains cumuls de mandats, selon Le Parisien du 6 mai 2026. Les combinaisons de mandats ne sont pas précisées dans le passage accessible.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-05-06",
+          "lastChanged": "2026-05-06",
+          "sourceIds": [
+            "leparisien-2026-05-06-borne-reveillons-nous"
+          ],
+          "history": [
+            {
+              "date": "2026-05-06",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2026-05-06-borne-reveillons-nous"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "bouamrane",
@@ -24408,14 +24620,15 @@
           "id": "glucksmann-sec-presence-policiere-quartiers-populaires",
           "themeKey": "sec",
           "subthemeKey": "sec-police",
-          "title": "Présence policière continue sur le terrain, notamment dans les quartiers populaires",
-          "detail": "Raphaël Glucksmann propose une présence policière continue sur le terrain, en particulier dans les quartiers populaires. Déclaré lors du grand oral des candidats sur les services publics organisé par Radio France le 12 novembre 2026, selon Public Sénat.",
+          "title": "Présence policière continue et rétablissement d’une police de proximité",
+          "detail": "Raphaël Glucksmann propose une présence policière continue sur le terrain, notamment dans les quartiers populaires, lors du grand oral de Radio France du 12 novembre 2026. À Marseille le 22 décembre, il propose de rétablir une police de proximité, selon Le Monde ; le plan détaillé contre le narcotrafic est encore annoncé pour janvier 2027.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-11-12",
-          "lastChanged": "2026-11-12",
+          "lastChanged": "2026-12-23",
           "sourceIds": [
-            "publicsenat-2026-11-12-grand-oral-services-publics"
+            "publicsenat-2026-11-12-grand-oral-services-publics",
+            "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic"
           ],
           "history": [
             {
@@ -24423,6 +24636,16 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-12-grand-oral-services-publics"
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "type": "modification",
+              "before": "Présence policière continue sur le terrain, notamment dans les quartiers populaires — Raphaël Glucksmann propose une présence policière continue sur le terrain, en particulier dans les quartiers populaires. Déclaré lors du grand oral des candidats sur les services publics organisé par Radio France le 12 novembre 2026, selon Public Sénat.",
+              "after": "Présence policière continue et rétablissement d’une police de proximité — Raphaël Glucksmann propose une présence policière continue sur le terrain, notamment dans les quartiers populaires, lors du grand oral de Radio France du 12 novembre 2026. À Marseille le 22 décembre, il propose de rétablir une police de proximité, selon Le Monde ; le plan détaillé contre le narcotrafic est encore annoncé pour janvier 2027.",
+              "note": "Précision documentée sur la police de proximité, sans créer une seconde mesure sur la présence policière dans les quartiers.",
+              "sourceIds": [
+                "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic"
               ]
             }
           ]
@@ -24794,6 +25017,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-17-direct-campagne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-log-services-publics-quartiers",
+          "themeKey": "log",
+          "subthemeKey": "log-territoires",
+          "title": "Renforcement des services publics dans les quartiers",
+          "detail": "Raphaël Glucksmann propose davantage de services publics dans les quartiers évoqués lors de sa visite à Marseille le 22 décembre 2026, selon Le Monde. Aucun effectif ni budget n’est annoncé dans le passage consulté.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-22",
+          "lastChanged": "2026-12-22",
+          "sourceIds": [
+            "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic"
+          ],
+          "history": [
+            {
+              "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic"
               ]
             }
           ]
@@ -27841,12 +28087,10 @@
       "sortName": "lassalle",
       "party": "Résistons !",
       "partyShort": "Résistons",
-      "status": "pressenti",
-      "statusDate": "2026-07-10",
+      "status": "declare",
+      "statusDate": "2026-12-14",
       "statusSourceIds": [
-        "franceinfo-2026-07-10-presidentielle-2027-jean-lassalle-lanc",
-        "parlons-politique-2026-07-10-jean-lassalle-teste-sa-candidat",
-        "pleinchamp-2026-10-08-jean-lassalle-ses-propositions-pour-l"
+        "ici-2026-12-14-lassalle-campagne-parrainages"
       ],
       "statusHistory": [
         {
@@ -27856,6 +28100,14 @@
           "sourceIds": [
             "franceinfo-2026-07-10-presidentielle-2027-jean-lassalle-lanc",
             "parlons-politique-2026-07-10-jean-lassalle-teste-sa-candidat"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "status": "declare",
+          "note": "Campagne attestée par l’entretien publié par ICI Béarn Bigorre le 14 décembre, vérifié le 23. Les besoins de financement et de parrainages restent explicités ; cette date n’est pas présentée comme celle d’une première annonce.",
+          "sourceIds": [
+            "ici-2026-12-14-lassalle-campagne-parrainages"
           ]
         }
       ],
@@ -27886,6 +28138,16 @@
                 "pleinchamp-2026-10-08-jean-lassalle-ses-propositions-pour-l"
               ]
             }
+          ]
+        }
+      ],
+      "sponsorships": [
+        {
+          "date": "2026-12-14",
+          "count": 160,
+          "kind": "annonce",
+          "sourceIds": [
+            "ici-2026-12-14-lassalle-campagne-parrainages"
           ]
         }
       ]
@@ -33001,12 +33263,12 @@
           "id": "lisnard-edu-cheque-education",
           "themeKey": "edu",
           "subthemeKey": "edu-ecole",
-          "title": "Chèque-éducation",
-          "detail": "David Lisnard propose un chèque-éducation permettant aux familles de choisir l'établissement. Figure dans le programme publié sur le site de Nouvelle Énergie.",
+          "title": "Crédit scolarité pour le libre choix de l’école",
+          "detail": "David Lisnard propose un crédit scolarité mis en place progressivement, donnant accès à un financement public équivalent dans l’école publique ou privée choisie par la famille. La page officielle sur l’éducation emploie désormais cette dénomination ; constat documentaire du 23 décembre 2026, sans date établie de changement du texte.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-23",
           "sourceIds": [
             "unenouvelleenergie-nd-ecole-le-projet-de-david-lisnard"
           ],
@@ -33018,6 +33280,16 @@
                 "unenouvelleenergie-nd-ecole-le-projet-de-david-lisnard"
               ],
               "note": "Source non datée : date d'entrée dans le fichier."
+            },
+            {
+              "date": "2026-12-23",
+              "type": "modification",
+              "before": "Chèque-éducation — David Lisnard propose un chèque-éducation permettant aux familles de choisir l'établissement. Figure dans le programme publié sur le site de Nouvelle Énergie.",
+              "after": "Crédit scolarité pour le libre choix de l’école — David Lisnard propose un crédit scolarité mis en place progressivement, donnant accès à un financement public équivalent dans l’école publique ou privée choisie par la famille. La page officielle sur l’éducation emploie désormais cette dénomination ; constat documentaire du 23 décembre 2026, sans date établie de changement du texte.",
+              "note": "Actualisation de la dénomination et précision du financement après lecture du programme officiel. Identifiant conservé ; aucune date d’annonce nouvelle supposée.",
+              "sourceIds": [
+                "unenouvelleenergie-nd-ecole-le-projet-de-david-lisnard"
+              ]
             }
           ]
         },
@@ -75829,6 +76101,16 @@
             "sourceIds": [
               "roussel-nd-police-proximite"
             ]
+          },
+          "glucksmann": {
+            "value": 2,
+            "note": "Propose le rétablissement d’une police de proximité lors de son déplacement à Marseille.",
+            "measureIds": [
+              "glucksmann-sec-presence-policiere-quartiers-populaires"
+            ],
+            "sourceIds": [
+              "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic"
+            ]
           }
         },
         "core": false
@@ -76359,6 +76641,16 @@
               "melenchon2027-2026-01-22-laec-ch13-s3-organiser-le-100-denergies",
               "lcp-2026-11-06-ce-qui-change-programme-melenchon"
             ]
+          },
+          "batho": {
+            "value": -1,
+            "note": "S’oppose à la résiliation des contrats photovoltaïques S06 et S10 ; cette position ne définit pas tous les dispositifs d’aide au solaire.",
+            "measureIds": [
+              "batho-ecol-maintien-contrats-photovoltaiques-s06-s10"
+            ],
+            "sourceIds": [
+              "batho-2026-12-17-engagements-renouvelables"
+            ]
           }
         },
         "core": false
@@ -76868,6 +77160,16 @@
             "sourceIds": [
               "equinoxe-nd-montesquieu-partage-pouvoir"
             ]
+          },
+          "borne": {
+            "value": 2,
+            "note": "Propose de porter le mandat présidentiel à sept ans, sans renouvellement.",
+            "measureIds": [
+              "borne-inst-septennat-non-renouvelable"
+            ],
+            "sourceIds": [
+              "leparisien-2026-05-06-borne-reveillons-nous"
+            ]
           }
         },
         "core": false
@@ -76976,6 +77278,16 @@
             ],
             "sourceIds": [
               "equinoxe-nd-montesquieu-partage-pouvoir"
+            ]
+          },
+          "borne": {
+            "value": 2,
+            "note": "Propose un mandat présidentiel unique de sept ans.",
+            "measureIds": [
+              "borne-inst-septennat-non-renouvelable"
+            ],
+            "sourceIds": [
+              "leparisien-2026-05-06-borne-reveillons-nous"
             ]
           }
         },
@@ -80326,6 +80638,16 @@
               "publicsenat-2026-09-30-reculer-ou-avancer-l-age-legal",
               "attalpresident-2026-10-05-debat-blois-bourges"
             ]
+          },
+          "borne": {
+            "value": 1,
+            "note": "Propose un calcul des pensions par points ; le caractère universel du système n’est pas précisé dans le passage consulté.",
+            "measureIds": [
+              "borne-ret-retraites-par-points"
+            ],
+            "sourceIds": [
+              "leparisien-2026-05-06-borne-reveillons-nous"
+            ]
           }
         }
       },
@@ -80591,7 +80913,7 @@
         "stances": {
           "lisnard": {
             "value": 2,
-            "note": "Propose un chèque-éducation permettant aux familles de choisir l'établissement.",
+            "note": "Propose un crédit scolarité assurant un financement public équivalent dans l’école publique ou privée choisie par les familles.",
             "measureIds": [
               "lisnard-edu-cheque-education"
             ],
@@ -99678,89 +100000,88 @@
     {
       "id": "cloture-parrainages",
       "date": "2027-03-12",
-      "title": "Clôture des parrainages",
-      "description": "Clôture du recueil des présentations (parrainages) de candidats par le Conseil constitutionnel. Un candidat doit réunir 500 présentations d'élus habilités issus d'au moins 30 départements ou collectivités d'outre-mer, sans qu'un même département ou collectivité en fournisse plus d'un dixième.",
+      "title": "Clôture des parrainages : ancien repère à confirmer",
+      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-03-12. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : Clôture du recueil des présentations (parrainages) de candidats par le Conseil constitutionnel. Un candidat doit réunir 500 présentations d'élus habilités issus d'au moins 30 départements ou collectivités d'outre-mer, sans qu'un même département ou collectivité en fournisse plus d'un dixième.",
       "kind": "echeance",
       "sourceIds": [
-        "info-gouv-2026-10-06-election-presidentielle-2027"
+        "info-gouv-2026-10-06-election-presidentielle-2027",
+        "elysee-2026-12-23-nouvelles-dates-presidentielle"
       ]
     },
     {
       "id": "date-limite-inscription-listes-electorales",
-      "date": "2027-03-12",
+      "date": "2027-03-05",
       "title": "Date limite d'inscription sur les listes électorales",
-      "description": "Date limite de droit commun pour s'inscrire sur les listes électorales en vue du premier tour (vendredi 12 mars 2027), en ligne ou en mairie selon info.gouv.fr. Des cas dérogatoires existent (jeunes majeurs, déménagement pour motif professionnel, naturalisation, etc.).",
+      "description": "Service Public, vérifié le 23 décembre 2026, fixe au 5 mars 2027 la date limite de droit commun pour s’inscrire. Des situations particulières permettent une inscription jusqu’au 1er avril ; règles distinctes en Nouvelle-Calédonie. Cette fiche actualisée est retenue plutôt que le dossier info.gouv.fr encore partiellement fondé sur l’ancien calendrier.",
       "kind": "echeance",
       "sourceIds": [
-        "info-gouv-2026-10-06-election-presidentielle-2027",
-        "info-gouv-2026-09-02-comment-voter-a-la-presidentielle-2027"
+        "servicepublic-2026-12-23-inscription-presidentielle"
       ]
     },
     {
       "id": "publication-liste-officielle-candidats",
       "date": "2027-03-26",
-      "title": "Publication de la liste officielle des candidats (au plus tard)",
-      "description": "Le Conseil constitutionnel arrête et publie la liste officielle des candidats au Journal officiel ; info.gouv.fr indique une publication « au plus tard le 26 mars 2027 ».",
+      "title": "Liste officielle des candidats : ancien repère à confirmer",
+      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-03-26. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : Le Conseil constitutionnel arrête et publie la liste officielle des candidats au Journal officiel ; info.gouv.fr indique une publication « au plus tard le 26 mars 2027 ».",
       "kind": "echeance",
       "sourceIds": [
-        "info-gouv-2026-10-06-election-presidentielle-2027"
+        "info-gouv-2026-10-06-election-presidentielle-2027",
+        "elysee-2026-12-23-nouvelles-dates-presidentielle"
       ]
     },
     {
       "id": "premier-tour-outre-mer",
-      "date": "2027-04-17",
+      "date": "2027-04-10",
       "title": "Premier tour dans certaines collectivités d'outre-mer",
-      "description": "Vote du premier tour le samedi 17 avril 2027 en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française, en raison du décalage horaire.",
+      "description": "Vote le samedi 10 avril dans les sept territoires suivants : Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française, selon info.gouv.fr du 23 décembre 2026.",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "service-public-gouv-2026-07-01-quelles-sont-les-dates-des-pr"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-12-23-dates-officielles"
       ]
     },
     {
       "id": "premier-tour",
-      "date": "2027-04-18",
+      "date": "2027-04-11",
       "title": "Premier tour de l'élection présidentielle",
-      "description": "Premier tour de scrutin le dimanche 18 avril 2027. En Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française, le vote a lieu la veille, le samedi 17 avril.",
+      "description": "Premier tour annoncé le 11 avril 2027 par l’Élysée le 23 décembre 2026, en remplacement du 18 avril. Le décret de convocation reste à publier.",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres",
-        "info-gouv-2026-09-02-presidentielle-2027-dates-a-retenir-et",
-        "info-gouv-2026-11-24-participer-vote"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-12-23-dates-officielles"
       ]
     },
     {
       "id": "second-tour-outre-mer",
-      "date": "2027-05-01",
+      "date": "2027-04-24",
       "title": "Second tour dans certaines collectivités d'outre-mer",
-      "description": "Vote du second tour le samedi 1er mai 2027 en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française.",
+      "description": "Vote le samedi 24 avril dans les sept territoires suivants : Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française, selon info.gouv.fr du 23 décembre 2026.",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "service-public-gouv-2026-07-01-quelles-sont-les-dates-des-pr"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-12-23-dates-officielles"
       ]
     },
     {
       "id": "second-tour",
-      "date": "2027-05-02",
+      "date": "2027-04-25",
       "title": "Second tour de l'élection présidentielle",
-      "description": "Second tour le dimanche 2 mai 2027 entre les deux candidats arrivés en tête, si aucun candidat n'a obtenu la majorité absolue des suffrages exprimés au premier tour. Dans les sept collectivités d'outre-mer qui votent le samedi, le vote a lieu le samedi 1er mai.",
+      "description": "Second tour annoncé le 25 avril 2027 par l’Élysée le 23 décembre 2026, en remplacement du 2 mai, si aucun candidat n’est élu au premier tour. Le décret de convocation reste à publier.",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres",
-        "info-gouv-2026-11-24-participer-vote"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-12-23-dates-officielles"
       ]
     },
     {
       "id": "depot-comptes-de-campagne",
       "date": "2027-07-02",
-      "title": "Date limite de dépôt des comptes de campagne",
-      "description": "Date limite de dépôt du compte de campagne de chaque candidat auprès de la CNCCFP. La CNCCFP indique aussi : publication des comptes au Journal officiel au plus tard le 2 août 2027 ; notification de ses décisions aux candidats au plus tard le 2 janvier 2028 ; publication des décisions au plus tard le 2 février 2028. Plafonds de dépenses : 16,9 M€ (premier tour) et 22,5 M€ (second tour).",
+      "title": "Dépôt des comptes : ancien repère à confirmer",
+      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-07-02. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : Date limite de dépôt du compte de campagne de chaque candidat auprès de la CNCCFP. La CNCCFP indique aussi : publication des comptes au Journal officiel au plus tard le 2 août 2027 ; notification de ses décisions aux candidats au plus tard le 2 janvier 2028 ; publication des décisions au plus tard le 2 février 2028. Plafonds de dépenses : 16,9 M€ (premier tour) et 22,5 M€ (second tour).",
       "kind": "echeance",
       "sourceIds": [
-        "cnccfp-nd-election-du-president-de-la-republique"
+        "cnccfp-nd-election-du-president-de-la-republique",
+        "elysee-2026-12-23-nouvelles-dates-presidentielle"
       ]
     },
     {
@@ -99827,11 +100148,23 @@
     {
       "id": "campagne-officielle-premier-tour-2027",
       "date": "2027-04-05",
-      "title": "Ouverture prévue de la campagne officielle du premier tour",
-      "description": "L’Arcom prévoit l’égalité des temps de parole et d’antenne pendant la campagne officielle, ouverte le deuxième lundi précédant le premier tour. Le 5 avril correspond au calendrier annoncé du premier tour au 18 avril, qui reste soumis au décret de convocation.",
+      "title": "Campagne officielle : ancien repère à confirmer",
+      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-04-05. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : L’Arcom prévoit l’égalité des temps de parole et d’antenne pendant la campagne officielle, ouverte le deuxième lundi précédant le premier tour. Le 5 avril correspond au calendrier annoncé du premier tour au 18 avril, qui reste soumis au décret de convocation.",
       "kind": "echeance",
       "sourceIds": [
-        "arcom-2026-11-04-recommandation-presidentielle"
+        "arcom-2026-11-04-recommandation-presidentielle",
+        "elysee-2026-12-23-nouvelles-dates-presidentielle"
+      ]
+    },
+    {
+      "id": "annonce-nouveau-calendrier-2026-12-23",
+      "date": "2026-12-23",
+      "title": "Annonce de l’avancement de la présidentielle aux 11 et 25 avril",
+      "description": "L’Élysée annonce de nouvelles dates après consultation des forces politiques. La collecte des parrainages commencera le lendemain de la publication du décret de convocation, annoncée pour fin janvier ; aucun jour précis d’ouverture n’est saisi.",
+      "kind": "autre",
+      "sourceIds": [
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-12-23-dates-officielles"
       ]
     }
   ],
@@ -101877,9 +102210,51 @@
       "sourceIds": [
         "ouestfrance-2026-12-21-riner-retour-campagne"
       ]
+    },
+    {
+      "id": "evt-lassalle-candidature-2026-12-14",
+      "date": "2026-12-14",
+      "type": "candidature",
+      "candidateIds": [
+        "lassalle"
+      ],
+      "text": "Mène une nouvelle campagne présidentielle, selon son entretien publié par ICI Béarn Bigorre. Recherche encore les financements et les parrainages nécessaires ; la date de sa première annonce n’est pas établie.",
+      "sourceIds": [
+        "ici-2026-12-14-lassalle-campagne-parrainages"
+      ]
+    },
+    {
+      "id": "evt-becht-declaration-2026-12-22",
+      "date": "2026-12-22",
+      "type": "declaration",
+      "candidateIds": [
+        "becht"
+      ],
+      "text": "Annonce sur franceinfo une fourchette de promesses de parrainages, rapportée par Le Parisien le 23 décembre.",
+      "quote": "« entre 200 et 250 »",
+      "sourceIds": [
+        "leparisien-2026-12-23-becht-promesses-parrainages"
+      ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-12-23",
+      "date": "2026-12-23",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "Réaffirme son soutien aux Ukrainiens après les frappes russes, dans une publication de sa campagne du 23 décembre.",
+      "quote": "« héros de l'Europe »",
+      "sourceIds": [
+        "attal-2026-12-23-frappes-russes-ukraine"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-23",
+      "text": "Veille du 23 décembre depuis le journal du 22, avec recherche web en direct et ouverture des sources le jour même. Calendrier : communiqué de l’Élysée et article info.gouv.fr du 23 lus ; les deux tours passent aux 11 et 25 avril, les votes ultramarins concernés aux 10 et 24 avril. Quatre scrutins de l’agenda actualisés et annonce datée ajoutée ; l’annonce du 1er juillet reste conservée comme fait historique. Inscription électorale : 5 mars selon la fiche Service Public vérifiée aujourd’hui, avec dérogations jusqu’au 1er avril et règles propres à la Nouvelle-Calédonie. Le dossier info.gouv.fr juxtapose encore de nouvelles dates et des passages anciens. Les repères datés de clôture des parrainages, liste officielle, campagne officielle et dépôt des comptes sont conservés avec leur identifiant mais explicitement marqués anciens et à confirmer, sans décalage automatique : Vie publique, repérée pour le 5 mars des parrainages, ne livre pas son texte à l’ouverture ni au téléchargement, donc aucun fait ajouté sur son seul résultat de recherche ; le calendrier CNCCFP reste celui des anciens tours. Recommandation Arcom ouverte : dates publiées des 4 janvier et 16 mars conservées dans l’attente d’un éventuel texte révisé. Décret de convocation encore à publier, ouverture de la collecte annoncée pour le lendemain, sans jour précis saisi. Candidatures : rattrapage Lassalle, passage de pressenti à déclaré au 14 décembre, date de l’entretien ICI Béarn Bigorre désormais téléchargé et lu directement, recoupé avec La Dépêche ; cette date atteste sa campagne et ne prétend pas dater sa première annonce. Fait de candidature correspondant ajouté ; besoins financiers et parrainages restant à réunir explicités. Parrainages annoncés : Lassalle 160 environ au 14 décembre ; Becht entre 200 et 250 au 22, selon Le Parisien du 23 citant son entretien franceinfo. Le champ numérique de Becht retient 200, borne basse explicitement annoncée, sans moyenne ni estimation à 225 ; la fourchette complète reste dans la déclaration de campagne et dans ce journal. Deux relevés annoncés ajoutés, aucun décompte officiel ni franchissement des 500 déduit. Accueil du Conseil constitutionnel téléchargé et lu : aucun nouveau décompte repéré sur cette seule page, sans contrôle exhaustif des publications. Mesures : 7 ajouts, Borne 4, Batho 2, Glucksmann 1. Borne : rattrapage des propositions de son livre rapportées par Le Parisien le 6 mai, retraite par points, ministère de l’Immigration et de l’Intégration, mandat unique de sept ans et rétablissement partiel du cumul ; aucune modalité absente du passage accessible inventée, pas de statut déclaré déduit. Batho : opposition à la résiliation des contrats photovoltaïques S06/S10 et à la fin de l’exonération d’accise en autoconsommation collective, communiqué signé du 17 décembre ; sa demande de censure n’est pas une décision du Conseil constitutionnel. Glucksmann : services publics dans les quartiers à partir de son déplacement à Marseille le 22 relaté par Le Monde ; police de proximité précisée dans la mesure de présence policière existante avec historique du jour. Son plan de janvier reste futur, aucune position sur le cannabis déduite de celle de Kessaci, et le soutien de ce dernier, non candidat recensé, ne devient pas un retrait de candidat. Lisnard : dénomination crédit scolarité et financement équivalent public/privé vérifiés sur les deux pages officielles ; mesure existante précisée avec historique, identifiant conservé. La date du changement du texte officiel n’est pas établie, aucun changement politique nouveau du jour supposé. Aucune mesure supprimée ou abandonnée. Questionnaire : 4 positions ajoutées au test, Borne 2, Batho 1, Glucksmann 1, et une dans la banque pour Borne ; notes partielles sur le caractère universel des retraites par points et sur l’ensemble des aides solaires. Note de banque de Lisnard actualisée sans changement de valeur. Rotation institutions, retraites, immigration, écologie et énergie, éducation, sécurité et logement ; aucun énoncé ni version modifié. Campagne : déclarations de Becht le 22 et Attal le 23, premières de la semaine pour chacun ; soutien à l’Ukraine confirmé dans la publication officielle d’Attal, sans nouvelle mesure dupliquée. Revue complémentaire sur pages ouvertes : Arthaud (accueil et présentation, sans transcription des vidéos), Labib (accueil et index présidentiel du NPA-R, sans attribuer automatiquement les brèves collectives à la candidate), Philippot (accueil et page de présentation du projet), Villepin (accueil, index des chroniques et sommaire du projet, sans relecture intégrale des chapitres), Asselineau, Herlin, Kazib, Retailleau et Bertrand (accueils ou index de programme). Aucun autre changement établi dans ce périmètre. Borne, Hollande, Bertrand et Bayrou : échanges rapportés le 20 par Le JDD, sans candidat commun désigné ni ralliement acquis. Repérage nominatif Valls, Rousseau et Platret : aucune modification tirée des seuls résultats ; entretien BFMTV de Valls et site Résistons inaccessibles au lecteur. Sophie Alric repérée, candidature non ajoutée sur des vidéos non ouvertes. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée, aucune nouvelle enquête vérifiée ; aucune moyenne d’agrégateur reprise. Cette passe poursuit la rotation hebdomadaire des journaux précédents et ne vaut pas lecture exhaustive de tous les programmes. Tous les candidats et les historiques publiés sont conservés. Les neuf sources désormais non référencées sont conservées : cinq préexistantes et quatre anciennes sources de calendrier devenues sans référence après actualisation. Avertissement examiné ; aucune source supprimée pour le faire disparaître."
+    },
     {
       "date": "2026-12-22",
       "text": "Veille du 22 décembre depuis le journal du 21, avec recherche web en direct et ouverture des sources le jour même. Deux candidatures ajoutées après remontée aux sources primaires : Philippe Agnelli, déclaration non datée sur le site de Réussir Ensemble !, constatée aujourd’hui ; Pierre-Frédéric Zieba, candidature attestée par son billet du 7 décembre, date et année confirmées dans les métadonnées. Les dates d’annonce initiales ne sont pas établies : ni le jour du constat d’Agnelli ni le 7 décembre de Zieba ne sont présentés comme celles-ci. Pour Zieba, la fiche de 2027Presidentielle.fr sert de recoupement d’identité et de présentation, son blog apporte la preuve primaire ; aucun nombre de soutiens du comparateur ne devient un parrainage. Deux faits de candidature correspondants ajoutés. Mesures : 27 ajouts, Attal 6, Becht 9, Collovati 9 et Agnelli 3. Attal : santé, défense et Europe, à partir des pages officielles des 21 et 22 ; la table ronde évoquée par la publication du 22 s’est tenue le 23 novembre. Becht et Collovati : compléments ciblés de pages de programme non datées, saisis au constat, sans annonce nouvelle du jour supposée. Agnelli : première saisie ciblée de trois propositions agricoles de son parti ; le programme open source d’Élysée Conseils est explicitement repris par Réussir Ensemble !. Les chiffrages du parti ne sont pas présentés comme validés extérieurement. Deux précisions de mesures existantes avec historique du jour : trajectoire de défense d’Attal et garantie du contrat portable de Becht. Aucune mesure abandonnée ni supprimée. Questionnaire : deux positions du test et cinq dans la banque ; rotation santé, défense, Europe, famille et protection sociale, emploi, éducation, logement, numérique, finances publiques et agriculture. Adhésions partielles pour les aides PAC et l’alimentation d’Agnelli ; aucune position sur une autorisation de tous les centres de données déduite du moratoire de Collovati visant les seules sociétés non européennes. Aucun énoncé ni version modifié. Campagne : une déclaration de Riner dans Ouest-France le 21, première de la semaine, après lecture de l’original ; ses priorités générales ne sont pas transformées en mesures chiffrées. Revue complémentaire sur pages ouvertes : Saforcada (économie et agriculture, propositions déjà suivies), Revillon d’Apreval (accueil et présentation du manifeste, sans relecture intégrale du PDF), Billetdoux (déclaration et témoignages, pas de programme textuel nouveau), Lalanne (presse locale, sans assimiler une annonce de réunion à sa tenue), Durif (Cryptoast, financement de campagne : pas de mesure de politique publique isolable ni lien certain avec les jetons cités), Le Pen (RTL, controverse judiciaire et plainte rapportées, pas de retrait ni décision définitive nouvelle établis). Attal : page Hugo Weber relue, orientations générales sans nouvelle mesure isolable. Riner : accueil et actualités officiels relus en complément de l’entretien. Glucksmann/Kessaci : rapprochement repéré, mais l’article de Marsactu ne s’ouvre pas ; aucun événement ajouté sur un résultat de recherche seul. Hénin : présentation fournie au comparateur et site personnel ouverts, candidature non recoupée dans ce dernier ; dossier non ajouté sur la seule fiche d’agrégateur. Le PDF de programme de Zieba, sans texte exploitable dans le lecteur et inaccessible au téléchargement direct, n’est pas transcrit. Les articles du Monde sur Le Pen et la police ne s’ouvrent pas ; aucun fait repris de leurs seuls extraits. Sondages : index de la Commission et notice Verian 10443 consultés ; cette dernière est un baromètre d’image, non une intention de vote. Dernière intention de vote de l’index : Toluna du 20, déjà intégrée ; aucune enquête ajoutée. Parrainages : aucune nouvelle annonce chiffrée vérifiée dans cette rotation ; ni objectif de 500, ni témoignage, ni vote en ligne ne vaut promesse d’élu. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de toutes ses publications. Agenda : Service Public et info.gouv.fr ouverts, dates annoncées conservées ; décret encore présenté comme à publier. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive de tous les programmes. Aucun candidat, question, source, sondage ou événement antérieur supprimé ; historiques et journaux antérieurs conservés. Les cinq sources préexistantes non référencées sont conservées ; avertissement examiné."
