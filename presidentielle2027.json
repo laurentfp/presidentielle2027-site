@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:07:15Z",
+  "updatedAt": "2026-12-24T20:05:50Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7355,6 +7355,81 @@
       "url": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
       "kind": "programme",
       "date": "2026-12-23"
+    },
+    "mathieu-2026-12-22-alliance-citoyenne": {
+      "title": "Présidentielle 2027 : cinq candidatures citoyennes s’allient pour atteindre les 500 parrainages",
+      "publisher": "Campagne de Benoît Mathieu",
+      "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf",
+      "kind": "discours",
+      "date": "2026-12-22"
+    },
+    "constitution2027-nd-candidature-thibaut-damien": {
+      "title": "Accueil - Constitution 2027",
+      "publisher": "Constitution 2027",
+      "url": "https://constitution2027.fr/",
+      "kind": "programme"
+    },
+    "constitution2027-nd-assemblees-constituantes": {
+      "title": "Assemblées constituantes - Constitution 2027",
+      "publisher": "Constitution 2027",
+      "url": "https://constitution2027.fr/assemblees-constituantes/",
+      "kind": "programme"
+    },
+    "gentside-2026-12-05-valls-non-candidat": {
+      "title": "«Je ne suis pas candidat» Manuel Valls renonce à se présenter à l’élection présidentielle",
+      "publisher": "Gentside",
+      "url": "https://www.gentside.com/news/politique/art121809-manuel-valls-renonce-presidentielle-2027.html",
+      "kind": "presse",
+      "date": "2026-12-05"
+    },
+    "labas-2026-12-21-rousseau-soutien-melenchon": {
+      "title": "Sandrine Rousseau : « C’est maintenant que ça se joue, dans six mois ce sera trop tard ! »",
+      "publisher": "Là-bas si j’y suis",
+      "url": "https://la-bas.org/la-bas-magazine/entretiens/sandrine-rousseau-c-est-maintenant-que-ca-se-joue-dans-six-mois-ce-sera-trop",
+      "kind": "entretien",
+      "date": "2026-12-21"
+    },
+    "lemedia-2026-12-23-rousseau-soutien-melenchon": {
+      "title": "Sandrine Rousseau appelle les électeurs du PS à rejoindre Mélenchon",
+      "publisher": "Le Média",
+      "url": "https://www.lemediatv.fr/emissions/2026/sandrine-rousseau-appelle-les-electeurs-du-ps-a-rejoindre-melenchon-8oPekgDyRQmjhfPYgciTpg",
+      "kind": "entretien",
+      "date": "2026-12-23"
+    },
+    "attal-2026-12-24-robin-reda-ecole": {
+      "title": "Débat sur l’école : Robin Reda porte la vision de Gabriel Attal",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique",
+      "kind": "programme",
+      "date": "2026-12-24"
+    },
+    "attal-2026-12-23-electrifier-france": {
+      "title": "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+      "kind": "programme",
+      "date": "2026-12-23"
+    },
+    "attal-2026-12-24-retraites-systeme": {
+      "title": "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel",
+      "publisher": "Campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
+      "kind": "programme",
+      "date": "2026-12-24"
+    },
+    "grandcontinent-2026-12-21-melenchon-institutions": {
+      "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+      "publisher": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+      "kind": "entretien",
+      "date": "2026-12-21"
+    },
+    "batho-2026-12-24-sante-priorite": {
+      "title": "« La santé c’est la priorité absolue »",
+      "publisher": "Delphine Batho",
+      "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
+      "kind": "entretien",
+      "date": "2026-12-24"
     }
   },
   "candidates": [
@@ -8481,7 +8556,8 @@
           "lastChanged": "2026-12-11",
           "sourceIds": [
             "attalpresident-2026-10-11-mesures-jeunesse-avenir",
-            "attal-2026-12-10-manche-agriculture-nucleaire"
+            "attal-2026-12-10-manche-agriculture-nucleaire",
+            "attal-2026-12-23-electrifier-france"
           ],
           "history": [
             {
@@ -8516,7 +8592,8 @@
           "sourceIds": [
             "attalpresident-2026-10-10-meeting-lyon-pacte-jeunesse",
             "attalpresident-nd-programme-de-gabriel-attal-dette-ecologiqu",
-            "attal-2026-12-10-manche-agriculture-nucleaire"
+            "attal-2026-12-10-manche-agriculture-nucleaire",
+            "attal-2026-12-23-electrifier-france"
           ],
           "history": [
             {
@@ -8550,7 +8627,8 @@
           "firstSeen": "2026-10-11",
           "lastChanged": "2026-10-11",
           "sourceIds": [
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-12-23-electrifier-france"
           ],
           "history": [
             {
@@ -10416,7 +10494,8 @@
             "yahoo-2026-05-02-attal-retraite-supprimer-age-legal",
             "publicsenat-2026-09-30-reculer-ou-avancer-l-age-legal",
             "attalpresident-2026-09-30-cnews-europe1-projet-espoir",
-            "attalpresident-2026-10-05-debat-blois-bourges"
+            "attalpresident-2026-10-05-debat-blois-bourges",
+            "attal-2026-12-24-retraites-systeme"
           ],
           "history": [
             {
@@ -10490,7 +10569,8 @@
             "yahoo-2026-05-02-attal-retraite-supprimer-age-legal",
             "publicsenat-2026-09-30-reculer-ou-avancer-l-age-legal",
             "attalpresident-2026-09-30-cnews-europe1-projet-espoir",
-            "attalpresident-2026-09-29-assises-afer-epargne"
+            "attalpresident-2026-09-29-assises-afer-epargne",
+            "attal-2026-12-24-retraites-systeme"
           ],
           "history": [
             {
@@ -10513,7 +10593,8 @@
           "firstSeen": "2026-09-29",
           "lastChanged": "2026-09-29",
           "sourceIds": [
-            "attalpresident-2026-09-29-assises-afer-epargne"
+            "attalpresident-2026-09-29-assises-afer-epargne",
+            "attal-2026-12-24-retraites-systeme"
           ],
           "history": [
             {
@@ -10538,7 +10619,8 @@
           "sourceIds": [
             "franceinfo-2025-06-29-attal-retraites-sans-age-legal",
             "publicsenat-2026-09-30-reculer-ou-avancer-l-age-legal",
-            "attalpresident-2026-10-05-debat-blois-bourges"
+            "attalpresident-2026-10-05-debat-blois-bourges",
+            "attal-2026-12-24-retraites-systeme"
           ],
           "history": [
             {
@@ -12278,6 +12360,121 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-21-recit-ukraine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-lecture-des-maternelle",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Apprentissage de la lecture dès la maternelle",
+          "detail": "Proposition présentée dans la publication officielle du 24 décembre sur le débat scolaire du 5 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "attal-2026-12-24-robin-reda-ecole"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-24-robin-reda-ecole"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-orientation-obligatoire-college",
+          "themeKey": "edu",
+          "subthemeKey": "edu-examens",
+          "title": "Temps d’orientation obligatoire dès le collège",
+          "detail": "Propose de créer ce temps d’orientation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "attal-2026-12-24-robin-reda-ecole"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-24-robin-reda-ecole"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-classes-ime-itep-ecoles-ordinaires",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Classes d’IME et d’ITEP dans les écoles ordinaires",
+          "detail": "Propose leur ouverture pour les élèves en situation de handicap.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "attal-2026-12-24-robin-reda-ecole"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-24-robin-reda-ecole"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-consommation-electricite-2028",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Hausse de 10 % de la consommation électrique d’ici 2028",
+          "detail": "Propose de remplacer des usages du pétrole et du gaz par l’électricité.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-23",
+          "lastChanged": "2026-12-23",
+          "sourceIds": [
+            "attal-2026-12-23-electrifier-france"
+          ],
+          "history": [
+            {
+              "date": "2026-12-23",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-23-electrifier-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-geoenergie-capacites-cinq-2035",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Capacités de géoénergie multipliées par cinq d’ici 2035",
+          "detail": "Prévoit des aides doublées dès 2027 et une réponse aux projets en moins de 90 jours.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-23",
+          "lastChanged": "2026-12-23",
+          "sourceIds": [
+            "attal-2026-12-23-electrifier-france"
+          ],
+          "history": [
+            {
+              "date": "2026-12-23",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-23-electrifier-france"
               ]
             }
           ]
@@ -41740,7 +41937,8 @@
           "firstSeen": "2026-03-23",
           "lastChanged": "2026-03-23",
           "sourceIds": [
-            "melenchon2027-2026-03-23-laec-ch1-s1-reunir-une-assemblee"
+            "melenchon2027-2026-03-23-laec-ch1-s1-reunir-une-assemblee",
+            "grandcontinent-2026-12-21-melenchon-institutions"
           ],
           "history": [
             {
@@ -44166,6 +44364,75 @@
               "type": "ajout",
               "sourceIds": [
                 "ouestfrance-2026-12-18-melenchon-eau-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-fin-depart-gouverneur-banque-france",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Demande de départ du gouverneur de la Banque de France",
+          "detail": "Prévoit, s’il est élu, de demander son départ pour des commentaires de campagne qu’il juge contraires au devoir de réserve.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "grandcontinent-2026-12-21-melenchon-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-21-melenchon-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-fin-annulation-fusion-grands-corps",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Annulation de la fusion des grands corps",
+          "detail": "Propose d’annuler l’ordonnance à l’origine de cette fusion.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "grandcontinent-2026-12-21-melenchon-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-21-melenchon-institutions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-inst-retour-hauts-fonctionnaires-prive",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Interdiction du retour dans l’État après un départ vers le privé",
+          "detail": "Propose d’interdire aux hauts fonctionnaires les allers-retours entre l’État et le secteur privé, tout en maintenant la liberté de quitter l’État.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-21",
+          "lastChanged": "2026-12-21",
+          "sourceIds": [
+            "grandcontinent-2026-12-21-melenchon-institutions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-21",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-21-melenchon-institutions"
               ]
             }
           ]
@@ -67612,10 +67879,10 @@
       "sortName": "valls",
       "party": "Appartenance partisane non vérifiée",
       "partyShort": "—",
-      "status": "pressenti",
-      "statusDate": "2026-04-28",
+      "status": "retire",
+      "statusDate": "2026-12-05",
       "statusSourceIds": [
-        "bfmtv-2026-04-28-je-verrai-ce-que-je-ferai"
+        "gentside-2026-12-05-valls-non-candidat"
       ],
       "statusHistory": [
         {
@@ -67624,6 +67891,14 @@
           "note": "N'exclut pas une candidature et déclare qu'il verra ce qu'il fera « à l'automne ».",
           "sourceIds": [
             "bfmtv-2026-04-28-je-verrai-ce-que-je-ferai"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "status": "retire",
+          "note": "Écarte une candidature sur LCI, selon Gentside publié le 5 décembre ; cette date atteste le renoncement, sans dater l’entretien original.",
+          "sourceIds": [
+            "gentside-2026-12-05-valls-non-candidat"
           ]
         }
       ],
@@ -70859,6 +71134,156 @@
       ],
       "websiteUrl": "https://pfzieba.wixsite.com/lasalsadumacron",
       "measures": []
+    },
+    {
+      "id": "damien",
+      "firstName": "Thibaut",
+      "lastName": "Damien",
+      "sortName": "damien",
+      "party": "Constitution 2027",
+      "partyShort": "Constitution 2027",
+      "status": "declare",
+      "statusDate": "2026-12-22",
+      "statusSourceIds": [
+        "mathieu-2026-12-22-alliance-citoyenne",
+        "constitution2027-nd-candidature-thibaut-damien"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-12-22",
+          "status": "declare",
+          "note": "Candidature attestée par le communiqué de l’alliance du 22 décembre et par Constitution 2027 ; la date de l’annonce initiale n’est pas établie.",
+          "sourceIds": [
+            "mathieu-2026-12-22-alliance-citoyenne",
+            "constitution2027-nd-candidature-thibaut-damien"
+          ]
+        }
+      ],
+      "bio": "Président de l’association Constitution 2027, Thibaut Damien est présenté par celle-ci comme diplômé en géographie, charpentier et professeur de français. Sa candidature porte sur un processus constituant avec des citoyens tirés au sort et un référendum.",
+      "currentRoles": [
+        "Président de l’association Constitution 2027"
+      ],
+      "websiteUrl": "https://constitution2027.fr/",
+      "programmeUrl": "https://constitution2027.fr/assemblees-constituantes/",
+      "measures": [
+        {
+          "id": "damien-inst-1800-citoyens-douze-assemblees",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Tirage au sort de 1 800 citoyens pour douze assemblées",
+          "detail": "Onze assemblées spécialisées et une assemblée de coordination travailleraient en parallèle pendant quatre mois.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "constitution2027-nd-assemblees-constituantes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "constitution2027-nd-assemblees-constituantes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "damien-inst-formation-constituants-100-heures",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Formation d’environ 100 heures des constituants",
+          "detail": "Prévoit une formation et des échanges avec des experts de différents horizons.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "constitution2027-nd-assemblees-constituantes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "constitution2027-nd-assemblees-constituantes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "damien-inst-remuneration-constituants-2500",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Rémunération des constituants de 2 500 € nets par mois",
+          "detail": "Prévoit vingt heures hebdomadaires, frais pris en charge, protection de l’emploi et garde d’enfants.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "constitution2027-nd-assemblees-constituantes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "constitution2027-nd-assemblees-constituantes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "damien-inst-constitution-referendum-approbation",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Approbation de la nouvelle Constitution par référendum",
+          "detail": "Le texte serait soumis dans son ensemble au vote des Français.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "constitution2027-nd-assemblees-constituantes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "constitution2027-nd-assemblees-constituantes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "damien-inst-demission-apres-processus",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Démission présidentielle après le processus constituant",
+          "detail": "En cas de rejet, démission dès le lendemain du vote ; en cas d’approbation, après la transition. Engagement à ne pas se représenter.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "constitution2027-nd-assemblees-constituantes",
+            "constitution2027-nd-candidature-thibaut-damien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "constitution2027-nd-assemblees-constituantes",
+                "constitution2027-nd-candidature-thibaut-damien"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "questionnaire": {
@@ -102248,9 +102673,80 @@
       "sourceIds": [
         "attal-2026-12-23-frappes-russes-ukraine"
       ]
+    },
+    {
+      "id": "evt-damien-candidature-2026-12-22",
+      "date": "2026-12-22",
+      "type": "candidature",
+      "candidateIds": [
+        "damien"
+      ],
+      "text": "Présente une candidature avec Constitution 2027, attestée par le communiqué de l’alliance citoyenne du 22 décembre ; la date de l’annonce initiale reste inconnue.",
+      "sourceIds": [
+        "mathieu-2026-12-22-alliance-citoyenne",
+        "constitution2027-nd-candidature-thibaut-damien"
+      ]
+    },
+    {
+      "id": "evt-valls-retrait-2026-12-05",
+      "date": "2026-12-05",
+      "type": "retrait",
+      "candidateIds": [
+        "valls"
+      ],
+      "text": "Écarte une candidature sur LCI, selon Gentside publié le 5 décembre ; la date de l’entretien original n’est pas établie.",
+      "sourceIds": [
+        "gentside-2026-12-05-valls-non-candidat"
+      ]
+    },
+    {
+      "id": "evt-mathieu-alliance-2026-12-22",
+      "date": "2026-12-22",
+      "type": "alliance",
+      "candidateIds": [
+        "mathieu",
+        "legendre",
+        "mlekuz",
+        "damien"
+      ],
+      "text": "Annonce à Paris une alliance avec Jean-François Legendre, Manolo Mlekuz, Thibaut Damien et le collectif La Démocratie Nouvelle pour mutualiser la recherche des parrainages et porter une constituante citoyenne ; une candidature commune doit être désignée d’ici la mi-janvier.",
+      "sourceIds": [
+        "mathieu-2026-12-22-alliance-citoyenne"
+      ]
+    },
+    {
+      "id": "evt-rousseau-ralliement-2026-12-21",
+      "date": "2026-12-21",
+      "type": "ralliement",
+      "candidateIds": [
+        "rousseau",
+        "melenchon"
+      ],
+      "text": "Soutient la candidature de Jean-Luc Mélenchon selon la présentation de son entretien du 21 décembre à Là-bas si j’y suis, recoupée avec Le Média le 23 ; la date initiale du soutien n’est pas établie.",
+      "sourceIds": [
+        "labas-2026-12-21-rousseau-soutien-melenchon",
+        "lemedia-2026-12-23-rousseau-soutien-melenchon"
+      ]
+    },
+    {
+      "id": "evt-batho-declaration-2026-12-24",
+      "date": "2026-12-24",
+      "type": "declaration",
+      "candidateIds": [
+        "batho"
+      ],
+      "text": "Présente la santé comme sa priorité dans son entretien à Sud Radio du 24 décembre, repris sur son site.",
+      "sourceIds": [
+        "batho-2026-12-24-sante-priorite"
+      ],
+      "quote": "« Ma priorité comme candidate de l’écologie à l’élection présidentielle, c’est la pleine santé »"
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-24",
+      "text": "Veille du 24 décembre depuis le journal du 23, avec recherche web en direct et ouverture des sources le jour même. Candidatures : ajout de Thibaut Damien, président de Constitution 2027, candidature attestée au 22 décembre par le communiqué commun et recoupée sur son site ; date initiale non établie, année de naissance omise. Valls passe de pressenti à retiré : renoncement explicite sur LCI rapporté par Gentside publié le 5 décembre, date d’attestation retenue faute de date vérifiée de l’entretien original ; vidéo du diffuseur inaccessible. Faits de candidature et retrait correspondants ajoutés. Campagne : alliance du 22 décembre entre Mathieu, Legendre, Mlekuz, Damien et La Démocratie Nouvelle, confirmée par le communiqué PDF téléchargé et lu, les pages officielles de Mathieu et RTL. Candidature commune à désigner d’ici la mi-janvier : aucun retrait individuel déduit. Les 250 promesses citées par RTL concernent le regroupement et ne sont attribuées à aucun candidat. Soutien de Rousseau à Mélenchon attesté par la présentation de son entretien du 21 à Là-bas si j’y suis, recoupé avec Le Média du 23 : un ralliement ajouté, sans date initiale du soutien supposée ; son statut pressenti reste inchangé faute de renoncement personnel explicite dans les textes lus. Une déclaration de Batho du 24 sur la santé ajoutée, première de la semaine ; aucun total chiffré de parrainages ni mesure précise supplémentaire dans cette publication. Mesures : 13 ajouts, Damien 5, Attal 5, Mélenchon 3. Damien : composition, formation, rémunération, approbation et démission ; programme non daté saisi au constat, sans reprise exhaustive ni échéance officielle déduite. Attal : trois compléments scolaires et deux énergétiques, publications officielles des 23 et 24 ; le débat relaté le 24 s’est tenu le 5. Mélenchon : Banque de France, grands corps et allers-retours public-privé, entretien original du 21 décembre. Ce sont des propositions du candidat, sans jugement juridique ni faute établie par la rédaction. Sources de confirmation ajoutées aux retraites et à l’énergie d’Attal, ainsi qu’à la constituante de Mélenchon ; aucun texte de mesure changé ni historique réécrit. Questionnaire : rotation de la banque et du test sur institutions, finances publiques, éducation, retraites, santé, écologie et énergie. Aucune position supplémentaire suffisamment précise : une nouvelle Constitution soumise au vote ne définit pas la procédure de toutes les révisions futures ; les classes spécialisées ne précisent pas le statut des AESH. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Markovic, Herlin, Kazib, Dupont-Aignan, Platret (France 2050), Agnelli, Mathieu, Legendre et Mlekuz. Aucun autre changement établi dans ce périmètre ; les généralités, titres de vidéos et rapports de tiers ne deviennent pas des mesures personnelles. Presse de campagne consultée pour Philippe, Glucksmann, Le Pen, Lisnard, Retailleau, Hollande, Bertrand et Breton ; aucun autre statut modifié ni alliance conclue déduite. Riner : meeting en Guadeloupe annoncé pour le 26, sans le traiter comme déjà tenu ni ajouter une seconde déclaration hebdomadaire. TF1/LCI publie un décompte global sans liste nominative et classe encore Lassalle comme potentiel : pas de modification du statut étayé hier par son entretien de campagne. Parrainages : appels de Batho, Markovic et Legendre examinés ; aucun nouveau relevé individuel daté ajouté. Le compteur non daté de trois promesses sur l’accueil de Trajectoire n’est pas daté comme une annonce du jour. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête nouvelle ajoutée. Agenda : info.gouv.fr et Service Public confirment les 11 et 25 avril déjà saisis. Vie publique ne livre toujours pas de texte exploitable à l’ouverture : aucune échéance changée sur un résultat de recherche seul ; les anciens repères restent explicitement à confirmer. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement antérieur supprimé ; historiques et journaux conservés. Les neuf sources déjà non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-23",
       "text": "Veille du 23 décembre depuis le journal du 22, avec recherche web en direct et ouverture des sources le jour même. Calendrier : communiqué de l’Élysée et article info.gouv.fr du 23 lus ; les deux tours passent aux 11 et 25 avril, les votes ultramarins concernés aux 10 et 24 avril. Quatre scrutins de l’agenda actualisés et annonce datée ajoutée ; l’annonce du 1er juillet reste conservée comme fait historique. Inscription électorale : 5 mars selon la fiche Service Public vérifiée aujourd’hui, avec dérogations jusqu’au 1er avril et règles propres à la Nouvelle-Calédonie. Le dossier info.gouv.fr juxtapose encore de nouvelles dates et des passages anciens. Les repères datés de clôture des parrainages, liste officielle, campagne officielle et dépôt des comptes sont conservés avec leur identifiant mais explicitement marqués anciens et à confirmer, sans décalage automatique : Vie publique, repérée pour le 5 mars des parrainages, ne livre pas son texte à l’ouverture ni au téléchargement, donc aucun fait ajouté sur son seul résultat de recherche ; le calendrier CNCCFP reste celui des anciens tours. Recommandation Arcom ouverte : dates publiées des 4 janvier et 16 mars conservées dans l’attente d’un éventuel texte révisé. Décret de convocation encore à publier, ouverture de la collecte annoncée pour le lendemain, sans jour précis saisi. Candidatures : rattrapage Lassalle, passage de pressenti à déclaré au 14 décembre, date de l’entretien ICI Béarn Bigorre désormais téléchargé et lu directement, recoupé avec La Dépêche ; cette date atteste sa campagne et ne prétend pas dater sa première annonce. Fait de candidature correspondant ajouté ; besoins financiers et parrainages restant à réunir explicités. Parrainages annoncés : Lassalle 160 environ au 14 décembre ; Becht entre 200 et 250 au 22, selon Le Parisien du 23 citant son entretien franceinfo. Le champ numérique de Becht retient 200, borne basse explicitement annoncée, sans moyenne ni estimation à 225 ; la fourchette complète reste dans la déclaration de campagne et dans ce journal. Deux relevés annoncés ajoutés, aucun décompte officiel ni franchissement des 500 déduit. Accueil du Conseil constitutionnel téléchargé et lu : aucun nouveau décompte repéré sur cette seule page, sans contrôle exhaustif des publications. Mesures : 7 ajouts, Borne 4, Batho 2, Glucksmann 1. Borne : rattrapage des propositions de son livre rapportées par Le Parisien le 6 mai, retraite par points, ministère de l’Immigration et de l’Intégration, mandat unique de sept ans et rétablissement partiel du cumul ; aucune modalité absente du passage accessible inventée, pas de statut déclaré déduit. Batho : opposition à la résiliation des contrats photovoltaïques S06/S10 et à la fin de l’exonération d’accise en autoconsommation collective, communiqué signé du 17 décembre ; sa demande de censure n’est pas une décision du Conseil constitutionnel. Glucksmann : services publics dans les quartiers à partir de son déplacement à Marseille le 22 relaté par Le Monde ; police de proximité précisée dans la mesure de présence policière existante avec historique du jour. Son plan de janvier reste futur, aucune position sur le cannabis déduite de celle de Kessaci, et le soutien de ce dernier, non candidat recensé, ne devient pas un retrait de candidat. Lisnard : dénomination crédit scolarité et financement équivalent public/privé vérifiés sur les deux pages officielles ; mesure existante précisée avec historique, identifiant conservé. La date du changement du texte officiel n’est pas établie, aucun changement politique nouveau du jour supposé. Aucune mesure supprimée ou abandonnée. Questionnaire : 4 positions ajoutées au test, Borne 2, Batho 1, Glucksmann 1, et une dans la banque pour Borne ; notes partielles sur le caractère universel des retraites par points et sur l’ensemble des aides solaires. Note de banque de Lisnard actualisée sans changement de valeur. Rotation institutions, retraites, immigration, écologie et énergie, éducation, sécurité et logement ; aucun énoncé ni version modifié. Campagne : déclarations de Becht le 22 et Attal le 23, premières de la semaine pour chacun ; soutien à l’Ukraine confirmé dans la publication officielle d’Attal, sans nouvelle mesure dupliquée. Revue complémentaire sur pages ouvertes : Arthaud (accueil et présentation, sans transcription des vidéos), Labib (accueil et index présidentiel du NPA-R, sans attribuer automatiquement les brèves collectives à la candidate), Philippot (accueil et page de présentation du projet), Villepin (accueil, index des chroniques et sommaire du projet, sans relecture intégrale des chapitres), Asselineau, Herlin, Kazib, Retailleau et Bertrand (accueils ou index de programme). Aucun autre changement établi dans ce périmètre. Borne, Hollande, Bertrand et Bayrou : échanges rapportés le 20 par Le JDD, sans candidat commun désigné ni ralliement acquis. Repérage nominatif Valls, Rousseau et Platret : aucune modification tirée des seuls résultats ; entretien BFMTV de Valls et site Résistons inaccessibles au lecteur. Sophie Alric repérée, candidature non ajoutée sur des vidéos non ouvertes. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée, aucune nouvelle enquête vérifiée ; aucune moyenne d’agrégateur reprise. Cette passe poursuit la rotation hebdomadaire des journaux précédents et ne vaut pas lecture exhaustive de tous les programmes. Tous les candidats et les historiques publiés sont conservés. Les neuf sources désormais non référencées sont conservées : cinq préexistantes et quatre anciennes sources de calendrier devenues sans référence après actualisation. Avertissement examiné ; aucune source supprimée pour le faire disparaître."
