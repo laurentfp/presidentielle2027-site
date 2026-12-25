@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T20:05:50Z",
+  "updatedAt": "2026-12-25T20:04:33Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7430,6 +7430,27 @@
       "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
       "kind": "entretien",
       "date": "2026-12-24"
+    },
+    "attal-2026-12-25-voiture-electrique-carburants": {
+      "title": "Une voiture électrique à 10 000 € : le plan de Gabriel Attal face à la flambée des carburants",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+      "date": "2026-12-25",
+      "kind": "programme"
+    },
+    "attal-2026-12-25-formation-professionnelle": {
+      "title": "Formation professionnelle : Robin Reda porte le projet de Gabriel Attal devant le Medef",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
+      "date": "2026-12-25",
+      "kind": "programme"
+    },
+    "ladepeche-2026-12-25-direct-presidentielle": {
+      "title": "DIRECT Présidentielle 2027 : François Hollande publie une vidéo de voeux aux allures de clip de campagne",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/25/direct-presidentielle-2027-lfi-evalue-le-surcout-pour-sa-campagne-du-changement-de-dates-entre-14-et-2-millions-deuros-13719647.php",
+      "date": "2026-12-25",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -8628,7 +8649,8 @@
           "lastChanged": "2026-10-11",
           "sourceIds": [
             "attalpresident-2026-10-11-mesures-jeunesse-avenir",
-            "attal-2026-12-23-electrifier-france"
+            "attal-2026-12-23-electrifier-france",
+            "attal-2026-12-25-voiture-electrique-carburants"
           ],
           "history": [
             {
@@ -8928,7 +8950,8 @@
           "firstSeen": "2026-10-11",
           "lastChanged": "2026-10-11",
           "sourceIds": [
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-12-25-formation-professionnelle"
           ],
           "history": [
             {
@@ -10325,7 +10348,8 @@
             "attalpresident-2026-10-10-meeting-lyon-pacte-jeunesse",
             "attalpresident-2026-10-11-mesures-jeunesse-avenir",
             "lemonde-2026-12-04-debat-ia",
-            "attal-2026-12-10-ia-salaires"
+            "attal-2026-12-10-ia-salaires",
+            "attal-2026-12-25-formation-professionnelle"
           ],
           "history": [
             {
@@ -12398,7 +12422,8 @@
           "firstSeen": "2026-12-24",
           "lastChanged": "2026-12-24",
           "sourceIds": [
-            "attal-2026-12-24-robin-reda-ecole"
+            "attal-2026-12-24-robin-reda-ecole",
+            "attal-2026-12-25-formation-professionnelle"
           ],
           "history": [
             {
@@ -12475,6 +12500,75 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-23-electrifier-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-boitier-e85-moitie-cout",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Prise en charge de la moitié du coût d’un boîtier E85",
+          "detail": "Propose un financement par l’État pour la conversion au superéthanol.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "attal-2026-12-25-voiture-electrique-carburants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-25-voiture-electrique-carburants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-leasing-social-electrique-occasion",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Ouverture du leasing social aux voitures électriques d’occasion",
+          "detail": "Propose cette extension aux véhicules d’occasion.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "attal-2026-12-25-voiture-electrique-carburants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-25-voiture-electrique-carburants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-reconversion-50000-actifs-peu-diplomes",
+          "themeKey": "edu",
+          "subthemeKey": "edu-pro",
+          "title": "Reconversion de 50 000 actifs peu diplômés par an",
+          "detail": "Propose un accompagnement et un financement pour apprendre un nouveau métier, à tout âge.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "attal-2026-12-25-formation-professionnelle"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-25-formation-professionnelle"
               ]
             }
           ]
@@ -19798,6 +19892,144 @@
           "history": [
             {
               "date": "2026-12-22",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-inst-un-depute-par-departement",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Réduction de l’Assemblée à un député par département",
+          "detail": "Propose de redéfinir les circonscriptions à cette échelle.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-inst-un-senateur-par-departement",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Réduction du Sénat à un sénateur par département",
+          "detail": "Prévoit de ne pas remplacer les sortants jusqu’à cet objectif.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-inst-presidence-sans-remuneration",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Exercice de la présidence sans rémunération",
+          "detail": "Propose de renoncer à sa rémunération présidentielle.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-inst-gouvernement-societe-civile",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Gouvernement composé de personnes issues de la société civile",
+          "detail": "Exclut les personnalités politiques de sa composition.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-fin-plafond-remuneration-hauts-fonctionnaires",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Plafonnement de la rémunération des hauts fonctionnaires",
+          "detail": "Fixe un maximum de 10 000 €, sans périodicité précisée.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "collovati-programme-constat-2026-12-12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collovati-fin-reduction-nombre-agences",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Réduction du nombre d’agences et d’opérateurs de l’État",
+          "detail": "Propose d’en diminuer fortement le nombre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "collovati-programme-constat-2026-12-12"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
               "type": "ajout",
               "sourceIds": [
                 "collovati-programme-constat-2026-12-12"
@@ -73050,6 +73282,16 @@
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
             ]
+          },
+          "collovati": {
+            "value": 2,
+            "note": "Propose de réduire fortement le nombre d’agences et d’opérateurs.",
+            "measureIds": [
+              "collovati-fin-reduction-nombre-agences"
+            ],
+            "sourceIds": [
+              "collovati-programme-constat-2026-12-12"
+            ]
           }
         },
         "core": false
@@ -84527,6 +84769,16 @@
             ],
             "sourceIds": [
               "attal-2026-08-02-parlement"
+            ]
+          },
+          "collovati": {
+            "value": 2,
+            "note": "Propose un député par département.",
+            "measureIds": [
+              "collovati-inst-un-depute-par-departement"
+            ],
+            "sourceIds": [
+              "collovati-programme-constat-2026-12-12"
             ]
           }
         }
@@ -102740,9 +102992,26 @@
         "batho-2026-12-24-sante-priorite"
       ],
       "quote": "« Ma priorité comme candidate de l’écologie à l’élection présidentielle, c’est la pleine santé »"
+    },
+    {
+      "id": "evt-melenchon-ralliement-2026-12-23",
+      "date": "2026-12-23",
+      "type": "ralliement",
+      "candidateIds": [
+        "melenchon",
+        "glucksmann"
+      ],
+      "text": "Reçoit le soutien de onze cadres marseillais du parti Gauche républicaine et socialiste (GRS), qui annoncent quitter la campagne de Raphaël Glucksmann dans un communiqué du 23 décembre rapporté par La Dépêche du Midi le 25. Ce soutien local ne constitue pas une décision nationale de la GRS.",
+      "sourceIds": [
+        "ladepeche-2026-12-25-direct-presidentielle"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-25",
+      "text": "Veille du 25 décembre depuis le journal du 24, avec recherche web en direct et ouverture des sources le jour même. Mesures : 9 ajouts, Attal 3 et Collovati 6. Attal : deux aides à la mobilité et une reconversion annuelle chiffrée ; publications officielles du 25, dont le compte rendu du débat du Medef tenu le 8 décembre, sans dater ce débat du jour. Quatre mesures existantes reçoivent une source de confirmation, sans modification de texte ni doublon. Collovati : compléments ciblés du programme non daté, saisis au constat documentaire ; Parlement, rémunérations, gouvernement et agences. Aucune périodicité salariale ni validation juridique déduite. Aucune mesure modifiée, supprimée ou abandonnée. Questionnaire : une position du test et une de la banque ajoutées pour Collovati. Rotation institutions, finances publiques, éducation et formation professionnelle, numérique et écologie/transports ; les formations proposées ne justifient pas de position sur les frais universitaires, et réduire le Sénat ne signifie pas le supprimer. Aucun énoncé ni version modifié. Campagne : un soutien local à Mélenchon, en provenance de cadres marseillais de la GRS, enregistré au 23 décembre ; ni Maurel ni Glucksmann ne changent de statut. La vidéo de vœux de Hollande ne constitue pas une déclaration de candidature. Les hypothèses de désistement rapportées par la presse ne sont pas des retraits acquis. Aucune déclaration hebdomadaire supplémentaire ajoutée. Revue complémentaire sur pages ouvertes : Billetdoux (déclaration et témoignages), Saforcada (trois chapitres du programme), Revillon d’Apreval (accueil et présentation du manifeste), Agnelli (sommaire du programme), Dupont-Aignan, Polony, Riner et Villepin (accueils ou index). Aucun autre changement établi dans ce périmètre ; les titres de vidéos et les orientations générales ne sont pas transformés en mesures précises. Durif et Lalanne : articles du Parisien et de Saint-Nazaire News ouverts ; aucune alliance formalisée, date de réunion tenue ou modalité législative précise déduite. Zieba : blog téléchargé et lu directement après échec du lecteur web, sans transcription du programme PDF ni nouvelle mesure établie. Repérage nominatif Bonnal et Legendre : aucun ajout sur des résultats de recherche seuls. La Dépêche couvre aussi Attal, Glucksmann, Le Pen, Lisnard, Roussel, Zemmour, Retailleau, Hollande et Riner ; les vœux et les faits privés ne deviennent pas des propositions. Parrainages : aucun nouveau relevé individuel daté ajouté dans cette rotation ; les 550 000 soutiens citoyens évoqués pour Mélenchon ne sont pas des signatures d’élus. Ni formulaire ni témoignage ne vaut promesse chiffrée. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête nouvelle ajoutée ni moyenne d’agrégateur reprise. Agenda : Service Public et info.gouv.fr ouverts ; les 11 et 25 avril restent annoncés, décret encore à publier, dossier gouvernemental partiellement fondé sur les anciennes dates. Vie publique reste inaccessible à la lecture et au téléchargement ; aucun changement sur ses seuls résultats de recherche. Aucune échéance modifiée ni recalculée automatiquement. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement antérieur supprimé ; historiques et journaux conservés. Les neuf sources déjà non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-24",
       "text": "Veille du 24 décembre depuis le journal du 23, avec recherche web en direct et ouverture des sources le jour même. Candidatures : ajout de Thibaut Damien, président de Constitution 2027, candidature attestée au 22 décembre par le communiqué commun et recoupée sur son site ; date initiale non établie, année de naissance omise. Valls passe de pressenti à retiré : renoncement explicite sur LCI rapporté par Gentside publié le 5 décembre, date d’attestation retenue faute de date vérifiée de l’entretien original ; vidéo du diffuseur inaccessible. Faits de candidature et retrait correspondants ajoutés. Campagne : alliance du 22 décembre entre Mathieu, Legendre, Mlekuz, Damien et La Démocratie Nouvelle, confirmée par le communiqué PDF téléchargé et lu, les pages officielles de Mathieu et RTL. Candidature commune à désigner d’ici la mi-janvier : aucun retrait individuel déduit. Les 250 promesses citées par RTL concernent le regroupement et ne sont attribuées à aucun candidat. Soutien de Rousseau à Mélenchon attesté par la présentation de son entretien du 21 à Là-bas si j’y suis, recoupé avec Le Média du 23 : un ralliement ajouté, sans date initiale du soutien supposée ; son statut pressenti reste inchangé faute de renoncement personnel explicite dans les textes lus. Une déclaration de Batho du 24 sur la santé ajoutée, première de la semaine ; aucun total chiffré de parrainages ni mesure précise supplémentaire dans cette publication. Mesures : 13 ajouts, Damien 5, Attal 5, Mélenchon 3. Damien : composition, formation, rémunération, approbation et démission ; programme non daté saisi au constat, sans reprise exhaustive ni échéance officielle déduite. Attal : trois compléments scolaires et deux énergétiques, publications officielles des 23 et 24 ; le débat relaté le 24 s’est tenu le 5. Mélenchon : Banque de France, grands corps et allers-retours public-privé, entretien original du 21 décembre. Ce sont des propositions du candidat, sans jugement juridique ni faute établie par la rédaction. Sources de confirmation ajoutées aux retraites et à l’énergie d’Attal, ainsi qu’à la constituante de Mélenchon ; aucun texte de mesure changé ni historique réécrit. Questionnaire : rotation de la banque et du test sur institutions, finances publiques, éducation, retraites, santé, écologie et énergie. Aucune position supplémentaire suffisamment précise : une nouvelle Constitution soumise au vote ne définit pas la procédure de toutes les révisions futures ; les classes spécialisées ne précisent pas le statut des AESH. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Markovic, Herlin, Kazib, Dupont-Aignan, Platret (France 2050), Agnelli, Mathieu, Legendre et Mlekuz. Aucun autre changement établi dans ce périmètre ; les généralités, titres de vidéos et rapports de tiers ne deviennent pas des mesures personnelles. Presse de campagne consultée pour Philippe, Glucksmann, Le Pen, Lisnard, Retailleau, Hollande, Bertrand et Breton ; aucun autre statut modifié ni alliance conclue déduite. Riner : meeting en Guadeloupe annoncé pour le 26, sans le traiter comme déjà tenu ni ajouter une seconde déclaration hebdomadaire. TF1/LCI publie un décompte global sans liste nominative et classe encore Lassalle comme potentiel : pas de modification du statut étayé hier par son entretien de campagne. Parrainages : appels de Batho, Markovic et Legendre examinés ; aucun nouveau relevé individuel daté ajouté. Le compteur non daté de trois promesses sur l’accueil de Trajectoire n’est pas daté comme une annonce du jour. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête nouvelle ajoutée. Agenda : info.gouv.fr et Service Public confirment les 11 et 25 avril déjà saisis. Vie publique ne livre toujours pas de texte exploitable à l’ouverture : aucune échéance changée sur un résultat de recherche seul ; les anciens repères restent explicitement à confirmer. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement antérieur supprimé ; historiques et journaux conservés. Les neuf sources déjà non référencées sont conservées ; avertissement examiné."
