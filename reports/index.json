@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-26",
   "reports": [
+    {
+      "title": "Veille hebdomadaire — 20 au 26 décembre 2026",
+      "path": "./reports/veille%20presidentielle%202027%202026-12-26.pdf",
+      "markdownPath": "./reports/veille%20presidentielle%202027%202026-12-26.md",
+      "date": "26 décembre 2026",
+      "editionDate": "2026-12-26",
+      "publicationDate": "2026-12-26",
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "cutoff": "2026-12-26T18:18:00+01:00",
+      "comparisonDate": "2026-12-19",
+      "comparisonPublicationDate": "2026-12-19",
+      "baseUpdatedAt": "2026-12-25T20:04:33Z",
+      "sourceCount": 74,
+      "summary": "Nouvelles dates électorales annoncées et consignes de gestion budgétaire ; précisions institutionnelles de Mélenchon, renforts de Glucksmann et alliance citoyenne. Publications d’Attal distinguées des annonces initiales ; 14 axes France 2040 et hypothèses de mise en œuvre."
+    },
     {
       "title": "Veille hebdomadaire — 13 au 19 décembre 2026",
       "path": "./reports/veille%20presidentielle%202027%202026-12-19.pdf",
@@ -77,12 +93,20 @@
   "matrix": [
     {
       "theme": "Démographie",
-      "actor": "Insee ; Polony",
-      "analysis": "Inchangé — Insee ; Polony. Pas de nouvelle cible démographique datée de la semaine établie.",
-      "implication": "Projection 2023–2070 conditionnelle. Garde d’enfants : document antérieur ; natalité et accès au service ne sont pas équivalents.",
+      "actor": "Insee ; Attal",
+      "analysis": "Inchangé — Insee ; Attal. Pas de nouvelle cible démographique vérifiée. Abondement naissance réexpliqué, sans effet natalité démontré.",
+      "implication": "Fait établi : document de campagne. Inférence : distinguer redistribution et natalité. Projection Insee conditionnelle ; hypothèses détaillées dans la synthèse.",
       "decision": "Inchangé",
-      "editionDate": "2026-12-19",
+      "editionDate": "2026-12-26",
       "sources": [
+        {
+          "id": "C17",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "26 décembre 2026",
+          "title": "Retraite par capitalisation : explications du projet",
+          "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
+          "note": ""
+        },
         {
           "id": "T1",
           "publisher": "Insee",
@@ -90,48 +114,24 @@
           "title": "Projections de population à l’horizon 2070 — Une population de plus en plus âgée dans toutes les régions",
           "url": "https://www.insee.fr/fr/statistiques/9148164",
           "note": "Projection Omphale, base territoriale 2023, France à 2070. Central : migration +150 000/an dès 2026, fécondité 1,45 dès 2028, espérance de vie 89,5 ans femmes / 86,7 hommes en 2070 ; variantes haute/basse."
-        },
-        {
-          "id": "C26",
-          "publisher": "Campagne Natacha Polony",
-          "date": "décembre 2026, version 1.0 ; fichier créé le 11",
-          "title": "15 mesures pour changer la France, 20 pages",
-          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
-          "note": "Complément documentaire : la date publique ne permet pas d’établir une publication nouvelle entre le 13 et le 19."
         }
       ]
     },
     {
       "theme": "IA et emploi",
-      "actor": "Lisnard ; Attal ; Roussel",
-      "analysis": "Suivi renforcé — Lisnard ; Attal ; Roussel. IA administrative et formation réaffirmées ; contraintes du numérique explicitées.",
-      "implication": "Déclarations et scénario. Tester tâches supprimées, compétences, emplois accessibles, qualité des services et besoins énergétiques.",
+      "actor": "Attal",
+      "analysis": "Suivi renforcé — Attal. Complément documentaire : formation et reconversion ; débat du 8, compte rendu du 25.",
+      "implication": "Fait établi : objectifs de formation. Inférence : emplois accessibles en 2040 seulement si compétences et débouchés concordent ; coûts et certification manquent.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-19",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C3",
-          "publisher": "Reuters / Boursorama",
-          "date": "13 décembre 2026",
-          "title": "En meeting à Lyon, Lisnard entend libérer la « France réelle »",
-          "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-8c0b7609108fa838978a4091f8f27ce1",
-          "note": ""
-        },
-        {
-          "id": "C17",
+          "id": "C5",
           "publisher": "Campagne Gabriel Attal",
-          "date": "18 décembre 2026",
-          "title": "Le projet de Gabriel Attal pour l’École",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-projet-ecole",
-          "note": "Renvoie notamment au livret du 2 décembre ; date de publication de la synthèse distincte de celle des propositions."
-        },
-        {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
+          "date": "25 décembre 2026",
+          "title": "Formation professionnelle : Robin Reda devant le Medef",
+          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
+          "note": ""
         },
         {
           "id": "T2",
@@ -145,135 +145,103 @@
     },
     {
       "theme": "Productivité",
-      "actor": "Lisnard ; Attal",
-      "analysis": "Suivi renforcé — Lisnard ; Attal. CSG et simplification mises en avant ; pas de gain mesuré établi.",
-      "implication": "Annonce ≠ productivité observée. Tester prix constants, investissement additionnel et partage salarial ; Eurostat n’isole pas l’IA.",
+      "actor": "Attal ; Eurostat",
+      "analysis": "Suivi renforcé — Attal ; Eurostat. Pas de gain réalisé prouvé ; les objectifs IA restent distincts des observations macroéconomiques.",
+      "implication": "Fait établi : données réelles de productivité, pas causalité IA. Scénario : gains possibles si investissement, organisation et partage salarial suivent.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-19",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C3",
-          "publisher": "Reuters / Boursorama",
-          "date": "13 décembre 2026",
-          "title": "En meeting à Lyon, Lisnard entend libérer la « France réelle »",
-          "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-8c0b7609108fa838978a4091f8f27ce1",
-          "note": ""
-        },
-        {
-          "id": "C20",
+          "id": "C5",
           "publisher": "Campagne Gabriel Attal",
-          "date": "18 décembre 2026 ; intervention du 16",
-          "title": "Au Medef Hauts-de-France, Violette Spillebout présente le projet Attal",
-          "url": "https://attalpresident.fr/actualites/violette-spillebout-medef-hauts-de-france-entreprises",
+          "date": "25 décembre 2026",
+          "title": "Formation professionnelle : Robin Reda devant le Medef",
+          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
           "note": ""
         },
         {
           "id": "T18",
           "publisher": "Eurostat",
-          "date": "7 septembre 2026",
-          "title": "EU labour productivity increased in Q2 2026",
-          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260907-2",
-          "note": "Observation UE, deuxième trimestre 2026 sur un an, PIB réel par heure ou par personne ; pas effet causal de l’IA."
+          "date": "8 décembre 2026",
+          "title": "EU labour productivity growth increased in Q3 2026",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-3",
+          "note": "Observation UE, troisième trimestre 2026 sur un an, PIB réel par personne et par heure ; pas de causalité IA ni d’extrapolation à 2040."
         }
       ]
     },
     {
       "theme": "Industrie",
-      "actor": "Roussel ; Glucksmann ; Lisnard ; Riner",
-      "analysis": "Ajout / modification — Roussel ; Glucksmann ; Lisnard ; Riner. Plan climat actualisé ; conditionnalité à Florange ; priorité industrielle réaffirmée par Riner.",
-      "implication": "Propositions. Emplois possibles en 2040 si commandes, formation et débouchés suivent ; effets nets non chiffrés indépendamment.",
-      "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "actor": "Attal ; RTE",
+      "analysis": "Suivi renforcé — Attal ; RTE. Électrification et véhicule accessible précisés dans des récapitulatifs.",
+      "implication": "Fait établi : propositions. Inférence : tester capacités, chaînes européennes et réseaux ; aucun emploi net 2040 ni prix industriel garanti.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C5",
-          "publisher": "Campagne Fabien Roussel",
-          "date": "comptes rendus des 13–15 décembre 2026 ; page non datée",
-          "title": "Les actualités de la campagne",
-          "url": "https://www.fabienroussel2027.fr/posts",
-          "note": "Les dates des interventions sont indiquées dans les comptes rendus ; consultation le 19 décembre."
-        },
-        {
-          "id": "C24",
-          "publisher": "Ouest-France, direct",
-          "date": "17 décembre 2026, entrée 16 h 59",
-          "title": "Glucksmann à Florange : engagements sur l’emploi et l’investissement",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
-          "note": ""
-        },
-        {
           "id": "C3",
-          "publisher": "Reuters / Boursorama",
-          "date": "13 décembre 2026",
-          "title": "En meeting à Lyon, Lisnard entend libérer la « France réelle »",
-          "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-8c0b7609108fa838978a4091f8f27ce1",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "23 décembre 2026",
+          "title": "Électrifier la France : le plan Messmer II",
+          "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
           "note": ""
         },
         {
-          "id": "C28",
-          "publisher": "Sud Radio",
-          "date": "16 décembre 2026, 16 h 30",
-          "title": "Teddy Riner à la relance après avoir travaillé ses lignes de programme",
-          "url": "https://www.sudradio.fr/politique/presidentielle-2027-teddy-riner-a-la-relance-apres-avoir-travaille-ses-lignes-de-programme",
+          "id": "C4",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "25 décembre 2026",
+          "title": "Une voiture électrique à 10 000 €",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
           "note": ""
         },
         {
-          "id": "T2",
-          "publisher": "Dares et France Stratégie",
-          "date": "10 mars 2022",
-          "title": "Les Métiers en 2030 — rapport national",
-          "url": "https://www.strategie-plan.gouv.fr/publications/metiers-2030",
-          "note": "Prospective France, base 2019, horizon 2030, référence / bas carbone ; antérieure à l’IA générative. Pas d’extrapolation à 2040."
+          "id": "T20",
+          "publisher": "RTE",
+          "date": "2 décembre 2026",
+          "title": "Actualisation des Futurs énergétiques 2050 — point d’étape",
+          "url": "https://www.rte-france.com/actualites/2026-12-02-actualisation-futurs-energetique-2050",
+          "note": "Scénarios français 2050–2060 ; électrification, biomasse et puits de carbone conditionnent la demande. L’analyse économique et environnementale est annoncée pour le premier trimestre 2027."
         }
       ]
     },
     {
       "theme": "Finances publiques",
-      "actor": "Gouvernement ; Attal ; Roussel",
-      "analysis": "Ajout / modification — Gouvernement ; Attal ; Roussel. Budgets adoptés au Parlement ; économies et circuits financiers en débat.",
-      "implication": "Adoption ≠ exécution. Tester coûts annuels, dette brute, compensation sociale et droit européen ; le HCFP ne valide aucun programme.",
+      "actor": "Direction du Budget ; candidats suivis",
+      "analysis": "Ajout / modification — Direction du Budget ; candidats suivis. Consignes de réserve et de report ; nouveau repère documentaire HCFP antérieur à la période.",
+      "implication": "Fait établi : publication et comptes rendus. Inférence : réserve temporaire ≠ économie durable ; tester coûts de transition et exécution. HCFP ne valide aucun programme.",
       "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "G1",
-          "publisher": "Assemblée nationale",
-          "date": "18 décembre 2026",
-          "title": "Adoption du PLFSS 2027 en lecture définitive",
-          "url": "https://www.assemblee-nationale.fr/dyn/en/actualites-accueil-hub/adoption-du-plfss-2027-apres-le-rejet-de-deux-motions-de-censure-deposees-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-en-l",
-          "note": "Lecture directe après échec du lecteur web."
+          "id": "G7",
+          "publisher": "Polradar",
+          "date": "22 décembre 2026",
+          "title": "Bercy relève la réserve de précaution du budget 2027",
+          "url": "https://polradar.fr/breves/budget-2027-reserve-precaution-bercy/",
+          "note": "Texte sous CC BY 4.0 ; recoupement du compte rendu du Monde et de la référence officielle."
         },
         {
-          "id": "G2",
-          "publisher": "LCP",
-          "date": "18 décembre 2026, 21 h 20",
-          "title": "Budgets de l’État et de la Sécu : les deux textes définitivement adoptés",
-          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+          "id": "G8",
+          "publisher": "Direction du Budget",
+          "date": "22 décembre 2026",
+          "title": "Publication de la circulaire de lancement de gestion 2027",
+          "url": "https://www.budget.gouv.fr/calendrier-budgetaire/publication-dune-circulaire-4",
           "note": ""
         },
         {
-          "id": "C19",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "19 décembre 2026",
-          "title": "Gabriel Attal dans le Financial Times : fracture entre générations",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
-          "note": "Compte rendu de campagne ; l’entretien original n’est pas utilisé comme source directement lue."
+          "id": "G4",
+          "publisher": "Direction du Budget",
+          "date": "21 décembre 2026 ; publication le 22",
+          "title": "Circulaire CPPB2620565C : gestion budgétaire 2027 et réserve de précaution",
+          "url": "https://www.budget.gouv.fr/documentation/file-download/34643",
+          "note": "Référence ouverte au lecteur web ; PDF scanné sans texte extractible. Les chiffres de gestion sont attribués aux comptes rendus G6–G7, pas à une transcription primaire."
         },
         {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
-        },
-        {
-          "id": "T3",
+          "id": "T22",
           "publisher": "Haut Conseil des finances publiques",
-          "date": "25 septembre 2026 ; publié le 1er octobre",
-          "title": "Avis n° 2026-5 relatif aux PLF et PLFSS pour 2027",
-          "url": "https://www.hcfp.fr/liste-avis/avis-ndeg2026-5-lois-de-finances-2027",
-          "note": "Hypothèses macroéconomiques et finances publiques 2026–2027 ; pas de validation d’un programme candidat."
+          "date": "17 décembre 2026",
+          "title": "Avis n° 2026-7 : prévisions révisées des lois de finances 2027",
+          "url": "https://www.hcfp.fr/sites/default/files/2026-12/Avis%20HCFP%202026-7%20-%20R%C3%A9v.%20PLF-PLFSS%202027_0.pdf",
+          "note": "Repère antérieur à la période ; hypothèses macroéconomiques 2026–2027, non validation des coûts de programmes candidats."
         },
         {
           "id": "T4",
@@ -287,34 +255,34 @@
     },
     {
       "theme": "Éducation",
-      "actor": "Attal ; Retailleau",
-      "analysis": "Ajout / modification — Attal ; Retailleau. Synthèse scolaire et fiches de protection de l’enfance précisées.",
-      "implication": "Documents de campagne. Tester personnels, locaux, inclusion et besoins territoriaux ; projections DEPP 2035 / SIES 2034 non extrapolées.",
-      "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "actor": "Attal ; Lisnard",
+      "analysis": "Suivi renforcé — Attal ; Lisnard. Comptes rendus scolaires et formation ; dénomination crédit scolarité constatée sans date de changement.",
+      "implication": "Fait établi : compléments documentaires. Scénario : autonomie en 2040 si apprentissages et insertion progressent ; recrutement, inclusion et moyens à établir.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C17",
+          "id": "C6",
           "publisher": "Campagne Gabriel Attal",
-          "date": "18 décembre 2026",
-          "title": "Le projet de Gabriel Attal pour l’École",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-projet-ecole",
-          "note": "Renvoie notamment au livret du 2 décembre ; date de publication de la synthèse distincte de celle des propositions."
-        },
-        {
-          "id": "C10",
-          "publisher": "Campagne Bruno Retailleau",
-          "date": "mise à jour le 15 décembre 2026",
-          "title": "100 % des adultes contrôlés chaque année",
-          "url": "https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee",
+          "date": "24 décembre 2026",
+          "title": "Débat sur l’école : Robin Reda porte la vision de Gabriel Attal",
+          "url": "https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique",
           "note": ""
         },
         {
-          "id": "C14",
-          "publisher": "Campagne Bruno Retailleau",
-          "date": "mise à jour le 15 décembre 2026",
-          "title": "Former les professionnels",
-          "url": "https://www.avecretailleau.fr/projet/mesure/la-fin-de-la-loi-du-silence",
+          "id": "C5",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "25 décembre 2026",
+          "title": "Formation professionnelle : Robin Reda devant le Medef",
+          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
+          "note": ""
+        },
+        {
+          "id": "C11",
+          "publisher": "Nouvelle Énergie / David Lisnard",
+          "date": "non daté ; consulté le 26 décembre 2026",
+          "title": "École : le projet de David Lisnard",
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
           "note": ""
         },
         {
@@ -337,27 +305,19 @@
     },
     {
       "theme": "Énergie",
-      "actor": "Roussel ; RTE",
-      "analysis": "Ajout / modification — Roussel ; RTE. Empreinte2050 actualisé ; doublement électrique visé en 2050.",
-      "implication": "Scénario politique. Échéancier à 2040 non garanti : réseaux, sobriété, sûreté et coûts à confronter aux scénarios RTE et ADEME.",
-      "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "actor": "Attal",
+      "analysis": "Suivi renforcé — Attal. Objectifs réexpliqués ; aucune nouvelle capacité mise en service établie.",
+      "implication": "Fait établi : campagne. Inférence : séquencer usages, production, prix et réseaux. Scénarios RTE/ADEME et bilans SDES ne sont pas des positions candidates.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C5",
-          "publisher": "Campagne Fabien Roussel",
-          "date": "comptes rendus des 13–15 décembre 2026 ; page non datée",
-          "title": "Les actualités de la campagne",
-          "url": "https://www.fabienroussel2027.fr/posts",
-          "note": "Les dates des interventions sont indiquées dans les comptes rendus ; consultation le 19 décembre."
-        },
-        {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
+          "id": "C3",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "23 décembre 2026",
+          "title": "Électrifier la France : le plan Messmer II",
+          "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+          "note": ""
         },
         {
           "id": "T20",
@@ -373,7 +333,7 @@
           "date": "mars 2024",
           "title": "Transition(s) 2050 — synthèse, édition actualisée",
           "url": "https://www.ademe.fr/les-futurs-en-transition/les-scenarios",
-          "note": "Quatre scénarios de neutralité carbone, France métropolitaine, horizon 2050 ; choix contrastés de sobriété et de technologies."
+          "note": "Scénarios, France métropolitaine, horizon 2050 ; travaux 2019–2021 actualisés en 2024 ; hypothèse climatique commune +2,1 °C en 2100. Aucune prévision unique et aucune validation de programme."
         },
         {
           "id": "T10",
@@ -387,40 +347,24 @@
     },
     {
       "theme": "Eau",
-      "actor": "Mélenchon ; Le Pen ; Roussel",
-      "analysis": "Ajout / modification — Mélenchon ; Le Pen ; Roussel. Plan Guadeloupe ; promesse mahoraise ; volet adaptation PCF.",
-      "implication": "Annonces. Tester ressources, réseaux, maîtrise d’ouvrage et exploitation ; Sispea 2024 ≠ projection Explore2, limitée à l’Hexagone.",
-      "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "actor": "Engagements ultramarins suivis ; OFB / SIE ; BRGM",
+      "analysis": "Inchangé — Engagements ultramarins suivis ; OFB / SIE ; BRGM. Pas de changement significatif vérifié des engagements analysés le 19.",
+      "implication": "Fait établi : repères conservés. Scénario : résilience en 2040 si ouvrages et entretien suivent. Sispea observe des services ; Explore2 exige une lecture territorialisée.",
+      "decision": "Inchangé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C7",
-          "publisher": "Ouest-France",
-          "date": "18 décembre 2026 ; annonce du 17",
-          "title": "LFI veut investir 2,3 milliards d’euros contre la crise de l’eau en Guadeloupe",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6",
+          "id": "B1",
+          "publisher": "PresiTracker2027",
+          "date": "19 décembre 2026",
+          "title": "Veille du 13 au 19 décembre 2026",
+          "url": "https://laurentfp.github.io/presidentielle2027-site/reports/veille%20presidentielle%202027%202026-12-19.pdf",
           "note": ""
-        },
-        {
-          "id": "C8",
-          "publisher": "Marine Le Pen, campagne",
-          "date": "13 décembre 2026",
-          "title": "Discours à Bouéni, Mayotte",
-          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
-          "note": ""
-        },
-        {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
         },
         {
           "id": "T12",
           "publisher": "OFB / Système d’information sur l’eau",
-          "date": "rapport 2026 ; données 2024 ; consulté le 19 décembre",
+          "date": "rapport 2026 ; observations 2024 ; consulté le 26 décembre 2026",
           "title": "Observatoire des services publics d’eau et d’assainissement — panorama des services",
           "url": "https://ofb.gouv.fr/doc/observatoire-des-services-publics-eau-et-assainissement-panorama-des-services-et-de-leur",
           "note": "Observations Sispea 2024, France : échantillon de services déclarants, couverture variable selon la compétence. Aucun débit futur déduit de ces données."
@@ -437,35 +381,27 @@
     },
     {
       "theme": "Alimentation",
-      "actor": "Roussel ; Le Pen ; gouvernement",
-      "analysis": "Suivi renforcé — Roussel ; Le Pen ; gouvernement. Agroécologie, pêche mahoraise et fiscalité du sucre à suivre.",
-      "implication": "Propositions et texte adopté. Tester production locale, intrants, prix et risques ; Agreste et FranceAgriMer ne valident pas ces choix.",
-      "decision": "Suivi renforcé",
-      "editionDate": "2026-12-19",
+      "actor": "Batho ; Attal ; Agreste ; FranceAgriMer",
+      "analysis": "Inchangé — Batho ; Attal ; Agreste ; FranceAgriMer. Priorité environnementale réaffirmée ; pas de nouvelle trajectoire agricole vérifiée.",
+      "implication": "Fait établi : déclarations. Inférence : tester concurrence d’usages des sols, notamment avec les carburants ; ne pas déduire la causalité des prix d’un propos candidat.",
+      "decision": "Inchangé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
-        },
-        {
-          "id": "C8",
-          "publisher": "Marine Le Pen, campagne",
-          "date": "13 décembre 2026",
-          "title": "Discours à Bouéni, Mayotte",
-          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+          "id": "C13",
+          "publisher": "Delphine Batho",
+          "date": "24 décembre 2026",
+          "title": "La santé c’est la priorité absolue",
+          "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
           "note": ""
         },
         {
-          "id": "G3",
-          "publisher": "LCP",
-          "date": "17 décembre 2026 ; actualisé à 10 h 36",
-          "title": "Budget 2027 : impôts, retraites, santé… Ce qui va changer",
-          "url": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923",
-          "note": "Description de la copie avant les derniers rejets de censure ; ne prouve pas la promulgation."
+          "id": "C4",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "25 décembre 2026",
+          "title": "Une voiture électrique à 10 000 €",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+          "note": ""
         },
         {
           "id": "T14",
@@ -487,27 +423,19 @@
     },
     {
       "theme": "Adaptation climatique",
-      "actor": "Roussel ; Attal",
-      "analysis": "Ajout / modification — Roussel ; Attal. Nouveau volet PCF ; adaptation scolaire réaffirmée par Attal.",
-      "implication": "Programme / synthèse. Tester chaleur, inondation, littoral, eau, incendies et argiles, coûts d’entretien et exposition réelle en 2040.",
-      "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "actor": "Batho ; HCC",
+      "analysis": "Inchangé — Batho ; HCC. Pas de dispositif nouveau suffisamment documenté retenu ; priorité réaffirmée.",
+      "implication": "Fait établi : orientation de campagne et diagnostic HCC. Scénario : bénéfices 2040 conditionnés à des plans locaux et budgets ; aucune baisse de risque quantifiée.",
+      "decision": "Inchangé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
-        },
-        {
-          "id": "C17",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "18 décembre 2026",
-          "title": "Le projet de Gabriel Attal pour l’École",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-projet-ecole",
-          "note": "Renvoie notamment au livret du 2 décembre ; date de publication de la synthèse distincte de celle des propositions."
+          "id": "C13",
+          "publisher": "Delphine Batho",
+          "date": "24 décembre 2026",
+          "title": "La santé c’est la priorité absolue",
+          "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
+          "note": ""
         },
         {
           "id": "T11",
@@ -529,51 +457,35 @@
     },
     {
       "theme": "Politique de santé",
-      "actor": "Retailleau ; Le Pen ; gouvernement",
-      "analysis": "Ajout / modification — Retailleau ; Le Pen ; gouvernement. Parcours des enfants victimes ; hôpital pédiatrique ; fiscalité des indemnités.",
-      "implication": "Annonces et adoption parlementaire. Tester temps soignant, accès, reste à charge et compétences ; effectif médical ≠ disponibilité.",
+      "actor": "Attal ; Batho ; DREES",
+      "analysis": "Ajout / modification — Attal ; Batho ; DREES. Couverture élargie : hôpital, prévention et accès aux soins ; annonces initiales parfois antérieures.",
+      "implication": "Fait établi : propositions attribuées. Inférence : tester consultations nettes, effectifs disponibles, implantation et financement ; nombres de médecins ≠ temps médical.",
       "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "editionDate": "2026-12-26",
       "sources": [
         {
+          "id": "C1",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "20 décembre 2026",
+          "title": "Lettre aux médecins et aux soignants, par Jean-François Rousset",
+          "url": "https://attalpresident.fr/actualites/jean-francois-rousset-lettre-medecins-soignants",
+          "note": ""
+        },
+        {
+          "id": "C2",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "22 décembre 2026",
+          "title": "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
+          "url": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
+          "note": ""
+        },
+        {
           "id": "C13",
-          "publisher": "Campagne Bruno Retailleau",
-          "date": "mise à jour le 15 décembre 2026",
-          "title": "Prévenir le passage à l’acte pédocriminel",
-          "url": "https://www.avecretailleau.fr/projet/mesure/prevenir-le-passage-a-l-acte-pedocriminel",
+          "publisher": "Delphine Batho",
+          "date": "24 décembre 2026",
+          "title": "La santé c’est la priorité absolue",
+          "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
           "note": ""
-        },
-        {
-          "id": "C15",
-          "publisher": "Campagne Bruno Retailleau",
-          "date": "mise à jour le 15 décembre 2026",
-          "title": "Arracher les mineurs placés à la prostitution",
-          "url": "https://www.avecretailleau.fr/projet/mesure/arracher-les-mineurs-places-a-la-prostitution",
-          "note": "Lecture directe après échec du lecteur web."
-        },
-        {
-          "id": "C16",
-          "publisher": "Campagne Bruno Retailleau",
-          "date": "mise à jour le 15 décembre 2026",
-          "title": "Une Maison des enfants par tribunal judiciaire",
-          "url": "https://www.avecretailleau.fr/projet/mesure/une-maison-des-enfants-par-tribunal-judiciaire-entendu-une",
-          "note": "Lecture directe après échec du lecteur web."
-        },
-        {
-          "id": "C9",
-          "publisher": "AFP / Boursorama",
-          "date": "13 décembre 2026, 19 h 44",
-          "title": "À Mayotte, Le Pen multiplie les promesses et met un coup de pression à Macron",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
-          "note": ""
-        },
-        {
-          "id": "G3",
-          "publisher": "LCP",
-          "date": "17 décembre 2026 ; actualisé à 10 h 36",
-          "title": "Budget 2027 : impôts, retraites, santé… Ce qui va changer",
-          "url": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923",
-          "note": "Description de la copie avant les derniers rejets de censure ; ne prouve pas la promulgation."
         },
         {
           "id": "T7",
@@ -587,26 +499,18 @@
     },
     {
       "theme": "Défense",
-      "actor": "Attal ; Le Pen",
-      "analysis": "Suivi renforcé — Attal ; Le Pen. Kyiv : soutien et financement proposés ; moyens maritimes à Mayotte.",
-      "implication": "Déclarations. Tester droit des avoirs gelés, capacités industrielles, coût et coopération ; aucun résultat stratégique 2040 prédit.",
-      "decision": "Suivi renforcé",
-      "editionDate": "2026-12-19",
+      "actor": "Attal ; SGDSN / ministère des Armées",
+      "analysis": "Inchangé — Attal ; SGDSN / ministère des Armées. Compte rendu de Kyiv consolide les engagements déjà présentés.",
+      "implication": "Fait établi : réaffirmation, pas mise en œuvre. Scénario : capacités européennes si financement, industrie et coopération suivent ; risques et coûts non chiffrés ici.",
+      "decision": "Inchangé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C18",
+          "id": "C7",
           "publisher": "Campagne Gabriel Attal",
-          "date": "19 décembre 2026 ; entretien du 18",
-          "title": "Le destin de l’Ukraine est européen : Attal sur BFMTV depuis Kyiv",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
-          "note": ""
-        },
-        {
-          "id": "C8",
-          "publisher": "Marine Le Pen, campagne",
-          "date": "13 décembre 2026",
-          "title": "Discours à Bouéni, Mayotte",
-          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+          "date": "21 décembre 2026",
+          "title": "Trois jours en Ukraine : récit du déplacement",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
           "note": ""
         },
         {
@@ -616,40 +520,48 @@
           "title": "Revue nationale stratégique 2025",
           "url": "https://www.sgdsn.gouv.fr/files/2025-08/20250713_NP_SGDSN_Actualisation_2025_RNS_FR.pdf",
           "note": "Cadre stratégique français à horizon 2030 ; ni prévision de conflit ni coût d’une proposition électorale."
+        },
+        {
+          "id": "T17",
+          "publisher": "Commission européenne / Haut représentant",
+          "date": "mars 2025 ; page de diffusion datée du 28",
+          "title": "Livre blanc pour la défense européenne — Readiness 2030",
+          "url": "https://commission.europa.eu/document/download/e6d5db69-e0ab-4bec-9dc0-3867b4373019_en?filename=White+paper+for+European+defence+%E2%80%93+Readiness+2030.pdf",
+          "note": "Orientations européennes pour 2030 ; coopération et capacités industrielles ; pas engagement d’un candidat français."
         }
       ]
     },
     {
       "theme": "Souveraineté européenne",
-      "actor": "Attal ; Le Pen ; Roussel",
-      "analysis": "Suivi renforcé — Attal ; Le Pen ; Roussel. Adhésion ukrainienne progressive ; fonds ultramarins ; financement de transition.",
-      "implication": "Intentions distinctes. Tester accords européens, calendrier, règles du crédit et de concurrence ; Readiness 2030 n’est pas un programme candidat.",
+      "actor": "Mélenchon ; Attal",
+      "analysis": "Suivi renforcé — Mélenchon ; Attal. Précisions de méthode institutionnelle et rapport au droit européen ; réaffirmation d’Attal.",
+      "implication": "Fait établi : déclarations. Inférence : examiner procédures et accords ; une intention politique ne démontre pas sa faisabilité juridique ni l’autonomie stratégique 2040.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-19",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C18",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "19 décembre 2026 ; entretien du 18",
-          "title": "Le destin de l’Ukraine est européen : Attal sur BFMTV depuis Kyiv",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
-          "note": ""
-        },
-        {
           "id": "C8",
-          "publisher": "Marine Le Pen, campagne",
-          "date": "13 décembre 2026",
-          "title": "Discours à Bouéni, Mayotte",
-          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+          "publisher": "Le Grand Continent",
+          "date": "21 décembre 2026",
+          "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
           "note": ""
         },
         {
-          "id": "C6",
-          "publisher": "PCF / revue Progressistes",
-          "date": "14 décembre 2026, présentation ; fichier créé ce jour",
-          "title": "Résumé du Plan climat Empreinte2050, 24 pages",
-          "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-          "note": "Téléchargé et lu directement. Modélisation politique, France continentale, horizon 2050 ; adaptation à +4 °C en 2100 ; études ultramarines distinctes nécessaires."
+          "id": "C19",
+          "publisher": "Le Monde",
+          "date": "24 décembre 2026",
+          "title": "Le recours contesté à l’article 11 pour passer à la VIe République",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+          "note": ""
+        },
+        {
+          "id": "C7",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "21 décembre 2026",
+          "title": "Trois jours en Ukraine : récit du déplacement",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
+          "note": ""
         },
         {
           "id": "T17",
@@ -663,35 +575,35 @@
     },
     {
       "theme": "Contrat intergénérationnel",
-      "actor": "Attal ; Lisnard ; gouvernement",
-      "analysis": "Ajout / modification — Attal ; Lisnard ; gouvernement. Pensions, capitalisation, donations et charges des actifs se confrontent.",
-      "implication": "Propositions / texte adopté. Comparer sur le cycle de vie par revenu, patrimoine et territoire ; les jeunes sans héritage peuvent avoir d’autres effets nets.",
-      "decision": "Ajout / modification",
-      "editionDate": "2026-12-19",
+      "actor": "Attal ; Direction du Budget",
+      "analysis": "Suivi renforcé — Attal ; Direction du Budget. Capitalisation réexpliquée ; investissement et coût des transitions à comparer.",
+      "implication": "Fait établi : comptes rendus, rendements de campagne hypothétiques. Scénario : gains pour les trentenaires seulement si couverture équitable, frais et risques maîtrisés.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2026-12-26",
       "sources": [
         {
-          "id": "C19",
+          "id": "C16",
           "publisher": "Campagne Gabriel Attal",
-          "date": "19 décembre 2026",
-          "title": "Gabriel Attal dans le Financial Times : fracture entre générations",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-financial-times-fracture-generations",
-          "note": "Compte rendu de campagne ; l’entretien original n’est pas utilisé comme source directement lue."
-        },
-        {
-          "id": "C3",
-          "publisher": "Reuters / Boursorama",
-          "date": "13 décembre 2026",
-          "title": "En meeting à Lyon, Lisnard entend libérer la « France réelle »",
-          "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-8c0b7609108fa838978a4091f8f27ce1",
+          "date": "24 décembre 2026",
+          "title": "Retraites : le système libre, simple et universel",
+          "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
           "note": ""
         },
         {
-          "id": "G3",
-          "publisher": "LCP",
-          "date": "17 décembre 2026 ; actualisé à 10 h 36",
-          "title": "Budget 2027 : impôts, retraites, santé… Ce qui va changer",
-          "url": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923",
-          "note": "Description de la copie avant les derniers rejets de censure ; ne prouve pas la promulgation."
+          "id": "C17",
+          "publisher": "Campagne Gabriel Attal",
+          "date": "26 décembre 2026",
+          "title": "Retraite par capitalisation : explications du projet",
+          "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
+          "note": ""
+        },
+        {
+          "id": "G7",
+          "publisher": "Polradar",
+          "date": "22 décembre 2026",
+          "title": "Bercy relève la réserve de précaution du budget 2027",
+          "url": "https://polradar.fr/breves/budget-2027-reserve-precaution-bercy/",
+          "note": "Texte sous CC BY 4.0 ; recoupement du compte rendu du Monde et de la référence officielle."
         },
         {
           "id": "T1",
