@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T20:04:33Z",
+  "updatedAt": "2026-12-26T20:05:13Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7451,6 +7451,32 @@
       "url": "https://www.ladepeche.fr/2026/12/25/direct-presidentielle-2027-lfi-evalue-le-surcout-pour-sa-campagne-du-changement-de-dates-entre-14-et-2-millions-deuros-13719647.php",
       "date": "2026-12-25",
       "kind": "presse"
+    },
+    "attal-2026-12-26-courrier-commercants": {
+      "title": "Gabriel Attal et Sandra Diniz s'adressent aux commerçants",
+      "publisher": "Gabriel Attal — rédaction de la campagne",
+      "url": "https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz",
+      "date": "2026-12-26",
+      "kind": "programme"
+    },
+    "attal-2026-12-26-capitalisation": {
+      "title": "Retraite par capitalisation : on vous explique le projet de Gabriel Attal",
+      "publisher": "Gabriel Attal — rédaction de la campagne",
+      "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
+      "date": "2026-12-26",
+      "kind": "programme"
+    },
+    "lafrancehumaniste-nd-programme-chapitre-15": {
+      "title": "Une politique des âges de la vie et de la responsabilité personnelle — Projet France 2027",
+      "publisher": "La France humaniste",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+      "kind": "programme"
+    },
+    "lafrancehumaniste-nd-programme-chapitre-16": {
+      "title": "La démocratie du travail — Projet France 2027",
+      "publisher": "La France humaniste",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -9775,7 +9801,8 @@
           "lastChanged": "2026-07-03",
           "sourceIds": [
             "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
-            "attalpresident-nd-programme-de-gabriel-attal-travail-et"
+            "attalpresident-nd-programme-de-gabriel-attal-travail-et",
+            "attal-2026-12-26-courrier-commercants"
           ],
           "history": [
             {
@@ -10542,7 +10569,8 @@
           "firstSeen": "2026-09-29",
           "lastChanged": "2026-09-29",
           "sourceIds": [
-            "attalpresident-2026-09-29-assises-afer-epargne"
+            "attalpresident-2026-09-29-assises-afer-epargne",
+            "attal-2026-12-26-capitalisation"
           ],
           "history": [
             {
@@ -10594,7 +10622,8 @@
             "publicsenat-2026-09-30-reculer-ou-avancer-l-age-legal",
             "attalpresident-2026-09-30-cnews-europe1-projet-espoir",
             "attalpresident-2026-09-29-assises-afer-epargne",
-            "attal-2026-12-24-retraites-systeme"
+            "attal-2026-12-24-retraites-systeme",
+            "attal-2026-12-26-capitalisation"
           ],
           "history": [
             {
@@ -10618,7 +10647,8 @@
           "lastChanged": "2026-09-29",
           "sourceIds": [
             "attalpresident-2026-09-29-assises-afer-epargne",
-            "attal-2026-12-24-retraites-systeme"
+            "attal-2026-12-24-retraites-systeme",
+            "attal-2026-12-26-capitalisation"
           ],
           "history": [
             {
@@ -12049,7 +12079,8 @@
           "firstSeen": "2026-07-23",
           "lastChanged": "2026-07-23",
           "sourceIds": [
-            "attal-2026-07-23-test-pme"
+            "attal-2026-07-23-test-pme",
+            "attal-2026-12-26-courrier-commercants"
           ],
           "history": [
             {
@@ -12569,6 +12600,236 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-25-formation-professionnelle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-1er-mai-volontariat",
+          "themeKey": "ent",
+          "subthemeKey": "ent-temps-travail",
+          "title": "Travail volontaire le 1er mai",
+          "detail": "Pour les commerces, avec salaire majoré et sans sanction en cas de refus.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-dimanche-volontariat",
+          "themeKey": "ent",
+          "subthemeKey": "ent-temps-travail",
+          "title": "Travail dominical volontaire",
+          "detail": "Pour les commerces, avec majoration salariale et protection du refus.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-statut-auto-tpe",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Statut « Auto-TPE »",
+          "detail": "Pour recruter un premier salarié.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-gel-normes-quinquennat",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Gel des normes supplémentaires",
+          "detail": "Pour le quinquennat, dans une loi de stabilité fiscale et normative.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fis-repit-fiscal-tpe-pme",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Répit fiscal pour les TPE et PME",
+          "detail": "Pour leurs dirigeants : aucun contrôle en août et droit à l’erreur.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-pieces-administratives-une-fois",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Pièces administratives demandées une seule fois",
+          "detail": "Interdiction de redemander un document déjà transmis par une entreprise.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-sec-police-municipale-10000-habitants",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Police municipale dans les villes de plus de 10 000 habitants",
+          "detail": "Avec armement et formation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-num-ia-videosurveillance-commerces",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "IA dans la vidéosurveillance des commerces",
+          "detail": "Propose d’en autoriser l’utilisation pour identifier les délinquants.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-log-villes-villages-demain",
+          "themeKey": "log",
+          "subthemeKey": "log-territoires",
+          "title": "Programme « Villes et villages de demain »",
+          "detail": "Sur le modèle de « Petites villes de demain » pour les centres-villes et les commerces.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-courrier-commercants"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-courrier-commercants"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-eco-epargne-exclue-remboursement-dette",
+          "themeKey": "eco",
+          "subthemeKey": "eco-epargne",
+          "title": "Exclusion de l’épargne du remboursement de la dette publique",
+          "detail": "Propose que l’épargne des Français ne serve pas à rembourser cette dette.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "attal-2026-12-26-capitalisation"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-26-capitalisation"
               ]
             }
           ]
@@ -69131,7 +69392,8 @@
           "lastChanged": "2026-08-28",
           "sourceIds": [
             "lafrancehumaniste-2026-08-28-big-bang-la-regle-republicaine",
-            "lcp-2026-08-28-villepin-nouvelle-abolition-des-privileges"
+            "lcp-2026-08-28-villepin-nouvelle-abolition-des-privileges",
+            "lafrancehumaniste-nd-programme-chapitre-16"
           ],
           "history": [
             {
@@ -69767,7 +70029,8 @@
           "firstSeen": "2026-11-20",
           "lastChanged": "2026-11-20",
           "sourceIds": [
-            "lafrancehumaniste-2026-11-20-programme-258"
+            "lafrancehumaniste-2026-11-20-programme-258",
+            "lafrancehumaniste-nd-programme-chapitre-16"
           ],
           "history": [
             {
@@ -69790,7 +70053,8 @@
           "firstSeen": "2026-11-20",
           "lastChanged": "2026-11-20",
           "sourceIds": [
-            "lafrancehumaniste-2026-11-20-programme-258"
+            "lafrancehumaniste-2026-11-20-programme-258",
+            "lafrancehumaniste-nd-programme-chapitre-16"
           ],
           "history": [
             {
@@ -69813,7 +70077,8 @@
           "firstSeen": "2026-11-20",
           "lastChanged": "2026-11-20",
           "sourceIds": [
-            "lafrancehumaniste-2026-11-20-programme-258"
+            "lafrancehumaniste-2026-11-20-programme-258",
+            "lafrancehumaniste-nd-programme-chapitre-16"
           ],
           "history": [
             {
@@ -70101,6 +70366,305 @@
               "type": "ajout",
               "sourceIds": [
                 "outremers360-2026-12-19-villepin-outremer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ret-trois-rendez-vous-parentalite",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Trois rendez-vous de parentalité",
+          "detail": "Pendant la grossesse, à la naissance et à six mois, pour détecter dépression post-partum et violences conjugales.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ret-service-public-petite-enfance",
+          "themeKey": "ret",
+          "subthemeKey": "ret-famille",
+          "title": "Service public territorial de la petite enfance",
+          "detail": "Planification nationale et régionale des places, formation et revalorisation des assistantes maternelles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-san-sante-mentale-jeunes-rendez-vous",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Suivi psychologique annuel aux âges clés de la jeunesse",
+          "detail": "Avec prescription sociale après évaluation et entraide entre pairs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-edu-bourse-autonomie-400-euros",
+          "themeKey": "edu",
+          "subthemeKey": "edu-jeunesse",
+          "title": "Bourse d’autonomie de 400 € par mois",
+          "detail": "De 18 à 25 ans, sur projet d’études ou d’entreprise ; remboursement sans intérêt selon les revenus ultérieurs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ent-garantie-emploi-formation-18-25-ans",
+          "themeKey": "ent",
+          "subthemeKey": "ent-chomage",
+          "title": "Garantie d’emploi ou de formation entre 18 et 25 ans",
+          "detail": "Pour les jeunes sans emploi, formation ni scolarisation, avec les collectivités, associations et missions locales.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ret-100000-places-grand-age",
+          "themeKey": "ret",
+          "subthemeKey": "ret-dependance",
+          "title": "100 000 places pour le grand âge en dix ans",
+          "detail": "En EHPAD et logements intermédiaires ; formation des personnels à la fin de vie.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-san-soins-palliatifs-departements-2030",
+          "themeKey": "san",
+          "subthemeKey": "san-fin-de-vie",
+          "title": "Soins palliatifs accessibles dans chaque département en 2030",
+          "detail": "Au moins une unité et une maison d’accompagnement par département, avec formation et information.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-15"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-15"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-inst-charte-droits-sociaux",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Charte constitutionnelle des droits sociaux",
+          "detail": "Réserve aux partenaires sociaux un champ comprenant durée du travail, salaires et revalorisation annuelle du SMIC.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-16"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-16"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ent-adhesion-syndicale-proposee",
+          "themeKey": "ent",
+          "subthemeKey": "ent-dialogue",
+          "title": "Adhésion syndicale proposée à l’entrée dans l’emploi",
+          "detail": "Chaque salarié pourrait refuser ou choisir un syndicat non représentatif.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-16"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-16"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ent-cheque-syndical-etat",
+          "themeKey": "ent",
+          "subthemeKey": "ent-dialogue",
+          "title": "Chèque syndical financé par l’État",
+          "detail": "Versement forfaitaire au syndicat choisi par le salarié qui adhère.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-16"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-16"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ent-salaries-30-pourcent-conseils",
+          "themeKey": "ent",
+          "subthemeKey": "ent-dialogue",
+          "title": "30 % des sièges des conseils d’administration pour les salariés",
+          "detail": "Dans les entreprises de plus de 1 000 salariés ; déploiement encouragé dans les plus petites.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-16"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-16"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ent-conference-qualite-vie-travail",
+          "themeKey": "ent",
+          "subthemeKey": "ent-dialogue",
+          "title": "Conférence sociale sur la qualité de vie au travail",
+          "detail": "Notamment sur l’emploi des seniors, le début de carrière et le management.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-16"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-16"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-num-dialogue-social-technologique",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Consultation périodique des salariés sur les stratégies technologiques",
+          "detail": "Dans les comités sociaux des entreprises de plus de 50 salariés exposées à l’IA.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lafrancehumaniste-nd-programme-chapitre-16"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lafrancehumaniste-nd-programme-chapitre-16"
               ]
             }
           ]
@@ -73704,6 +74268,16 @@
             ],
             "sourceIds": [
               "equinoxe-nd-reforme-retraites"
+            ]
+          },
+          "villepin": {
+            "value": 2,
+            "note": "Prévoit un troisième étage obligatoire de capitalisation publique, en complément de la répartition.",
+            "measureIds": [
+              "villepin-ret-retraites-trois-etages"
+            ],
+            "sourceIds": [
+              "lafrancehumaniste-nd-programme-chapitre-16"
             ]
           }
         }
@@ -79758,6 +80332,16 @@
             "sourceIds": [
               "herlin27-2026-05-02-ma-declaration-de-candidature"
             ]
+          },
+          "attal": {
+            "value": 1,
+            "note": "Propose cette possibilité dans les commerces avec majoration salariale ; toutes les entreprises ne sont pas explicitement visées.",
+            "measureIds": [
+              "attal-ent-1er-mai-volontariat"
+            ],
+            "sourceIds": [
+              "attal-2026-12-26-courrier-commercants"
+            ]
           }
         }
       },
@@ -81314,6 +81898,16 @@
             ],
             "sourceIds": [
               "leparisien-2026-05-06-borne-reveillons-nous"
+            ]
+          },
+          "villepin": {
+            "value": 1,
+            "note": "Prévoit des points pour l’étage professionnel ; le système conserve deux autres étages.",
+            "measureIds": [
+              "villepin-ret-retraites-trois-etages"
+            ],
+            "sourceIds": [
+              "lafrancehumaniste-nd-programme-chapitre-16"
             ]
           }
         }
@@ -103008,6 +103602,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-26",
+      "text": "Veille du 26 décembre depuis le journal du 25, avec recherche web en direct et ouverture des documents le jour même. Mesures : 23 ajouts, Attal 10 et Villepin 13. Attal : courrier aux commerçants publié aujourd’hui mais adressé le 11 décembre, et explication sur la capitalisation publiée le 26 ; aucune annonce du courrier datée artificiellement du jour. Villepin : compléments ciblés des chapitres 15 et 16 de Réussir à nouveau, pages non datées saisies au constat documentaire ; aucune nouvelle inflexion politique déduite. Neuf mesures existantes reçoivent une source de confirmation, sans modification du texte ni doublon. Aucune mesure modifiée, supprimée ou abandonnée. Questionnaire : une position du test et deux de la banque ajoutées. Rotation travail et entreprises, retraites, santé, sécurité et numérique, avec examen complémentaire des institutions et territoires. La possibilité du 1er mai est documentée pour les commerces seulement ; le système par points de Villepin ne couvre qu’un étage. Les 30 % de sièges proposés ne sont pas assimilés au tiers demandé par une question ; les soins palliatifs ne prouvent pas une opposition à l’aide à mourir. Aucun énoncé ni version modifié. Rotation complémentaire : Delmur, accueil et présentation des chapitres ; Mikolajczak, programme, actualités et page maires ; Branco, accueil et parrainages ; Dubuisson, accueil et actualités. Aucun autre changement établi dans ces pages, sans lecture exhaustive de leurs programmes. Egger, Chevé et Rohou : accueils téléchargés et lus directement après échec du lecteur web ; pas de proposition ajoutée sur les seuls résumés ni les titres de vidéos. Repérage nominatif Barrot : aucun changement tiré des seuls résultats de recherche. Presse ouverte : La Dépêche du 26 pour Riner, Hollande, Mélenchon, Lisnard et Glucksmann, et son article du 25 sur les successions pour Lisnard, Zemmour, Le Pen, Retailleau, Philippe, Attal, Glucksmann, Mélenchon et Roussel ; Le Monde du 26 sur l’équipe de Le Pen et les relations presse-pouvoir, incluant Philippe, Villepin et Glucksmann. Aucun changement de statut ni alliance conclue établi dans ce périmètre ; la vidéo de Hollande ne constitue pas une déclaration de candidature. Le meeting de Riner reste annoncé dans le texte lu ; ni sa tenue ni une mesure nouvelle ne sont déduites de cette annonce. L’entretien France-Antilles n’a pas livré de texte exploitable au lecteur et n’est pas repris ; aucune déclaration hebdomadaire supplémentaire ajoutée. Parrainages : pages de Branco, Mikolajczak, Egger et Villepin examinées dans la rotation ; ni formulaire ni implantation municipale ne valent promesse individuelle chiffrée. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune nouvelle enquête ajoutée, aucune moyenne ou prévision d’agrégateur reprise. Agenda : info.gouv.fr et Service Public ouverts, dates annoncées et inscription déjà saisies ; aucune échéance changée ni recalculée automatiquement. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive des 80 personnes recensées. Tous les candidats, identifiants et historiques publiés sont conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-25",
       "text": "Veille du 25 décembre depuis le journal du 24, avec recherche web en direct et ouverture des sources le jour même. Mesures : 9 ajouts, Attal 3 et Collovati 6. Attal : deux aides à la mobilité et une reconversion annuelle chiffrée ; publications officielles du 25, dont le compte rendu du débat du Medef tenu le 8 décembre, sans dater ce débat du jour. Quatre mesures existantes reçoivent une source de confirmation, sans modification de texte ni doublon. Collovati : compléments ciblés du programme non daté, saisis au constat documentaire ; Parlement, rémunérations, gouvernement et agences. Aucune périodicité salariale ni validation juridique déduite. Aucune mesure modifiée, supprimée ou abandonnée. Questionnaire : une position du test et une de la banque ajoutées pour Collovati. Rotation institutions, finances publiques, éducation et formation professionnelle, numérique et écologie/transports ; les formations proposées ne justifient pas de position sur les frais universitaires, et réduire le Sénat ne signifie pas le supprimer. Aucun énoncé ni version modifié. Campagne : un soutien local à Mélenchon, en provenance de cadres marseillais de la GRS, enregistré au 23 décembre ; ni Maurel ni Glucksmann ne changent de statut. La vidéo de vœux de Hollande ne constitue pas une déclaration de candidature. Les hypothèses de désistement rapportées par la presse ne sont pas des retraits acquis. Aucune déclaration hebdomadaire supplémentaire ajoutée. Revue complémentaire sur pages ouvertes : Billetdoux (déclaration et témoignages), Saforcada (trois chapitres du programme), Revillon d’Apreval (accueil et présentation du manifeste), Agnelli (sommaire du programme), Dupont-Aignan, Polony, Riner et Villepin (accueils ou index). Aucun autre changement établi dans ce périmètre ; les titres de vidéos et les orientations générales ne sont pas transformés en mesures précises. Durif et Lalanne : articles du Parisien et de Saint-Nazaire News ouverts ; aucune alliance formalisée, date de réunion tenue ou modalité législative précise déduite. Zieba : blog téléchargé et lu directement après échec du lecteur web, sans transcription du programme PDF ni nouvelle mesure établie. Repérage nominatif Bonnal et Legendre : aucun ajout sur des résultats de recherche seuls. La Dépêche couvre aussi Attal, Glucksmann, Le Pen, Lisnard, Roussel, Zemmour, Retailleau, Hollande et Riner ; les vœux et les faits privés ne deviennent pas des propositions. Parrainages : aucun nouveau relevé individuel daté ajouté dans cette rotation ; les 550 000 soutiens citoyens évoqués pour Mélenchon ne sont pas des signatures d’élus. Ni formulaire ni témoignage ne vaut promesse chiffrée. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête nouvelle ajoutée ni moyenne d’agrégateur reprise. Agenda : Service Public et info.gouv.fr ouverts ; les 11 et 25 avril restent annoncés, décret encore à publier, dossier gouvernemental partiellement fondé sur les anciennes dates. Vie publique reste inaccessible à la lecture et au téléchargement ; aucun changement sur ses seuls résultats de recherche. Aucune échéance modifiée ni recalculée automatiquement. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas lecture exhaustive de tous les programmes. Aucun candidat, mesure, question, source, sondage ou événement antérieur supprimé ; historiques et journaux conservés. Les neuf sources déjà non référencées sont conservées ; avertissement examiné."
