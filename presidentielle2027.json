@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:05:13Z",
+  "updatedAt": "2026-12-27T20:06:02Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7477,6 +7477,54 @@
       "publisher": "La France humaniste",
       "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
       "kind": "programme"
+    },
+    "ouestfrance-2026-12-27-riner-meeting-guadeloupe": {
+      "title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
+      "kind": "presse",
+      "date": "2026-12-27"
+    },
+    "lemonde-2026-12-27-riner-guadeloupe": {
+      "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+      "publisher": "Le Monde",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+      "kind": "presse",
+      "date": "2026-12-27"
+    },
+    "upr-2026-12-25-tradition-chretienne-constitution": {
+      "title": "1530 ans du baptême de Clovis : inscrivons la « tradition chrétienne » dans la Constitution",
+      "publisher": "Union populaire républicaine",
+      "url": "https://upr.fr/actualites/1530-ans-du-bapteme-de-clovis-inscrivons-la-tradition-chretienne-dans-la-constitution",
+      "kind": "officiel",
+      "date": "2026-12-25"
+    },
+    "attal-2026-12-27-banque-nationale-logement": {
+      "title": "La Banque nationale pour le logement, c'est quoi ?",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal",
+      "kind": "programme",
+      "date": "2026-12-27"
+    },
+    "attal-2026-12-27-courrier-pharmaciens": {
+      "title": "Gabriel Attal, Jean-François Rousset et Philippe Amouyel s'adressent aux pharmaciens",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/pharmaciens-courrier-gabriel-attal-rousset-amouyel",
+      "kind": "programme",
+      "date": "2026-12-27"
+    },
+    "roussel-nd-nos-propositions": {
+      "title": "Nos propositions",
+      "publisher": "Fabien Roussel — site de campagne",
+      "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "kind": "programme"
+    },
+    "leparisien-2026-12-27-glucksmann-europe": {
+      "title": "Présidentielle 2027 : Raphaël Glucksmann affirme que des candidats veulent « soumettre » la France à Vladimir Poutine",
+      "publisher": "Le Parisien avec AFP",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-affirme-que-des-candidats-veulent-soumettre-la-france-a-vladimir-poutine-27-12-2026-S5W6SR24ZJEPVHDIAUDPHVWB3E.php",
+      "kind": "presse",
+      "date": "2026-12-27"
     }
   },
   "candidates": [
@@ -8292,6 +8340,52 @@
                 "upr-nd-nos-fondamentaux"
               ],
               "note": "Source non datée : date d'entrée dans le fichier."
+            }
+          ]
+        },
+        {
+          "id": "asselineau-inst-republique-laique-tradition-chretienne",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Inscription de la tradition chrétienne dans la Constitution",
+          "detail": "Propose de définir la France comme une « République laïque de tradition chrétienne », en conservant la laïcité. Rappel de sa proposition dans ses vœux de Noël, publiés par l’UPR le 25 décembre.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "upr-2026-12-25-tradition-chretienne-constitution"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "upr-2026-12-25-tradition-chretienne-constitution"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "asselineau-inst-encadrement-construction-lieux-culte",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Interdiction de lieux de culte jugés démesurés et ostentatoires",
+          "detail": "Propose cette interdiction pour les religions minoritaires dans le cadre de la révision constitutionnelle qu’il défend. Aucun seuil précisé par la publication de l’UPR du 25 décembre.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-25",
+          "lastChanged": "2026-12-25",
+          "sourceIds": [
+            "upr-2026-12-25-tradition-chretienne-constitution"
+          ],
+          "history": [
+            {
+              "date": "2026-12-25",
+              "type": "ajout",
+              "sourceIds": [
+                "upr-2026-12-25-tradition-chretienne-constitution"
+              ]
             }
           ]
         }
@@ -10693,13 +10787,14 @@
           "themeKey": "san",
           "subthemeKey": "san-organisation",
           "title": "Davantage d'actes confiés aux infirmiers, pharmaciens et kinésithérapeutes",
-          "detail": "Gabriel Attal propose de libérer du temps médical en confiant davantage d'actes à d'autres professionnels de santé : infirmiers, pharmaciens, masseurs-kinésithérapeutes. Présenté lors de débats publics à Blois et à Bourges, début octobre 2026.",
+          "detail": "Davantage d’actes confiés aux infirmiers, pharmaciens et kinésithérapeutes. Le courrier du 11 décembre, publié le 27, précise pour les pharmaciens le renouvellement de certaines ordonnances, la prescription d’antibiotiques et les soins courants sans gravité ; objectif collectif d’un million de rendez-vous supplémentaires.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-10-05",
-          "lastChanged": "2026-10-05",
+          "lastChanged": "2026-12-27",
           "sourceIds": [
-            "attalpresident-2026-10-05-debat-blois-bourges"
+            "attalpresident-2026-10-05-debat-blois-bourges",
+            "attal-2026-12-27-courrier-pharmaciens"
           ],
           "history": [
             {
@@ -10707,6 +10802,16 @@
               "type": "ajout",
               "sourceIds": [
                 "attalpresident-2026-10-05-debat-blois-bourges"
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "type": "modification",
+              "before": "Davantage d'actes confiés aux infirmiers, pharmaciens et kinésithérapeutes — Gabriel Attal propose de libérer du temps médical en confiant davantage d'actes à d'autres professionnels de santé : infirmiers, pharmaciens, masseurs-kinésithérapeutes. Présenté lors de débats publics à Blois et à Bourges, début octobre 2026.",
+              "after": "Davantage d'actes confiés aux infirmiers, pharmaciens et kinésithérapeutes — Davantage d’actes confiés aux infirmiers, pharmaciens et kinésithérapeutes. Le courrier du 11 décembre, publié le 27, précise pour les pharmaciens le renouvellement de certaines ordonnances, la prescription d’antibiotiques et les soins courants sans gravité ; objectif collectif d’un million de rendez-vous supplémentaires.",
+              "note": "Complément du courrier, sans dater sa rédaction du jour de mise en ligne ni dupliquer la délégation d’actes.",
+              "sourceIds": [
+                "attal-2026-12-27-courrier-pharmaciens"
               ]
             }
           ]
@@ -11753,7 +11858,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-11-aktionnaire"
+            "attal-2026-12-11-aktionnaire",
+            "attal-2026-12-27-banque-nationale-logement"
           ],
           "history": [
             {
@@ -11770,13 +11876,14 @@
           "themeKey": "log",
           "subthemeKey": "log-locatif",
           "title": "Banque nationale pour le logement",
-          "detail": "Achèterait la moitié du bien avec l’acquéreur.",
+          "detail": "Banque publique coacquéreuse jusqu’à 50 % du logement des primo-accédants jeunes ou des classes moyennes. Sa part pourrait être rachetée après remboursement du crédit ou à la revente ; en cas de séparation, elle pourrait reprendre celle du conjoint.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-12-11",
-          "lastChanged": "2026-12-11",
+          "lastChanged": "2026-12-27",
           "sourceIds": [
-            "attal-2026-12-11-aktionnaire"
+            "attal-2026-12-11-aktionnaire",
+            "attal-2026-12-27-banque-nationale-logement"
           ],
           "history": [
             {
@@ -11784,6 +11891,16 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-11-aktionnaire"
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "type": "modification",
+              "before": "Banque nationale pour le logement — Achèterait la moitié du bien avec l’acquéreur.",
+              "after": "Banque nationale pour le logement — Banque publique coacquéreuse jusqu’à 50 % du logement des primo-accédants jeunes ou des classes moyennes. Sa part pourrait être rachetée après remboursement du crédit ou à la revente ; en cas de séparation, elle pourrait reprendre celle du conjoint.",
+              "note": "Précisions documentaires publiées le 27 décembre ; identifiant et proposition antérieure conservés.",
+              "sourceIds": [
+                "attal-2026-12-27-banque-nationale-logement"
               ]
             }
           ]
@@ -11799,7 +11916,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-11-aktionnaire"
+            "attal-2026-12-11-aktionnaire",
+            "attal-2026-12-27-banque-nationale-logement"
           ],
           "history": [
             {
@@ -12223,7 +12341,8 @@
           "firstSeen": "2026-12-20",
           "lastChanged": "2026-12-20",
           "sourceIds": [
-            "attal-2026-12-20-lettre-medecins"
+            "attal-2026-12-20-lettre-medecins",
+            "attal-2026-12-27-courrier-pharmaciens"
           ],
           "history": [
             {
@@ -12292,7 +12411,8 @@
           "firstSeen": "2026-12-22",
           "lastChanged": "2026-12-22",
           "sourceIds": [
-            "attal-2026-12-22-annie-vidal-securite-sociale"
+            "attal-2026-12-22-annie-vidal-securite-sociale",
+            "attal-2026-12-27-courrier-pharmaciens"
           ],
           "history": [
             {
@@ -59341,6 +59461,98 @@
               ]
             }
           ]
+        },
+        {
+          "id": "riner-ecol-plan-eau-outremer-cinq-ans",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Plan de l’eau sur cinq ans dans les outre-mer",
+          "detail": "Propose un plan sur cinq ans reposant sur un partenariat public-privé, au meeting des Abymes du 26 décembre, selon Ouest-France. Aucun montant précisé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-log-accompagnement-indemnisation-chlordecone",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Accompagnement des familles dans les démarches d’indemnisation liées au chlordécone",
+          "detail": "Propose de renforcer cet accompagnement au meeting du 26 décembre, selon Ouest-France ; aucune procédure nouvelle détaillée.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-eco-prix-fixes-produits-essentiels-outremer",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Prix fixes sur des produits essentiels dans les outre-mer",
+          "detail": "Propose ce dispositif contre la vie chère au meeting du 26 décembre, selon Le Monde ; liste des produits et niveaux de prix non précisés.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lemonde-2026-12-27-riner-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lemonde-2026-12-27-riner-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-edu-apprentissage-marseillaise",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Apprentissage de La Marseillaise",
+          "detail": "Défend la connaissance de l’hymne national au meeting du 26 décembre, selon Ouest-France ; modalités pédagogiques non précisées.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://www.riner2027.fr/",
@@ -60696,7 +60908,8 @@
           "lastChanged": "2026-09-18",
           "sourceIds": [
             "pcf-2026-09-18-budget-2027-lecornu-annonce-une-saignee",
-            "roussel-nd-actualites-campagne"
+            "roussel-nd-actualites-campagne",
+            "roussel-nd-nos-propositions"
           ],
           "history": [
             {
@@ -62732,7 +62945,8 @@
           "firstSeen": "2026-12-07",
           "lastChanged": "2026-12-07",
           "sourceIds": [
-            "roussel-nd-actualites-campagne"
+            "roussel-nd-actualites-campagne",
+            "roussel-nd-nos-propositions"
           ],
           "history": [
             {
@@ -63025,6 +63239,30 @@
               "sourceIds": [
                 "roussel-nd-accueil-grand-oral-batiment"
               ]
+            }
+          ]
+        },
+        {
+          "id": "roussel-ecol-sortie-marche-europeen-electricite",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Sortie du marché européen de l’électricité",
+          "detail": "Propose d’en sortir pour fixer les prix selon les coûts de production français. Complément documentaire du programme non daté, constaté le 27 décembre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-27",
+          "lastChanged": "2026-12-27",
+          "sourceIds": [
+            "roussel-nd-nos-propositions"
+          ],
+          "history": [
+            {
+              "date": "2026-12-27",
+              "type": "ajout",
+              "sourceIds": [
+                "roussel-nd-nos-propositions"
+              ],
+              "note": "Page non datée ; date du constat documentaire, sans annonce nouvelle du jour supposée."
             }
           ]
         }
@@ -84853,6 +85091,16 @@
             "sourceIds": [
               "anousmaintenant-nd-manifeste-64-alternative-citoyenne"
             ]
+          },
+          "roussel": {
+            "value": 2,
+            "note": "Propose explicitement la sortie de ce marché afin de fixer les prix selon les coûts français.",
+            "measureIds": [
+              "roussel-ecol-sortie-marche-europeen-electricite"
+            ],
+            "sourceIds": [
+              "roussel-nd-nos-propositions"
+            ]
           }
         }
       },
@@ -103599,9 +103847,26 @@
       "sourceIds": [
         "ladepeche-2026-12-25-direct-presidentielle"
       ]
+    },
+    {
+      "id": "evt-glucksmann-declaration-2026-12-26",
+      "date": "2026-12-26",
+      "type": "declaration",
+      "candidateIds": [
+        "glucksmann"
+      ],
+      "text": "Réaffirme la nécessité de la liberté européenne face aux menaces russes dans un message du 26 décembre, rapporté par Le Parisien avec AFP le 27.",
+      "quote": "« une Europe libre »",
+      "sourceIds": [
+        "leparisien-2026-12-27-glucksmann-europe"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-27",
+      "text": "Veille du 27 décembre depuis le journal du 26, avec recherche web en direct et ouverture des documents le jour même. Mesures : 7 ajouts, Riner 4, Asselineau 2 et Roussel 1. Riner : compte rendu du meeting du 26 aux Abymes, lu dans Ouest-France et Le Monde ; eau, indemnisation liée au chlordécone, prix des produits essentiels et hymne national. Les priorités générales de santé, sécurité, emploi et pratique physique ne sont pas transformées en dispositifs précis. Asselineau : rattrapage des vœux du 25 sur la Constitution et les lieux de culte, depuis la publication de l’UPR ; les effets juridiques souhaités ne sont pas présentés comme acquis. Roussel : complément ciblé du programme non daté sur le marché de l’électricité, daté du constat documentaire ; aucune annonce nouvelle du jour supposée. Deux mesures d’Attal précisées avec historique du jour : banque nationale pour le logement et délégation d’actes. Le courrier aux pharmaciens est daté du 11 décembre et mis en ligne le 27 ; sa rédaction n’est pas datée artificiellement du jour. Six mesures existantes reçoivent une source de confirmation, sans changement de texte ni doublon. Aucune mesure supprimée ou abandonnée. Questionnaire : une position de banque ajoutée pour Roussel sur la sortie du marché européen de l’électricité. Rotation écologie, économie et prix, santé, éducation, logement, institutions, défense, Europe, diplomatie et agriculture dans le test et la banque. Prix fixes ultramarins ne signifie pas plafonnement de l’énergie ; une révision constitutionnelle particulière ne prouve pas une règle générale de référendum. Le courrier d’Attal ne justifie pas de nouvelles valeurs au-delà des positions déjà documentées. Les orientations de Saforcada contre les contraintes européennes ne constituent pas à elles seules un engagement de sortie de l’Union ou de la PAC. Aucun énoncé ni version modifié. Campagne : une déclaration de Glucksmann du 26 ajoutée, première de la semaine, depuis Le Parisien avec AFP ; message original X inaccessible, citation reprise de la presse ouverte et attribution explicite. Ses accusations contre d’autres candidats ne sont pas transformées en faits établis. Riner a déjà une déclaration cette semaine : aucune seconde entrée. Villepin : appel de 120 soutiens dans La Tribune Dimanche rapporté par BFMTV et Le Parisien, articles ouverts ; texte original inaccessible. Soutiens de personnalités, élus et responsables politiques ne constituent pas 120 promesses de parrainages, ni une alliance conclue entre candidats ; fait signalé ici sans retrait individuel déduit. Retailleau et Lisnard : passage accessible du Parisien du 27 lu ; aucune décision de retrait ou de ralliement établie, article partiellement réservé aux abonnés. Revue complémentaire : Arthaud, accueil et page du portrait France Inter du 27, sans transcription de l’audio ; Kazib, accueil, six axes et formulaire de parrainage ; Labib, accueil du NPA-R, sans attribution automatique des articles collectifs ; Markovic, page de candidature ; Saforcada, chapitres souveraineté nationale et économie/agriculture ; Lisnard, site de campagne et accueil de Nouvelle Énergie ; Villepin, accueil et index des chroniques ; Riner, accueil officiel. Aucun autre changement établi dans ces pages, sans relecture exhaustive des programmes. Polony : accueil téléchargé et lu après échec du lecteur web, sans nouvelle mesure tirée des seuls résumés. TF1info du 27 sur les coûts de campagne et décompte des candidatures du 24 ouverts ; absence de liste nominative exhaustive, pas de changement individuel déduit. Parrainages : pages d’Asselineau, Kazib et Markovic examinées ; ni objectif de 500 ni formulaire ne vaut promesse chiffrée. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Sondages : index des notices de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête ajoutée ni moyenne d’agrégateur reprise. Agenda : info.gouv.fr et Service Public ouverts, annonces du scrutin et inscription déjà saisies ; aucune échéance modifiée ni recalculée automatiquement. Cette passe poursuit la rotation hebdomadaire des journaux précédents ; elle ne vaut pas revue exhaustive des 80 personnes recensées. Tous les candidats, identifiants et historiques sont conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-26",
       "text": "Veille du 26 décembre depuis le journal du 25, avec recherche web en direct et ouverture des documents le jour même. Mesures : 23 ajouts, Attal 10 et Villepin 13. Attal : courrier aux commerçants publié aujourd’hui mais adressé le 11 décembre, et explication sur la capitalisation publiée le 26 ; aucune annonce du courrier datée artificiellement du jour. Villepin : compléments ciblés des chapitres 15 et 16 de Réussir à nouveau, pages non datées saisies au constat documentaire ; aucune nouvelle inflexion politique déduite. Neuf mesures existantes reçoivent une source de confirmation, sans modification du texte ni doublon. Aucune mesure modifiée, supprimée ou abandonnée. Questionnaire : une position du test et deux de la banque ajoutées. Rotation travail et entreprises, retraites, santé, sécurité et numérique, avec examen complémentaire des institutions et territoires. La possibilité du 1er mai est documentée pour les commerces seulement ; le système par points de Villepin ne couvre qu’un étage. Les 30 % de sièges proposés ne sont pas assimilés au tiers demandé par une question ; les soins palliatifs ne prouvent pas une opposition à l’aide à mourir. Aucun énoncé ni version modifié. Rotation complémentaire : Delmur, accueil et présentation des chapitres ; Mikolajczak, programme, actualités et page maires ; Branco, accueil et parrainages ; Dubuisson, accueil et actualités. Aucun autre changement établi dans ces pages, sans lecture exhaustive de leurs programmes. Egger, Chevé et Rohou : accueils téléchargés et lus directement après échec du lecteur web ; pas de proposition ajoutée sur les seuls résumés ni les titres de vidéos. Repérage nominatif Barrot : aucun changement tiré des seuls résultats de recherche. Presse ouverte : La Dépêche du 26 pour Riner, Hollande, Mélenchon, Lisnard et Glucksmann, et son article du 25 sur les successions pour Lisnard, Zemmour, Le Pen, Retailleau, Philippe, Attal, Glucksmann, Mélenchon et Roussel ; Le Monde du 26 sur l’équipe de Le Pen et les relations presse-pouvoir, incluant Philippe, Villepin et Glucksmann. Aucun changement de statut ni alliance conclue établi dans ce périmètre ; la vidéo de Hollande ne constitue pas une déclaration de candidature. Le meeting de Riner reste annoncé dans le texte lu ; ni sa tenue ni une mesure nouvelle ne sont déduites de cette annonce. L’entretien France-Antilles n’a pas livré de texte exploitable au lecteur et n’est pas repris ; aucune déclaration hebdomadaire supplémentaire ajoutée. Parrainages : pages de Branco, Mikolajczak, Egger et Villepin examinées dans la rotation ; ni formulaire ni implantation municipale ne valent promesse individuelle chiffrée. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune nouvelle enquête ajoutée, aucune moyenne ou prévision d’agrégateur reprise. Agenda : info.gouv.fr et Service Public ouverts, dates annoncées et inscription déjà saisies ; aucune échéance changée ni recalculée automatiquement. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive des 80 personnes recensées. Tous les candidats, identifiants et historiques publiés sont conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
