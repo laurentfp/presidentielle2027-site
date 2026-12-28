@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T20:06:02Z",
+  "updatedAt": "2026-12-28T20:06:06Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7525,6 +7525,62 @@
       "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-affirme-que-des-candidats-veulent-soumettre-la-france-a-vladimir-poutine-27-12-2026-S5W6SR24ZJEPVHDIAUDPHVWB3E.php",
       "kind": "presse",
       "date": "2026-12-27"
+    },
+    "grandcontinent-2026-12-28-lisnard-presidence": {
+      "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
+      "publisher": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "date": "2026-12-28",
+      "kind": "entretien"
+    },
+    "lcp-2026-12-28-lisnard-pouvoir": {
+      "title": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "afp-2026-12-28-lisnard-septennat": {
+      "title": "Lisnard pour rétablir le septennat, renouvelable une fois",
+      "publisher": "AFP via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/lisnard-pour-retablir-le-septennat-renouvelable-une-fois-7e54768bcad22b94910b68a1c34e11eb",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "attal-2026-12-28-courrier-petites-entreprises": {
+      "title": "Gabriel Attal s'adresse aux dirigeants de petites entreprises",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-petites-entreprises",
+      "date": "2026-12-28",
+      "kind": "programme"
+    },
+    "attal-2026-12-28-france-proprietaires": {
+      "title": "Une France de propriétaires : les mesures de Gabriel Attal pour acheter son logement",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/france-de-proprietaires-gabriel-attal-acheter-logement",
+      "date": "2026-12-28",
+      "kind": "programme"
+    },
+    "leparisien-2026-12-28-glucksmann-parrainages": {
+      "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "lcp-2026-12-28-reactions-cuba": {
+      "title": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "afp-2026-12-28-manifestations-cuba": {
+      "title": "Plusieurs centaines de manifestants à Paris en soutien à la \"résistance\" cubaine",
+      "publisher": "AFP via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/plusieurs-centaines-de-manifestants-a-paris-en-soutien-a-la-resistance-cubaine-15e7a68d07996c7790cad93bc7abe92d",
+      "date": "2026-12-28",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -9280,7 +9336,8 @@
           "lastChanged": "2026-12-10",
           "sourceIds": [
             "attalpresident-nd-programme-de-gabriel-attal-travail-et",
-            "attal-2026-12-10-manche-droit-brut"
+            "attal-2026-12-10-manche-droit-brut",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -9654,7 +9711,8 @@
           "sourceIds": [
             "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
             "attalpresident-2026-09-29-assises-afer-epargne",
-            "attalpresident-2026-10-15-lettre-finances-publiques"
+            "attalpresident-2026-10-15-lettre-finances-publiques",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -10311,7 +10369,8 @@
           "firstSeen": "2026-09-29",
           "lastChanged": "2026-09-29",
           "sourceIds": [
-            "attalpresident-2026-09-29-logement-batiment-batimat"
+            "attalpresident-2026-09-29-logement-batiment-batimat",
+            "attal-2026-12-28-france-proprietaires"
           ],
           "history": [
             {
@@ -11176,7 +11235,8 @@
           "lastChanged": "2026-12-10",
           "sourceIds": [
             "boursorama-2026-11-16-hausse-smic-urss-melenchon-le-pen",
-            "attal-2026-12-10-ia-salaires"
+            "attal-2026-12-10-ia-salaires",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -11835,7 +11895,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-11-aktionnaire"
+            "attal-2026-12-11-aktionnaire",
+            "attal-2026-12-28-france-proprietaires"
           ],
           "history": [
             {
@@ -11859,7 +11920,8 @@
           "lastChanged": "2026-12-11",
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
-            "attal-2026-12-27-banque-nationale-logement"
+            "attal-2026-12-27-banque-nationale-logement",
+            "attal-2026-12-28-france-proprietaires"
           ],
           "history": [
             {
@@ -11883,7 +11945,8 @@
           "lastChanged": "2026-12-27",
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
-            "attal-2026-12-27-banque-nationale-logement"
+            "attal-2026-12-27-banque-nationale-logement",
+            "attal-2026-12-28-france-proprietaires"
           ],
           "history": [
             {
@@ -11917,7 +11980,8 @@
           "lastChanged": "2026-12-11",
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
-            "attal-2026-12-27-banque-nationale-logement"
+            "attal-2026-12-27-banque-nationale-logement",
+            "attal-2026-12-28-france-proprietaires"
           ],
           "history": [
             {
@@ -12198,7 +12262,8 @@
           "lastChanged": "2026-07-23",
           "sourceIds": [
             "attal-2026-07-23-test-pme",
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -12804,7 +12869,8 @@
           "firstSeen": "2026-12-26",
           "lastChanged": "2026-12-26",
           "sourceIds": [
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -12821,13 +12887,14 @@
           "themeKey": "fis",
           "subthemeKey": "fis-entreprises",
           "title": "Répit fiscal pour les TPE et PME",
-          "detail": "Pour leurs dirigeants : aucun contrôle en août et droit à l’erreur.",
+          "detail": "Aucun contrôle fiscal en août pour les entreprises de moins de 50 salariés ; droit à l’erreur et contrôles adaptés à leur taille.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-12-26",
-          "lastChanged": "2026-12-26",
+          "lastChanged": "2026-12-28",
           "sourceIds": [
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -12836,6 +12903,16 @@
               "sourceIds": [
                 "attal-2026-12-26-courrier-commercants"
               ]
+            },
+            {
+              "date": "2026-12-28",
+              "type": "modification",
+              "before": "Périmètre TPE-PME non chiffré.",
+              "after": "Seuil : moins de 50 salariés.",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ],
+              "note": "Précision documentaire."
             }
           ]
         },
@@ -12850,7 +12927,8 @@
           "firstSeen": "2026-12-26",
           "lastChanged": "2026-12-26",
           "sourceIds": [
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2026-12-28-courrier-petites-entreprises"
           ],
           "history": [
             {
@@ -12950,6 +13028,236 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-26-capitalisation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-controles-fiscal-social-separes",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Contrôles fiscaux et sociaux séparés",
+          "detail": "Interdiction de leur simultanéité.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-delai-minimal-controles",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Délai minimal entre contrôles",
+          "detail": "Délai inscrit dans la loi, non chiffré.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-mise-en-demeure-bonne-foi",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Mise en demeure avant sanction",
+          "detail": "Pour les manquements de bonne foi.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-apesa-tous-tribunaux",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Généralisation du dispositif APESA",
+          "detail": "Soutien psychologique gratuit dans tous les tribunaux de commerce.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-deux-normes-supprimees",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Deux normes supprimées par création",
+          "detail": "Règle de simplification proposée aux petites entreprises.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-loi-annuelle-abrogation",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Loi annuelle d’abrogation",
+          "detail": "Suppression des textes inutiles.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-publication-delais-paiement",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Publication des délais de paiement",
+          "detail": "Pour chaque administration.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-interets-retard-garantis",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Intérêts de retard garantis",
+          "detail": "Versement garanti lors des retards de paiement publics.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-amendes-mauvais-payeurs",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Amendes proportionnelles au chiffre d’affaires",
+          "detail": "Pour les mauvais payeurs, notamment les grands groupes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-commande-publique-francaise-europeenne",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Priorité française et européenne dans les marchés publics",
+          "detail": "Priorité aux entreprises françaises et européennes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-28-courrier-petites-entreprises"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-28-courrier-petites-entreprises"
               ]
             }
           ]
@@ -25855,7 +26163,17 @@
           ]
         }
       ],
-      "websiteUrl": "https://glucks2027.fr/"
+      "websiteUrl": "https://glucks2027.fr/",
+      "sponsorships": [
+        {
+          "date": "2026-12-28",
+          "count": 1000,
+          "kind": "annonce",
+          "sourceIds": [
+            "leparisien-2026-12-28-glucksmann-parrainages"
+          ]
+        }
+      ]
     },
     {
       "id": "guedj",
@@ -26743,6 +27061,29 @@
           "history": [
             {
               "date": "2026-12-14",
+              "type": "ajout",
+              "sourceIds": [
+                "herlin27-nd-mon-deprogramme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "herlin-sec-policiers-civil-sous-couverture",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Policiers en civil ou sous couverture",
+          "detail": "Autorise ces interventions contre les réseaux délinquants. Complément du programme non daté, constaté aujourd’hui.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "herlin27-nd-mon-deprogramme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
               "type": "ajout",
               "sourceIds": [
                 "herlin27-nd-mon-deprogramme"
@@ -32693,6 +33034,52 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lepen-etr-protection-francais-cuba",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Protection des Français à Cuba",
+          "detail": "Demande la protection des ressortissants français après les frappes américaines, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "lcp-2026-12-28-reactions-cuba"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-reactions-cuba"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-def-securite-territoires-caraibes",
+          "themeKey": "def",
+          "subthemeKey": "def-budget",
+          "title": "Sécurité des territoires français des Caraïbes",
+          "detail": "Demande de protéger les territoires exposés à une guerre dans les Caraïbes, selon LCP ; aucun moyen chiffré.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "lcp-2026-12-28-reactions-cuba"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-reactions-cuba"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -34666,7 +35053,8 @@
           "lastChanged": "2026-06-17",
           "sourceIds": [
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "unenouvelleenergie-2026-10-03-union-europeenne"
+            "unenouvelleenergie-2026-10-03-union-europeenne",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -35413,14 +35801,15 @@
           "id": "lisnard-inst-controle-constitutionnalite",
           "themeKey": "inst",
           "subthemeKey": "inst-constitution",
-          "title": "Préambule de 1946 et Charte de l'environnement exclus du contrôle de constitutionnalité",
-          "detail": "David Lisnard propose que le contrôle de constitutionnalité porte sur « la lettre des articles de la Constitution » et que le préambule de 1946 et la Charte de l'environnement cessent de servir de normes de contrôle. Annoncé dans son discours de Bayeux le 17 juin 2026.",
+          "title": "Charte migratoire prioritaire et alternatives sur le Préambule",
+          "detail": "Privilégie une charte migratoire constitutionnelle ; conserve l’exclusion du Préambule de 1946 du contrôle comme alternative.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-06-17",
-          "lastChanged": "2026-06-17",
+          "lastChanged": "2026-12-28",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -35429,6 +35818,16 @@
               "sourceIds": [
                 "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
               ]
+            },
+            {
+              "date": "2026-12-28",
+              "type": "modification",
+              "before": "Exclusion du Préambule et de la Charte de l’environnement.",
+              "after": "Charte migratoire prioritaire ; autres voies conservées.",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ],
+              "note": "Précision documentaire."
             }
           ]
         },
@@ -35466,7 +35865,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "unenouvelleenergie-nd-generer-un-renouveau-civique"
+            "unenouvelleenergie-nd-generer-un-renouveau-civique",
+            "lcp-2026-12-28-lisnard-pouvoir"
           ],
           "history": [
             {
@@ -35489,7 +35889,8 @@
           "firstSeen": "2026-06-17",
           "lastChanged": "2026-06-17",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -35512,7 +35913,8 @@
           "firstSeen": "2026-06-17",
           "lastChanged": "2026-06-17",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "lcp-2026-12-28-lisnard-pouvoir"
           ],
           "history": [
             {
@@ -35528,14 +35930,15 @@
           "id": "lisnard-inst-retour-septennat",
           "themeKey": "inst",
           "subthemeKey": "inst-parlement",
-          "title": "Retour au septennat",
-          "detail": "David Lisnard propose de revenir à un mandat présidentiel de sept ans. Annoncé dans son discours de Bayeux le 17 juin 2026.",
+          "title": "Septennat renouvelable une fois",
+          "detail": "Propose un mandat présidentiel de sept ans, renouvelable une fois, dans son entretien du 28 décembre rapporté par l’AFP.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-06-17",
-          "lastChanged": "2026-06-17",
+          "lastChanged": "2026-12-28",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "afp-2026-12-28-lisnard-septennat"
           ],
           "history": [
             {
@@ -35544,6 +35947,16 @@
               "sourceIds": [
                 "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
               ]
+            },
+            {
+              "date": "2026-12-28",
+              "type": "modification",
+              "before": "Sept ans ; renouvellement non précisé.",
+              "after": "Renouvelable une fois.",
+              "sourceIds": [
+                "afp-2026-12-28-lisnard-septennat"
+              ],
+              "note": "Précision documentaire."
             }
           ]
         },
@@ -35559,7 +35972,8 @@
           "lastChanged": "2026-06-17",
           "sourceIds": [
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard"
+            "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -35576,13 +35990,14 @@
           "themeKey": "inst",
           "subthemeKey": "inst-referendum",
           "title": "Révision de la Constitution directement par référendum",
-          "detail": "David Lisnard propose que la Constitution puisse, à terme, être révisée directement par référendum, et qu'une loi censurée par le Conseil constitutionnel sur le fondement du préambule puisse être adoptée par référendum. Annoncé dans son discours de Bayeux le 17 juin 2026.",
+          "detail": "David Lisnard propose que la Constitution puisse, à terme, être révisée directement par référendum, et qu'une loi censurée par le Conseil constitutionnel sur le fondement du préambule puisse être adoptée par référendum. Annoncé dans son discours de Bayeux le 17 juin 2026. Le 28 décembre : article 89 d’abord, article 11 à défaut, puis texte constituant en dernier recours.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-06-17",
-          "lastChanged": "2026-06-17",
+          "lastChanged": "2026-12-28",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -35591,6 +36006,16 @@
               "sourceIds": [
                 "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
               ]
+            },
+            {
+              "date": "2026-12-28",
+              "type": "modification",
+              "before": "Procédure non hiérarchisée.",
+              "after": "89, puis 11, puis texte constituant.",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ],
+              "note": "Précision documentaire."
             }
           ]
         },
@@ -35599,14 +36024,15 @@
           "themeKey": "inst",
           "subthemeKey": "inst-referendum",
           "title": "Référendum d'initiative populaire avec vote garanti",
-          "detail": "David Lisnard propose d'instituer un référendum d'initiative populaire « praticable, avec un seuil de signatures atteignable et, au terme du délai, un vote garanti ». Annoncé dans son discours de Bayeux le 17 juin 2026.",
+          "detail": "David Lisnard propose d'instituer un référendum d'initiative populaire « praticable, avec un seuil de signatures atteignable et, au terme du délai, un vote garanti ». Annoncé dans son discours de Bayeux le 17 juin 2026. L’entretien du 28 décembre précise un quorum de moitié des électeurs et une représentativité territoriale et démographique.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-06-17",
-          "lastChanged": "2026-06-17",
+          "lastChanged": "2026-12-28",
           "sourceIds": [
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "unenouvelleenergie-2026-10-03-referendums"
+            "unenouvelleenergie-2026-10-03-referendums",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -35615,6 +36041,16 @@
               "sourceIds": [
                 "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
               ]
+            },
+            {
+              "date": "2026-12-28",
+              "type": "modification",
+              "before": "Quorum non précisé.",
+              "after": "Quorum : moitié des électeurs.",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ],
+              "note": "Précision documentaire."
             }
           ]
         },
@@ -35653,7 +36089,8 @@
           "lastChanged": "2026-06-17",
           "sourceIds": [
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "reuters-2026-12-13-lisnard-lyon"
+            "reuters-2026-12-13-lisnard-lyon",
+            "lcp-2026-12-28-lisnard-pouvoir"
           ],
           "history": [
             {
@@ -36410,7 +36847,8 @@
           "lastChanged": "2026-07-04",
           "sourceIds": [
             "davidlisnard-2026-07-04-grand-meeting-saint-raphael",
-            "unenouvelleenergie-2026-08-18-responsabilite-magistrats"
+            "unenouvelleenergie-2026-08-18-responsabilite-magistrats",
+            "grandcontinent-2026-12-28-lisnard-presidence"
           ],
           "history": [
             {
@@ -37264,6 +37702,169 @@
               "type": "ajout",
               "sourceIds": [
                 "valeurs-actuelles-2026-12-16-lisnard-ecole"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-imm-charte-migratoire-constitution",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Charte migratoire constitutionnelle",
+          "detail": "Inscription au Préambule pour permettre des quotas.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "grandcontinent-2026-12-28-lisnard-presidence"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fin-drh-etat",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Nomination d’un DRH de l’État",
+          "detail": "Chargé des nominations, de la réorganisation et des performances.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "grandcontinent-2026-12-28-lisnard-presidence"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fin-gouvernement-meme-lieu",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Gouvernement réuni en un lieu",
+          "detail": "Regroupement géographique du gouvernement.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "grandcontinent-2026-12-28-lisnard-presidence"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-competence-generale-communes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Clause de compétence générale des communes",
+          "detail": "Garantie de cette compétence communale.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "grandcontinent-2026-12-28-lisnard-presidence"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "grandcontinent-2026-12-28-lisnard-presidence"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-ordonnances-ete-2027",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Ordonnances dès l’été 2027",
+          "detail": "Pour les comptes publics et la levée de contraintes économiques, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "lcp-2026-12-28-lisnard-pouvoir",
+            "afp-2026-12-28-lisnard-septennat"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-lisnard-pouvoir",
+                "afp-2026-12-28-lisnard-septennat"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-maintien-recours-49-3",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Maintien du recours au 49.3",
+          "detail": "Conserve cet outil constitutionnel, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "lcp-2026-12-28-lisnard-pouvoir"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-lisnard-pouvoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-voile-petites-filles",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Interdiction du voile pour les petites filles",
+          "detail": "Dans l’espace public, selon son entretien rapporté par l’AFP ; âge précis non indiqué.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "afp-2026-12-28-lisnard-septennat"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "afp-2026-12-28-lisnard-septennat"
               ]
             }
           ]
@@ -45049,6 +45650,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "melenchon-etr-onu-arret-frappes-cuba",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Initiative française à l’ONU sur Cuba",
+          "detail": "Demande une intervention française à l’ONU pour arrêter les frappes américaines et isoler Donald Trump, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "lcp-2026-12-28-reactions-cuba"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-reactions-cuba"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -49573,6 +50197,29 @@
               "type": "ajout",
               "sourceIds": [
                 "bfm-2026-12-15-direct-presidentielle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-etr-saisine-conseil-securite-cuba",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Saisine du Conseil de sécurité sur Cuba",
+          "detail": "Demande que la France condamne les frappes et saisisse le Conseil de sécurité de l’ONU, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "lcp-2026-12-28-reactions-cuba"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-reactions-cuba"
               ]
             }
           ]
@@ -85547,6 +86194,16 @@
             "sourceIds": [
               "parisien-2026-12-09-tondelier-49-3"
             ]
+          },
+          "lisnard": {
+            "value": -2,
+            "note": "Maintient la possibilité du 49.3.",
+            "measureIds": [
+              "lisnard-inst-maintien-recours-49-3"
+            ],
+            "sourceIds": [
+              "lcp-2026-12-28-lisnard-pouvoir"
+            ]
           }
         }
       },
@@ -103860,9 +104517,104 @@
       "sourceIds": [
         "leparisien-2026-12-27-glucksmann-europe"
       ]
+    },
+    {
+      "id": "evt-lisnard-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "lisnard"
+      ],
+      "text": "Présente ses modalités de gouvernement dans l’entretien au Grand Continent publié le 28 décembre, rapporté par LCP.",
+      "quote": "« Je gouvernerai largement par ordonnances »",
+      "sourceIds": [
+        "lcp-2026-12-28-lisnard-pouvoir"
+      ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "S’exprime au rassemblement parisien de soutien à Cuba du 28 décembre, selon l’AFP.",
+      "quote": "« vous êtes la forteresse de Cuba »",
+      "sourceIds": [
+        "afp-2026-12-28-manifestations-cuba"
+      ]
+    },
+    {
+      "id": "evt-roussel-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "roussel"
+      ],
+      "text": "Critique à Amiens la réaction présidentielle aux frappes américaines sur Cuba le 28 décembre, selon l’AFP.",
+      "quote": "« pas du tout à la hauteur »",
+      "sourceIds": [
+        "afp-2026-12-28-manifestations-cuba"
+      ]
+    },
+    {
+      "id": "evt-glucksmann-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "glucksmann"
+      ],
+      "text": "Appelle la France et l’Europe à condamner l’attaque contre Cuba le 28 décembre, message rapporté par LCP.",
+      "quote": "« rejeter sans réserve »",
+      "sourceIds": [
+        "lcp-2026-12-28-reactions-cuba"
+      ]
+    },
+    {
+      "id": "evt-philippe-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "philippe"
+      ],
+      "text": "Demande une saisine française de l’ONU après les frappes sur Cuba le 28 décembre, message rapporté par LCP.",
+      "quote": "« saisir le Conseil »",
+      "sourceIds": [
+        "lcp-2026-12-28-reactions-cuba"
+      ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Appelle à condamner l’attaque contre Cuba le 28 décembre, message rapporté par LCP.",
+      "quote": "« condamner les frappes américaines »",
+      "sourceIds": [
+        "lcp-2026-12-28-reactions-cuba"
+      ]
+    },
+    {
+      "id": "evt-villepin-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "villepin"
+      ],
+      "text": "Conteste la légalité des frappes sur Cuba le 28 décembre, message rapporté par LCP.",
+      "quote": "« contraires au droit international »",
+      "sourceIds": [
+        "lcp-2026-12-28-reactions-cuba"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-28",
+      "text": "Veille du 28 décembre depuis le journal du 27, avec recherche web en direct et ouverture des sources le jour même. Mesures : 22 ajouts, Attal 10, Lisnard 7, Herlin 1, Mélenchon 1, Philippe 1 et Le Pen 2. Attal : courrier aux petites entreprises rédigé le 11 décembre, publié le 28 ; ajouts datés du courrier, sans annonce du jour supposée. Répit fiscal précisé avec historique du jour ; les modalités déjà suivies ne sont pas dupliquées. La page logement du 28 confirme cinq mesures existantes. La présentation générale de la CSG ne suffit pas à supprimer le plafond salarial précédemment documenté. Lisnard : entretien original au Grand Continent, recoupé avec LCP et AFP/Boursorama. Quatre mesures précisées avec historique ; sept compléments isolés. Les solutions constitutionnelles décrites sont celles souhaitées par le candidat, sans validation juridique par la rédaction. Les clauses et objectifs déjà suivis reçoivent des confirmations. La réponse sur la cohabitation ne constitue pas un engagement explicite de démission. Herlin : complément ciblé du programme non daté sur la police, daté du constat documentaire ; aucune nouvelle annonce politique supposée. Cuba : LCP et AFP/Boursorama ouverts ; seules les demandes précises des candidats sont transformées en mesures. La demande de convocation urgente attribuée à Stéphane Peu ne devient pas une proposition personnelle de Roussel. Campagne : sept déclarations, Lisnard, Mélenchon, Roussel, Glucksmann, Philippe, Le Pen et Villepin ; premières de la semaine du 28 décembre. Les messages X inaccessibles sont cités d’après les articles ouverts, avec attribution explicite. Parrainages : Glucksmann, 1 000 promesses annoncées par son pôle parrainages dans Le Parisien du 28, au nombre cité pour « plus de 1 000 ». Ce relevé n’est pas un décompte officiel et ne produit aucun événement de franchissement des 500 validés. Pages de parrainage de Zemmour et accueil de Legendre examinés ; aucun autre chiffre daté établi. Questionnaire : deux positions de banque pour Lisnard ; rotation institutions, travail et entreprises, fiscalité, finances publiques, sécurité, logement, immigration, défense et diplomatie. Une procédure annoncée pour sa révision ne prouve pas une obligation de référendum pour toutes les révisions futures. Aucun énoncé ni version modifié. Revue complémentaire : Becht, Bertrand, Herlin, Legendre, Philippot, Zemmour et Agnelli, accueils, actualités ou pages de programme ouvertes ; Chevé et Rohou, accueils téléchargés et lus après échec du lecteur web. Aucun autre changement établi dans ce périmètre. Le site Nous France comporte encore des éléments de l’ancienne primaire ; aucune annonce de candidature pour 2027 n’en est déduite. Hollande, Borne, Breton, Bonnal et Lassalle : repérage nominatif ; les seuls résultats de recherche ne justifient aucun ajout. L’article du Monde sur Hollande a échoué à l’ouverture et au téléchargement exploitable : aucune citation reprise de son seul extrait de recherche. Les articles LCP consultés couvrent aussi Hollande, Faure, Tondelier et Retailleau, sans nouveau statut établi. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête ajoutée ni moyenne reprise. Agenda : info.gouv.fr actualisé le 28, dates annoncées et ouverture après décret déjà saisies ; aucune échéance recalculée. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive des 80 personnes ni des programmes. Aucun candidat, mesure, source, question ou événement supprimé ; historiques et journaux antérieurs conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-27",
       "text": "Veille du 27 décembre depuis le journal du 26, avec recherche web en direct et ouverture des documents le jour même. Mesures : 7 ajouts, Riner 4, Asselineau 2 et Roussel 1. Riner : compte rendu du meeting du 26 aux Abymes, lu dans Ouest-France et Le Monde ; eau, indemnisation liée au chlordécone, prix des produits essentiels et hymne national. Les priorités générales de santé, sécurité, emploi et pratique physique ne sont pas transformées en dispositifs précis. Asselineau : rattrapage des vœux du 25 sur la Constitution et les lieux de culte, depuis la publication de l’UPR ; les effets juridiques souhaités ne sont pas présentés comme acquis. Roussel : complément ciblé du programme non daté sur le marché de l’électricité, daté du constat documentaire ; aucune annonce nouvelle du jour supposée. Deux mesures d’Attal précisées avec historique du jour : banque nationale pour le logement et délégation d’actes. Le courrier aux pharmaciens est daté du 11 décembre et mis en ligne le 27 ; sa rédaction n’est pas datée artificiellement du jour. Six mesures existantes reçoivent une source de confirmation, sans changement de texte ni doublon. Aucune mesure supprimée ou abandonnée. Questionnaire : une position de banque ajoutée pour Roussel sur la sortie du marché européen de l’électricité. Rotation écologie, économie et prix, santé, éducation, logement, institutions, défense, Europe, diplomatie et agriculture dans le test et la banque. Prix fixes ultramarins ne signifie pas plafonnement de l’énergie ; une révision constitutionnelle particulière ne prouve pas une règle générale de référendum. Le courrier d’Attal ne justifie pas de nouvelles valeurs au-delà des positions déjà documentées. Les orientations de Saforcada contre les contraintes européennes ne constituent pas à elles seules un engagement de sortie de l’Union ou de la PAC. Aucun énoncé ni version modifié. Campagne : une déclaration de Glucksmann du 26 ajoutée, première de la semaine, depuis Le Parisien avec AFP ; message original X inaccessible, citation reprise de la presse ouverte et attribution explicite. Ses accusations contre d’autres candidats ne sont pas transformées en faits établis. Riner a déjà une déclaration cette semaine : aucune seconde entrée. Villepin : appel de 120 soutiens dans La Tribune Dimanche rapporté par BFMTV et Le Parisien, articles ouverts ; texte original inaccessible. Soutiens de personnalités, élus et responsables politiques ne constituent pas 120 promesses de parrainages, ni une alliance conclue entre candidats ; fait signalé ici sans retrait individuel déduit. Retailleau et Lisnard : passage accessible du Parisien du 27 lu ; aucune décision de retrait ou de ralliement établie, article partiellement réservé aux abonnés. Revue complémentaire : Arthaud, accueil et page du portrait France Inter du 27, sans transcription de l’audio ; Kazib, accueil, six axes et formulaire de parrainage ; Labib, accueil du NPA-R, sans attribution automatique des articles collectifs ; Markovic, page de candidature ; Saforcada, chapitres souveraineté nationale et économie/agriculture ; Lisnard, site de campagne et accueil de Nouvelle Énergie ; Villepin, accueil et index des chroniques ; Riner, accueil officiel. Aucun autre changement établi dans ces pages, sans relecture exhaustive des programmes. Polony : accueil téléchargé et lu après échec du lecteur web, sans nouvelle mesure tirée des seuls résumés. TF1info du 27 sur les coûts de campagne et décompte des candidatures du 24 ouverts ; absence de liste nominative exhaustive, pas de changement individuel déduit. Parrainages : pages d’Asselineau, Kazib et Markovic examinées ; ni objectif de 500 ni formulaire ne vaut promesse chiffrée. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Sondages : index des notices de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête ajoutée ni moyenne d’agrégateur reprise. Agenda : info.gouv.fr et Service Public ouverts, annonces du scrutin et inscription déjà saisies ; aucune échéance modifiée ni recalculée automatiquement. Cette passe poursuit la rotation hebdomadaire des journaux précédents ; elle ne vaut pas revue exhaustive des 80 personnes recensées. Tous les candidats, identifiants et historiques sont conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
