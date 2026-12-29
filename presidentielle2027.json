@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T20:06:06Z",
+  "updatedAt": "2026-12-29T20:08:20Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7581,6 +7581,85 @@
       "url": "https://www.boursorama.com/actualite-economique/actualites/plusieurs-centaines-de-manifestants-a-paris-en-soutien-a-la-resistance-cubaine-15e7a68d07996c7790cad93bc7abe92d",
       "date": "2026-12-28",
       "kind": "presse"
+    },
+    "attal-2026-12-29-courrier-immobilier": {
+      "title": "Gabriel Attal et Xavier Lépine s'adressent aux agents immobiliers",
+      "publisher": "Gabriel Attal — campagne présidentielle",
+      "url": "https://attalpresident.fr/actualites/agents-immobiliers-courrier-gabriel-attal-xavier-lepine",
+      "kind": "programme",
+      "date": "2026-12-29"
+    },
+    "attal-2026-12-29-pac-ia": {
+      "title": "Une PAC de l'intelligence artificielle : on vous explique la proposition de Gabriel Attal",
+      "publisher": "Gabriel Attal — campagne présidentielle",
+      "url": "https://attalpresident.fr/actualites/pac-de-l-ia-gabriel-attal-explication",
+      "kind": "programme",
+      "date": "2026-12-29"
+    },
+    "attal-2026-12-29-cuba-europe": {
+      "title": "Frappes américaines sur Cuba : Gabriel Attal veut une Europe capable de peser",
+      "publisher": "Gabriel Attal — campagne présidentielle",
+      "url": "https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe",
+      "kind": "programme",
+      "date": "2026-12-29"
+    },
+    "ladepeche-2026-12-29-conge-accueil": {
+      "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
+      "kind": "presse",
+      "date": "2026-12-29"
+    },
+    "ladepeche-2026-12-29-reactions-cuba": {
+      "title": "Frappes américaines contre Cuba : Trump fait la quasi-unanimité contre lui en France",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/29/frappes-americaines-contre-cuba-trump-fait-la-quasi-unanimite-contre-lui-en-france-13723074.php",
+      "kind": "presse",
+      "date": "2026-12-29"
+    },
+    "martinique1ere-2026-12-29-riner-entretien": {
+      "title": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+      "publisher": "Martinique La 1ère — France Télévisions",
+      "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+      "kind": "entretien",
+      "date": "2026-12-29"
+    },
+    "montserrat-nd-parcours-candidature": {
+      "title": "Le candidat",
+      "publisher": "Docteur France — Paul Montserrat",
+      "url": "https://www.docteur-france2027.fr/le-candidat.html",
+      "kind": "programme"
+    },
+    "montserrat-nd-programme-2027": {
+      "title": "Le programme Docteur France, chapitre par chapitre.",
+      "publisher": "Docteur France — Paul Montserrat",
+      "url": "https://www.docteur-france2027.fr/programme-2027.html",
+      "kind": "programme"
+    },
+    "montserrat-nd-reforme-medecine": {
+      "title": "Le programme",
+      "publisher": "Docteur France — Paul Montserrat",
+      "url": "https://www.docteur-france2027.fr/le-programme.html",
+      "kind": "programme"
+    },
+    "tinland-nd-programme-candidature": {
+      "title": "Serge Tinland 2027",
+      "publisher": "Serge Tinland",
+      "url": "https://www.sergetinland2027.fr/",
+      "kind": "programme"
+    },
+    "tinland-nd-biographie": {
+      "title": "Biographie",
+      "publisher": "Serge Tinland",
+      "url": "https://www.sergetinland2027.fr/biographie/",
+      "kind": "programme"
+    },
+    "tinland-2026-11-18-candidature": {
+      "title": "Candidats déclarés à l’élection présidentielle de 2027 !",
+      "publisher": "Serge Tinland — LinkedIn",
+      "url": "https://fr.linkedin.com/pulse/candidats-d%C3%A9clar%C3%A9s-%C3%A0-l%C3%A9lection-pr%C3%A9sidentielle-de-2027-serge-tinland-frkze",
+      "kind": "reseau-social",
+      "date": "2026-11-18"
     }
   },
   "candidates": [
@@ -9567,7 +9646,8 @@
           "lastChanged": "2026-09-17",
           "sourceIds": [
             "publicsenat-2026-09-17-gabriel-attal-veut-construire-les-eta",
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-12-29-cuba-europe"
           ],
           "history": [
             {
@@ -10558,13 +10638,14 @@
           "themeKey": "num",
           "subthemeKey": "num-ia",
           "title": "Gouvernance mondiale de la sécurité de l'IA",
-          "detail": "Gabriel Attal propose une gouvernance mondiale de la sécurité de l'intelligence artificielle. Mesure présentée au meeting de Lyon du 10 octobre 2026.",
+          "detail": "Propose une agence internationale de l’IA pour prévenir les risques de sécurité globale.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-11",
-          "lastChanged": "2026-10-11",
+          "lastChanged": "2026-12-29",
           "sourceIds": [
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-12-29-pac-ia"
           ],
           "history": [
             {
@@ -10572,6 +10653,16 @@
               "type": "ajout",
               "sourceIds": [
                 "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+              ]
+            },
+            {
+              "date": "2026-12-29",
+              "type": "modification",
+              "before": "Gabriel Attal propose une gouvernance mondiale de la sécurité de l'intelligence artificielle. Mesure présentée au meeting de Lyon du 10 octobre 2026.",
+              "after": "Agence internationale consacrée aux risques de sécurité globale de l’IA.",
+              "note": "Précision du dispositif ; le rattachement à l’ONU n’est pas établi par cette page.",
+              "sourceIds": [
+                "attal-2026-12-29-pac-ia"
               ]
             }
           ]
@@ -10622,7 +10713,8 @@
           "lastChanged": "2026-10-19",
           "sourceIds": [
             "attalpresident-nd-programme-de-gabriel-attal-intelligence-ar",
-            "lemonde-2026-12-04-debat-ia"
+            "lemonde-2026-12-04-debat-ia",
+            "attal-2026-12-29-pac-ia"
           ],
           "history": [
             {
@@ -11435,7 +11527,8 @@
           "firstSeen": "2026-12-10",
           "lastChanged": "2026-12-10",
           "sourceIds": [
-            "attal-2026-12-10-ia-salaires"
+            "attal-2026-12-10-ia-salaires",
+            "attal-2026-12-29-pac-ia"
           ],
           "history": [
             {
@@ -11896,7 +11989,8 @@
           "lastChanged": "2026-12-11",
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
-            "attal-2026-12-28-france-proprietaires"
+            "attal-2026-12-28-france-proprietaires",
+            "attal-2026-12-29-courrier-immobilier"
           ],
           "history": [
             {
@@ -11913,15 +12007,16 @@
           "themeKey": "log",
           "subthemeKey": "log-locatif",
           "title": "Garantie publique des loyers pour tous",
-          "detail": "Propose de remplacer la recherche d’un garant.",
+          "detail": "Propose une caution de l’État pour tous par extension de Visale, en coopération avec les professionnels immobiliers.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-12-11",
-          "lastChanged": "2026-12-11",
+          "lastChanged": "2026-12-29",
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
             "attal-2026-12-27-banque-nationale-logement",
-            "attal-2026-12-28-france-proprietaires"
+            "attal-2026-12-28-france-proprietaires",
+            "attal-2026-12-29-courrier-immobilier"
           ],
           "history": [
             {
@@ -11929,6 +12024,16 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-11-aktionnaire"
+              ]
+            },
+            {
+              "date": "2026-12-29",
+              "type": "modification",
+              "before": "Propose de remplacer la recherche d’un garant.",
+              "after": "Extension de Visale à tous, avec caution de l’État.",
+              "note": "Précision du dispositif dans le courrier du 11 décembre, publié le 29 ; pas de changement de position établi.",
+              "sourceIds": [
+                "attal-2026-12-29-courrier-immobilier"
               ]
             }
           ]
@@ -11946,7 +12051,8 @@
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
             "attal-2026-12-27-banque-nationale-logement",
-            "attal-2026-12-28-france-proprietaires"
+            "attal-2026-12-28-france-proprietaires",
+            "attal-2026-12-29-courrier-immobilier"
           ],
           "history": [
             {
@@ -11981,7 +12087,8 @@
           "sourceIds": [
             "attal-2026-12-11-aktionnaire",
             "attal-2026-12-27-banque-nationale-logement",
-            "attal-2026-12-28-france-proprietaires"
+            "attal-2026-12-28-france-proprietaires",
+            "attal-2026-12-29-courrier-immobilier"
           ],
           "history": [
             {
@@ -12430,7 +12537,8 @@
           "firstSeen": "2026-06-19",
           "lastChanged": "2026-06-19",
           "sourceIds": [
-            "attal-2026-06-19-piac"
+            "attal-2026-06-19-piac",
+            "attal-2026-12-29-pac-ia"
           ],
           "history": [
             {
@@ -12453,7 +12561,8 @@
           "firstSeen": "2026-06-19",
           "lastChanged": "2026-06-19",
           "sourceIds": [
-            "attal-2026-06-19-plan-ia"
+            "attal-2026-06-19-plan-ia",
+            "attal-2026-12-29-pac-ia"
           ],
           "history": [
             {
@@ -13258,6 +13367,52 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-28-courrier-petites-entreprises"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-log-pret-seniors-sur-logement",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Prêt aux seniors garanti par leur logement",
+          "detail": "Propose ce prêt pour financer travaux, services et transmission anticipée aux enfants.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-29-courrier-immobilier"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-29-courrier-immobilier"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-log-recouvrement-public-impayes",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Recouvrement des loyers impayés par l’État",
+          "detail": "Propose que l’État prenne en charge ce recouvrement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-29-courrier-immobilier"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-29-courrier-immobilier"
               ]
             }
           ]
@@ -44091,13 +44246,14 @@
           "themeKey": "ret",
           "subthemeKey": "ret-famille",
           "title": "Congé d'accueil de l'enfant identique et obligatoire pour les deux parents",
-          "detail": "Jean-Luc Mélenchon propose de créer un congé d'accueil de l'enfant identique et obligatoire pour les deux parents. Figure dans le programme « L'Avenir en commun » (édition 2025), section « Réaliser l’égalité entre les femmes et les hommes ».",
+          "detail": "Propose un congé d’accueil obligatoire et identique de vingt semaines par parent, remplaçant les congés maternité et paternité. Précision de Clémence Guetté rapportée par La Dépêche le 29 décembre 2026.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-03-23",
-          "lastChanged": "2026-03-23",
+          "lastChanged": "2026-12-29",
           "sourceIds": [
-            "melenchon2027-2026-03-23-laec-ch10-s1-realiser-legalite-entre"
+            "melenchon2027-2026-03-23-laec-ch10-s1-realiser-legalite-entre",
+            "ladepeche-2026-12-29-conge-accueil"
           ],
           "history": [
             {
@@ -44105,6 +44261,16 @@
               "type": "ajout",
               "sourceIds": [
                 "melenchon2027-2026-03-23-laec-ch10-s1-realiser-legalite-entre"
+              ]
+            },
+            {
+              "date": "2026-12-29",
+              "type": "modification",
+              "before": "Jean-Luc Mélenchon propose de créer un congé d'accueil de l'enfant identique et obligatoire pour les deux parents. Figure dans le programme « L'Avenir en commun » (édition 2025), section « Réaliser l’égalité entre les femmes et les hommes ».",
+              "after": "Durée de vingt semaines par parent et remplacement des deux congés actuels.",
+              "note": "Précision de la durée annoncée par la responsable du programme ; message X original inaccessible, attribution à l’article ouvert.",
+              "sourceIds": [
+                "ladepeche-2026-12-29-conge-accueil"
               ]
             }
           ]
@@ -60160,13 +60326,14 @@
           "themeKey": "eco",
           "subthemeKey": "eco-prix",
           "title": "Prix fixes sur des produits essentiels dans les outre-mer",
-          "detail": "Propose ce dispositif contre la vie chère au meeting du 26 décembre, selon Le Monde ; liste des produits et niveaux de prix non précisés.",
+          "detail": "Propose des prix fixes pour dix produits essentiels, négociés par le préfet avec les associations de consommateurs ; cite le lait et les pâtes. Précision dans l’entretien à Martinique La 1ère du 28 décembre, publié le 29.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-12-26",
-          "lastChanged": "2026-12-26",
+          "lastChanged": "2026-12-29",
           "sourceIds": [
-            "lemonde-2026-12-27-riner-guadeloupe"
+            "lemonde-2026-12-27-riner-guadeloupe",
+            "martinique1ere-2026-12-29-riner-entretien"
           ],
           "history": [
             {
@@ -60174,6 +60341,16 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-27-riner-guadeloupe"
+              ]
+            },
+            {
+              "date": "2026-12-29",
+              "type": "modification",
+              "before": "Propose ce dispositif contre la vie chère au meeting du 26 décembre, selon Le Monde ; liste des produits et niveaux de prix non précisés.",
+              "after": "Dix produits, négociation préfectorale avec les consommateurs ; lait et pâtes cités.",
+              "note": "Précision du périmètre et de la négociation ; les niveaux de prix ne sont pas publiés.",
+              "sourceIds": [
+                "martinique1ere-2026-12-29-riner-entretien"
               ]
             }
           ]
@@ -60197,6 +60374,121 @@
               "type": "ajout",
               "sourceIds": [
                 "ouestfrance-2026-12-27-riner-meeting-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-edu-poles-universitaires-outremer",
+          "themeKey": "edu",
+          "subthemeKey": "edu-sup",
+          "title": "Développement de pôles universitaires ultramarins",
+          "detail": "Propose ces pôles pour permettre aux jeunes d’étudier sur leur territoire.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "martinique1ere-2026-12-29-riner-entretien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "martinique1ere-2026-12-29-riner-entretien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-edu-poles-formation-outremer",
+          "themeKey": "edu",
+          "subthemeKey": "edu-pro",
+          "title": "Développement de pôles de formation ultramarins",
+          "detail": "Propose ces structures pour permettre aux jeunes de travailler et entreprendre localement.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "martinique1ere-2026-12-29-riner-entretien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "martinique1ere-2026-12-29-riner-entretien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-sec-tracabilite-argent-narcotrafic",
+          "themeKey": "sec",
+          "subthemeKey": "sec-criminalite",
+          "title": "Traçabilité renforcée des flux financiers du narcotrafic",
+          "detail": "Propose de renforcer les systèmes de suivi de l’argent des réseaux.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "martinique1ere-2026-12-29-riner-entretien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "martinique1ere-2026-12-29-riner-entretien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-sec-scanners-drones-frontieres",
+          "themeKey": "sec",
+          "subthemeKey": "sec-criminalite",
+          "title": "Scanners et drones aux frontières contre le trafic d’armes",
+          "detail": "Propose des contrôles renforcés en mer, à terre et dans les airs.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "martinique1ere-2026-12-29-riner-entretien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "martinique1ere-2026-12-29-riner-entretien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-etr-reunion-onu-cuba",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Réunion d’urgence avec l’ONU sur Cuba",
+          "detail": "Demande une initiative française et l’ouverture immédiate d’un dialogue.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "martinique1ere-2026-12-29-riner-entretien"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "martinique1ere-2026-12-29-riner-entretien"
               ]
             }
           ]
@@ -71553,6 +71845,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "villepin-etr-sanctions-concertees-cuba",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Sanctions concertées après les frappes à Cuba",
+          "detail": "Propose une concertation avec les pays du Sud global pour enrayer l’escalade, selon La Dépêche.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "ladepeche-2026-12-29-reactions-cuba"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "ladepeche-2026-12-29-reactions-cuba"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://lafrancehumaniste.fr/",
@@ -72965,6 +73280,487 @@
           ]
         }
       ]
+    },
+    {
+      "id": "montserrat",
+      "firstName": "Paul",
+      "lastName": "Montserrat",
+      "sortName": "montserrat",
+      "party": "Sans étiquette",
+      "partyShort": "SE",
+      "status": "declare",
+      "statusDate": "2025-12-13",
+      "statusSourceIds": [
+        "montserrat-nd-parcours-candidature"
+      ],
+      "statusHistory": [
+        {
+          "date": "2025-12-13",
+          "status": "declare",
+          "note": "Déclaration du 13 décembre 2025 à Marmande explicitement datée dans sa biographie de campagne ; rattrapage du recensement le 29 décembre 2026.",
+          "sourceIds": [
+            "montserrat-nd-parcours-candidature"
+          ]
+        }
+      ],
+      "bio": "Paul Montserrat est cardiologue dans la région bordelaise. Il porte la démarche sans étiquette Docteur France 2027 et a été candidat aux sénatoriales de Gironde en 2026.",
+      "currentRoles": [
+        "Cardiologue"
+      ],
+      "websiteUrl": "https://www.docteur-france2027.fr/",
+      "programmeUrl": "https://www.docteur-france2027.fr/programme-2027.html",
+      "measures": [
+        {
+          "id": "montserrat-san-master-medecine-cinq-ans",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Master de médecine en cinq ans",
+          "detail": "Propose une formation avec théorie en ligne, IA et pratique dès la première année.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-reforme-medecine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-reforme-medecine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-san-formation-20000-30000-medecins",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Formation de 20 000 à 30 000 étudiants en médecine par an",
+          "detail": "Objectif dès la première promotion de sa réforme.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-reforme-medecine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-reforme-medecine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-san-exercice-deux-ans-territoires",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Deux années d’exercice en territoire prioritaire",
+          "detail": "Obligation après le master, avant la liberté d’installation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-reforme-medecine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-reforme-medecine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-san-suppression-ars",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Suppression des ARS",
+          "detail": "Propose de supprimer les agences régionales de santé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-reforme-medecine"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-reforme-medecine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-fis-is-20-pour-cent",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Impôt sur les sociétés ramené à 20 %",
+          "detail": "Baisse du taux de 25 à 20 %.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-eco-bons-locaux-150-euros",
+          "themeKey": "eco",
+          "subthemeKey": "eco-salaires",
+          "title": "150 € mensuels supplémentaires sous 2 200 € nets",
+          "detail": "Bons à usage local valables trois mois, financés par transfert de charges patronales hors retraites ; lissage jusqu’à 3 000 €.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-fin-non-remplacement-100000-agents",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Non-remplacement de 100 000 fonctionnaires par an",
+          "detail": "Pendant cinq ans, hors santé, éducation et sécurité, avec redéploiements.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-inst-suppression-cese-ceser",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression du CESE et des CESER",
+          "detail": "Propose la suppression de ces instances consultatives.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-inst-vote-16-ans",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Droit de vote à 16 ans",
+          "detail": "Après au moins un mois de service civique ; vote obligatoire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-edu-renovation-un-milliard-an",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Un milliard d’euros par an pour rénover les établissements scolaires",
+          "detail": "Dès 2027, écoles, lycées et universités ; financement annoncé par la carte Vitale intelligente.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tinland",
+      "firstName": "Serge",
+      "lastName": "Tinland",
+      "sortName": "tinland",
+      "party": "Sans étiquette",
+      "partyShort": "SE",
+      "status": "declare",
+      "statusDate": "2026-11-18",
+      "statusSourceIds": [
+        "tinland-2026-11-18-candidature",
+        "tinland-nd-programme-candidature",
+        "tinland-nd-biographie"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-11-18",
+          "status": "declare",
+          "note": "Candidature attestée par sa publication du 18 novembre 2026 et recoupée sur son site ; date de l’annonce initiale non établie. Rattrapage du recensement le 29 décembre.",
+          "sourceIds": [
+            "tinland-2026-11-18-candidature",
+            "tinland-nd-programme-candidature",
+            "tinland-nd-biographie"
+          ]
+        }
+      ],
+      "bio": "Serge Tinland est essayiste et réside à Seillans, dans le Var. Il a travaillé dans la plongée professionnelle puis dans la formation aéronautique à la CCI Nice Côte d’Azur. Il se présente sans étiquette à la présidentielle de 2027.",
+      "currentRoles": [
+        "Essayiste"
+      ],
+      "websiteUrl": "https://www.sergetinland2027.fr/",
+      "programmeUrl": "https://www.sergetinland2027.fr/",
+      "measures": [
+        {
+          "id": "tinland-eur-referendum-sortie-ue",
+          "themeKey": "eur",
+          "subthemeKey": "eur-appartenance",
+          "title": "Référendum sur la sortie de l’Union européenne",
+          "detail": "Prévoit la sortie de l’Union et de l’euro si le oui l’emporte.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-inst-abrogation-49-3",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Abrogation de l’article 49.3",
+          "detail": "Propose de supprimer cette procédure constitutionnelle.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-inst-suppression-senat",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression du Sénat",
+          "detail": "Propose sa fermeture immédiate.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-def-sortie-otan",
+          "themeKey": "def",
+          "subthemeKey": "def-otan",
+          "title": "Sortie immédiate de l’OTAN",
+          "detail": "Prévoit la sortie de l’Alliance.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-ecol-fermeture-centrales",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Fermeture des centrales nucléaires",
+          "detail": "À court et moyen terme, sans dates précisées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-ecol-arret-demantelement-eolien",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-renouvelables",
+          "title": "Arrêt des implantations et démantèlement des parcs éoliens",
+          "detail": "Propose ces deux dispositions.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-eco-revenu-universel",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prestations",
+          "title": "Revenu universel de 1 800 € pour les adultes et 900 € pour les mineurs",
+          "detail": "Sans contrepartie, remplaçant les aides ; financement par hausse de TVA.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-san-soins-gratuits-personnes-fragiles",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Soins gratuits pour les personnes sans emploi, âgées ou fragiles",
+          "detail": "Propose une gratuité totale pour ces publics.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-29",
+          "lastChanged": "2026-12-29",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        }
+      ],
+      "birthYear": 1962
     }
   ],
   "questionnaire": {
@@ -76064,6 +76860,16 @@
             "sourceIds": [
               "debout-la-france-2026-10-10-projet-economie-et-travail"
             ]
+          },
+          "montserrat": {
+            "value": 2,
+            "note": "Propose leur suppression.",
+            "measureIds": [
+              "montserrat-san-suppression-ars"
+            ],
+            "sourceIds": [
+              "montserrat-nd-reforme-medecine"
+            ]
           }
         },
         "core": false
@@ -76319,6 +77125,16 @@
             ],
             "sourceIds": [
               "nationbuilder-nd-cahier-paix-et-defense-nationale"
+            ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Propose la sortie immédiate de l’Alliance.",
+            "measureIds": [
+              "tinland-def-sortie-otan"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
             ]
           }
         }
@@ -78487,6 +79303,16 @@
             "sourceIds": [
               "oumma-2026-07-02-karim-bouamrane-defie-melenchon-et-vise"
             ]
+          },
+          "tinland": {
+            "value": -2,
+            "note": "Propose la fermeture des centrales.",
+            "measureIds": [
+              "tinland-ecol-fermeture-centrales"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
+            ]
           }
         }
       },
@@ -78652,6 +79478,16 @@
             ],
             "sourceIds": [
               "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+            ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Propose l’arrêt des implantations et le démantèlement.",
+            "measureIds": [
+              "tinland-ecol-arret-demantelement-eolien"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
             ]
           }
         }
@@ -83333,6 +84169,16 @@
             "sourceIds": [
               "polony-nd-quinze-mesures-decembre-2026"
             ]
+          },
+          "montserrat": {
+            "value": 2,
+            "note": "Vise 20 000 à 30 000 étudiants formés chaque année.",
+            "measureIds": [
+              "montserrat-san-formation-20000-30000-medecins"
+            ],
+            "sourceIds": [
+              "montserrat-nd-reforme-medecine"
+            ]
           }
         }
       },
@@ -86237,6 +87083,16 @@
             "sourceIds": [
               "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
             ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Propose sa fermeture immédiate.",
+            "measureIds": [
+              "tinland-inst-suppression-senat"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
+            ]
           }
         }
       },
@@ -86339,6 +87195,16 @@
             ],
             "sourceIds": [
               "lemonde-2026-12-20-hollande-centre"
+            ]
+          },
+          "montserrat": {
+            "value": 2,
+            "note": "Propose le vote à 16 ans après un mois de service civique.",
+            "measureIds": [
+              "montserrat-inst-vote-16-ans"
+            ],
+            "sourceIds": [
+              "montserrat-nd-programme-2027"
             ]
           }
         }
@@ -87727,6 +88593,16 @@
               "les-patriotes-2026-09-15-projet-pour-la-france-2026",
               "les-patriotes-nd-projet-pour-la-france-2026-2027"
             ]
+          },
+          "riner": {
+            "value": 1,
+            "note": "Propose des prix fixes sur dix produits essentiels.",
+            "measureIds": [
+              "riner-eco-prix-fixes-produits-essentiels-outremer"
+            ],
+            "sourceIds": [
+              "martinique1ere-2026-12-29-riner-entretien"
+            ]
           }
         }
       },
@@ -88118,6 +88994,16 @@
             ],
             "sourceIds": [
               "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol"
+            ]
+          },
+          "batho": {
+            "value": 2,
+            "note": "Propose de rendre le Nutri-Score obligatoire.",
+            "measureIds": [
+              "batho-agr-nutriscore-obligatoire"
+            ],
+            "sourceIds": [
+              "batho-priorites-pleine-sante-2026-11-30"
             ]
           }
         }
@@ -104608,9 +105494,76 @@
       "sourceIds": [
         "lcp-2026-12-28-reactions-cuba"
       ]
+    },
+    {
+      "id": "evt-montserrat-candidature-2025-12-13",
+      "date": "2025-12-13",
+      "type": "candidature",
+      "candidateIds": [
+        "montserrat"
+      ],
+      "text": "Annonce sa candidature à Marmande, selon la chronologie publiée sur son site de campagne.",
+      "sourceIds": [
+        "montserrat-nd-parcours-candidature"
+      ]
+    },
+    {
+      "id": "evt-tinland-candidature-2026-11-18",
+      "date": "2026-11-18",
+      "type": "candidature",
+      "candidateIds": [
+        "tinland"
+      ],
+      "text": "Se présente comme candidat dans une publication LinkedIn datée du 18 novembre ; la date de son annonce initiale n’est pas établie.",
+      "sourceIds": [
+        "tinland-2026-11-18-candidature"
+      ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "Après les frappes à Cuba, défend une puissance européenne économique et technologique ; réaction du 28 reproduite sur son site le 29 décembre.",
+      "sourceIds": [
+        "attal-2026-12-29-cuba-europe"
+      ],
+      "quote": "« En devenant une vraie puissance technologique et économique capable de peser. Peser vraiment. »"
+    },
+    {
+      "id": "evt-retailleau-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "retailleau"
+      ],
+      "text": "À propos des frappes à Cuba, se prononce sur les frontières et les sphères d’influence, selon La Dépêche du 29 décembre.",
+      "sourceIds": [
+        "ladepeche-2026-12-29-reactions-cuba"
+      ],
+      "quote": "« On ne peut pas défendre les frontières en Ukraine et accepter ailleurs l’ingérence et le retour des sphères d’influence. »"
+    },
+    {
+      "id": "evt-riner-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "riner"
+      ],
+      "text": "Dans le journal de Martinique La 1ère du 28 décembre, demande une initiative française sur Cuba ; entretien publié le 29.",
+      "sourceIds": [
+        "martinique1ere-2026-12-29-riner-entretien"
+      ],
+      "quote": "« Il faut tout de suite instaurer un dialogue »"
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-29",
+      "text": "Veille du 29 décembre depuis le journal du 28, avec recherche web en direct et ouverture des sources le jour même. Recensement rétrospectif : deux candidatures ajoutées, Paul Montserrat et Serge Tinland, vérifiées sur leurs sites et, pour Tinland, sa publication LinkedIn datée. Montserrat : annonce du 13 décembre 2025 à Marmande explicitement datée dans sa biographie ; Tinland : attestation du 18 novembre 2026, sans date initiale d’annonce établie. Leurs biographies, liens et faits de candidature sont ajoutés ; aucune de ces annonces n’est présentée comme nouvelle aujourd’hui. Mesures : 26 ajouts, Montserrat 10, Tinland 8, Riner 5, Attal 2 et Villepin 1. Premier relevé ciblé pour Montserrat et Tinland, à poursuivre dans la rotation ; pages de programme non datées saisies au constat documentaire du jour. Attal : courrier immobilier rédigé le 11 décembre et mis en ligne le 29 ; deux compléments datés du courrier. Précisions avec historique : extension de Visale et agence internationale de l’IA ; les objectifs européens et autres dispositifs déjà suivis reçoivent des confirmations, sans doublon. Mélenchon : congé d’accueil précisé à vingt semaines par parent depuis La Dépêche, attribution à Clémence Guetté ; message X original inaccessible. Riner : entretien du 28 décembre au journal de Martinique La 1ère, publié le 29, téléchargé et lu directement après échec du lecteur web, recoupé avec La Dépêche. Prix fixes précisés avec historique ; pôles universitaires et de formation, flux du narcotrafic, contrôles et initiative onusienne isolés. Villepin : sanctions concertées documentées par La Dépêche, mesure de déclaration ; ses positions juridiques ne sont pas présentées comme des décisions établies. Campagne : trois déclarations ajoutées, Attal, Retailleau et Riner, premières de leur semaine ; les déclarations des autres candidats déjà publiées ne sont pas remplacées. Parrainages : aucun relevé national individuel daté ajouté. Le chiffre de Riner concerne seulement la Martinique et ne vaut pas total national ; les trois promesses affichées par Trajectoire ne sont pas datées. RTL relu sur l’alliance Mathieu, Legendre, Mlekuz et Damien avec La Démocratie Nouvelle : fait déjà suivi ; les 250 promesses collectives ne sont attribuées à aucun candidat individuellement, aucun nom commun définitivement choisi. Le site de Damien évoque aussi des soutiens de maires sans les assimiler à des promesses individuelles datées. Questionnaire : quatre positions du test et cinq de la banque ajoutées ; rotation santé, agriculture et alimentation, logement ultramarin, institutions, défense, écologie et numérique. Le congé de vingt semaines ne prouve pas une prolongation indemnisée jusqu’aux six mois ; l’agence IA ne prouve pas un rattachement à l’ONU. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Batho, accueil, entretien du 24, communiqué du 17 et priorité santé ; Mathieu, accueil, espace presse et tribune du 25 ; Mlekuz, accueil et programme ; Legendre, accueil ; Damien, accueil téléchargé ; Bonnal, fiche Librinova ; Rousseau, entretien Là-bas du 21 et Ouest-France du 22 août ; Barrot, article du Parisien du 4 décembre partiellement accessible. Pas d’autre mesure ou changement de statut établi dans ce périmètre. Le soutien de Rousseau à Mélenchon ne suffit pas à dater un renoncement personnel explicite. Platret et Lassalle : repérage nominatif sans proposition nouvelle vérifiable, pas d’ajout depuis les seuls extraits de recherche. Le direct de La Dépêche couvre aussi Hollande, Philippe, Le Pen, Glucksmann, Roussel, Knafo, Bardella et Tondelier ; aucune décision nouvelle de candidature, retrait ou alliance conclue déduite. Sondages : index officiel de la Commission ouvert ; dernière intention de vote Toluna du 20 déjà intégrée, les baromètres de confiance et de popularité ne sont pas ajoutés comme intentions de vote. Agenda : page info.gouv.fr actualisée le 28 relue, dates et ouverture après décret déjà saisies. Accueil du Conseil constitutionnel téléchargé et lu : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Cette passe poursuit la rotation hebdomadaire documentée ; elle ne vaut pas relecture exhaustive des 82 personnes et de tous les programmes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-28",
       "text": "Veille du 28 décembre depuis le journal du 27, avec recherche web en direct et ouverture des sources le jour même. Mesures : 22 ajouts, Attal 10, Lisnard 7, Herlin 1, Mélenchon 1, Philippe 1 et Le Pen 2. Attal : courrier aux petites entreprises rédigé le 11 décembre, publié le 28 ; ajouts datés du courrier, sans annonce du jour supposée. Répit fiscal précisé avec historique du jour ; les modalités déjà suivies ne sont pas dupliquées. La page logement du 28 confirme cinq mesures existantes. La présentation générale de la CSG ne suffit pas à supprimer le plafond salarial précédemment documenté. Lisnard : entretien original au Grand Continent, recoupé avec LCP et AFP/Boursorama. Quatre mesures précisées avec historique ; sept compléments isolés. Les solutions constitutionnelles décrites sont celles souhaitées par le candidat, sans validation juridique par la rédaction. Les clauses et objectifs déjà suivis reçoivent des confirmations. La réponse sur la cohabitation ne constitue pas un engagement explicite de démission. Herlin : complément ciblé du programme non daté sur la police, daté du constat documentaire ; aucune nouvelle annonce politique supposée. Cuba : LCP et AFP/Boursorama ouverts ; seules les demandes précises des candidats sont transformées en mesures. La demande de convocation urgente attribuée à Stéphane Peu ne devient pas une proposition personnelle de Roussel. Campagne : sept déclarations, Lisnard, Mélenchon, Roussel, Glucksmann, Philippe, Le Pen et Villepin ; premières de la semaine du 28 décembre. Les messages X inaccessibles sont cités d’après les articles ouverts, avec attribution explicite. Parrainages : Glucksmann, 1 000 promesses annoncées par son pôle parrainages dans Le Parisien du 28, au nombre cité pour « plus de 1 000 ». Ce relevé n’est pas un décompte officiel et ne produit aucun événement de franchissement des 500 validés. Pages de parrainage de Zemmour et accueil de Legendre examinés ; aucun autre chiffre daté établi. Questionnaire : deux positions de banque pour Lisnard ; rotation institutions, travail et entreprises, fiscalité, finances publiques, sécurité, logement, immigration, défense et diplomatie. Une procédure annoncée pour sa révision ne prouve pas une obligation de référendum pour toutes les révisions futures. Aucun énoncé ni version modifié. Revue complémentaire : Becht, Bertrand, Herlin, Legendre, Philippot, Zemmour et Agnelli, accueils, actualités ou pages de programme ouvertes ; Chevé et Rohou, accueils téléchargés et lus après échec du lecteur web. Aucun autre changement établi dans ce périmètre. Le site Nous France comporte encore des éléments de l’ancienne primaire ; aucune annonce de candidature pour 2027 n’en est déduite. Hollande, Borne, Breton, Bonnal et Lassalle : repérage nominatif ; les seuls résultats de recherche ne justifient aucun ajout. L’article du Monde sur Hollande a échoué à l’ouverture et au téléchargement exploitable : aucune citation reprise de son seul extrait de recherche. Les articles LCP consultés couvrent aussi Hollande, Faure, Tondelier et Retailleau, sans nouveau statut établi. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; aucune enquête ajoutée ni moyenne reprise. Agenda : info.gouv.fr actualisé le 28, dates annoncées et ouverture après décret déjà saisies ; aucune échéance recalculée. Accueil du Conseil constitutionnel téléchargé et lu après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive des 80 personnes ni des programmes. Aucun candidat, mesure, source, question ou événement supprimé ; historiques et journaux antérieurs conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
