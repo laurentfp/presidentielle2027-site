@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:08:20Z",
+  "updatedAt": "2026-12-30T20:06:10Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7660,6 +7660,57 @@
       "url": "https://fr.linkedin.com/pulse/candidats-d%C3%A9clar%C3%A9s-%C3%A0-l%C3%A9lection-pr%C3%A9sidentielle-de-2027-serge-tinland-frkze",
       "kind": "reseau-social",
       "date": "2026-11-18"
+    },
+    "equinoxe-nd-prevenir-plutot-que-guerir": {
+      "title": "Prévenir plutôt que guérir",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/prevenir-plutot-que-guerir/",
+      "kind": "programme"
+    },
+    "equinoxe-nd-alimentation-saine-locale": {
+      "title": "Une alimentation saine, locale, abordable",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/une-alimentation-saine-locale-abordable/",
+      "kind": "programme"
+    },
+    "equinoxe-nd-ne-laisser-personne-seul": {
+      "title": "Ne laisser personne seul",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/ne-laisser-personne-seul/",
+      "kind": "programme"
+    },
+    "equinoxe-nd-production-formation-emploi": {
+      "title": "Une production, une formation, un emploi",
+      "publisher": "Parti Équinoxe",
+      "url": "https://parti-equinoxe.fr/programme-2027/une-production-une-formation-un-emploi/",
+      "kind": "programme"
+    },
+    "attal-2026-12-30-courrier-buralistes": {
+      "title": "Gabriel Attal et Sandra Diniz s’adressent aux buralistes",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+      "kind": "programme",
+      "date": "2026-12-30"
+    },
+    "attal-2026-12-30-consequences-ukraine": {
+      "title": "Si la France lâchait l’Ukraine : les 4 conséquences pour les Français, selon Gabriel Attal",
+      "publisher": "Gabriel Attal — site de campagne",
+      "url": "https://attalpresident.fr/actualites/si-la-france-lachait-l-ukraine-consequences-gabriel-attal",
+      "kind": "programme",
+      "date": "2026-12-30"
+    },
+    "ladepeche-2026-12-30-direct-campagne": {
+      "title": "DIRECT. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+      "kind": "presse",
+      "date": "2026-12-30"
+    },
+    "ruches-nd-branco-signatures": {
+      "title": "Combien de signatures a Juan Branco ?",
+      "publisher": "Les Ruches Françaises",
+      "url": "https://ruches.org/juan-branco/signatures",
+      "kind": "officiel"
     }
   },
   "candidates": [
@@ -8689,7 +8740,8 @@
           "lastChanged": "2026-12-22",
           "sourceIds": [
             "attalpresident-nd-programme-de-gabriel-attal-frontieres",
-            "attal-2026-12-21-recit-ukraine"
+            "attal-2026-12-21-recit-ukraine",
+            "attal-2026-12-30-consequences-ukraine"
           ],
           "history": [
             {
@@ -9597,7 +9649,8 @@
           "lastChanged": "2026-10-19",
           "sourceIds": [
             "attalpresident-nd-programme-de-gabriel-attal-frontieres",
-            "attal-2026-12-18-ukraine-soutien"
+            "attal-2026-12-18-ukraine-soutien",
+            "attal-2026-12-30-consequences-ukraine"
           ],
           "history": [
             {
@@ -12226,7 +12279,8 @@
           "firstSeen": "2026-12-18",
           "lastChanged": "2026-12-18",
           "sourceIds": [
-            "attal-2026-12-18-ukraine-soutien"
+            "attal-2026-12-18-ukraine-soutien",
+            "attal-2026-12-30-consequences-ukraine"
           ],
           "history": [
             {
@@ -13003,7 +13057,8 @@
           "lastChanged": "2026-12-28",
           "sourceIds": [
             "attal-2026-12-26-courrier-commercants",
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2026-12-30-courrier-buralistes"
           ],
           "history": [
             {
@@ -13060,7 +13115,8 @@
           "firstSeen": "2026-12-26",
           "lastChanged": "2026-12-26",
           "sourceIds": [
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2026-12-30-courrier-buralistes"
           ],
           "history": [
             {
@@ -13083,7 +13139,8 @@
           "firstSeen": "2026-12-26",
           "lastChanged": "2026-12-26",
           "sourceIds": [
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2026-12-30-courrier-buralistes"
           ],
           "history": [
             {
@@ -13413,6 +13470,52 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-29-courrier-immobilier"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fis-pause-fiscalite-tabac-cinq-ans",
+          "themeKey": "fis",
+          "subthemeKey": "fis-consommation",
+          "title": "Pause de cinq ans sur la hausse de la fiscalité du tabac",
+          "detail": "Courrier cosigné avec Sandra Diniz le 11 décembre, publié le 30.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-30-courrier-buralistes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-30-courrier-buralistes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-sec-controles-contrebande-tabac",
+          "themeKey": "sec",
+          "subthemeKey": "sec-criminalite",
+          "title": "Renforcement des contrôles contre la contrebande de tabac",
+          "detail": "Opérations répétées aux frontières, ports et aéroports ; davantage de douaniers dans les ports à risque.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-30-courrier-buralistes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-30-courrier-buralistes"
               ]
             }
           ]
@@ -19004,6 +19107,16 @@
             }
           ]
         }
+      ],
+      "sponsorships": [
+        {
+          "date": "2026-12-24",
+          "count": 35,
+          "kind": "annonce",
+          "sourceIds": [
+            "ruches-nd-branco-signatures"
+          ]
+        }
       ]
     },
     {
@@ -21548,6 +21661,144 @@
           "history": [
             {
               "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-imm-refus-entree-casier-judiciaire",
+          "themeKey": "imm",
+          "subthemeKey": "imm-frontieres",
+          "title": "Refus d’entrée aux personnes ayant un casier judiciaire",
+          "detail": "Vise le casier judiciaire dans le pays d’origine.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-imm-maintien-emploi-coutumes",
+          "themeKey": "imm",
+          "subthemeKey": "imm-integration",
+          "title": "Maintien en France conditionné à l’emploi et au respect des coutumes",
+          "detail": "Le programme ajoute une condition d’attachement à la France.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-eco-bonus-sobriete-energie",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Bonus sur la facture d’énergie en cas de sobriété",
+          "detail": "Récompense une consommation diminuant d’une année à l’autre.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-agr-cantines-80-francais",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "80 % de produits français dans les cantines",
+          "detail": "Priorité aux producteurs régionaux et circuits courts.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-agr-cantines-50-bio",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "50 % de produits biologiques dans les cantines",
+          "detail": "Objectif du programme.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "asdecoeur-nd-programme-2027-livret"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "delmur-ecol-zero-plastique-public-2030",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Fin du plastique jetable dans les services et événements publics en 2030",
+          "detail": "Concerne administrations, cantines et événements publics.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "asdecoeur-nd-programme-2027-livret"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
               "type": "ajout",
               "sourceIds": [
                 "asdecoeur-nd-programme-2027-livret"
@@ -24668,6 +24919,98 @@
           "history": [
             {
               "date": "2026-12-19",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-ecol-referendum-orientation-nucleaire",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Référendum sur l’orientation nucléaire",
+          "detail": "À défaut d’initiative citoyenne, soumet un projet gouvernemental au vote sans prendre position personnellement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-ecol-commission-energie-cinquante-ans",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Commission d’experts sur l’approvisionnement énergétique à cinquante ans",
+          "detail": "Après clarification de la place du nucléaire, compare plusieurs stratégies.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-etr-ratification-traites-consentement",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Ratification des traités soumise au consentement citoyen",
+          "detail": "Vote obligatoire pour les implications constitutionnelles ; procédure citoyenne pour les autres traités.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "egger-nd-programme-presidentielle-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "egger-fin-budget-citoyen-alternatif",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Vote sur un budget citoyen alternatif",
+          "detail": "Présente au vote un budget issu de l’initiative populaire en alternative au budget parlementaire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "egger-nd-programme-presidentielle-2027"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
               "type": "ajout",
               "sourceIds": [
                 "egger-nd-programme-presidentielle-2027"
@@ -35917,7 +36260,8 @@
           "lastChanged": "2026-06-17",
           "sourceIds": [
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "unenouvelleenergie-nd-generer-un-renouveau-civique"
+            "unenouvelleenergie-nd-generer-un-renouveau-civique",
+            "ladepeche-2026-12-30-direct-campagne"
           ],
           "history": [
             {
@@ -40088,7 +40432,8 @@
           "firstSeen": "2026-01-22",
           "lastChanged": "2026-01-22",
           "sourceIds": [
-            "melenchon2027-2026-01-22-laec-ch13-s2-developper-les-transports"
+            "melenchon2027-2026-01-22-laec-ch13-s2-developper-les-transports",
+            "ladepeche-2026-12-30-direct-campagne"
           ],
           "history": [
             {
@@ -46761,6 +47106,420 @@
               "type": "ajout",
               "sourceIds": [
                 "equinoxe-nd-reforme-retraites"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-defenseur-sante",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Création d’un Défenseur de la santé",
+          "detail": "Peut suspendre les projets dont les risques sanitaires sont excessifs ou insuffisamment évalués.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-prevenir-plutot-que-guerir"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-prevenir-plutot-que-guerir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-bilan-prevention-pris-charge",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Prise en charge intégrale du bilan de prévention",
+          "detail": "Bilan physique et mental adapté à l’âge et aux risques, réalisable par différents professionnels.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-prevenir-plutot-que-guerir"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-prevenir-plutot-que-guerir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-interdiction-publicite-aliments",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Interdiction de publicité pour certains aliments",
+          "detail": "Vise les produits trop gras, salés, sucrés ou ultra-transformés selon les recommandations de l’Anses.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-prevenir-plutot-que-guerir"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-prevenir-plutot-que-guerir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-prix-minimum-alcool",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Prix minimum de l’alcool à 0,50 € pour 10 grammes",
+          "detail": "Avec encadrement des marges des intermédiaires et distributeurs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-prevenir-plutot-que-guerir"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-prevenir-plutot-que-guerir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-fin-derogations-pesticides",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Fin des dérogations d’urgence sur les pesticides",
+          "detail": "Accompagnement public de la transition agricole pour respecter les recommandations de l’Anses et les interdictions européennes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-prevenir-plutot-que-guerir"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-prevenir-plutot-que-guerir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-droit-alimentation-constitution",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Inscription du droit à l’alimentation durable dans la Constitution",
+          "detail": "Proposition du programme d’Équinoxe.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-alimentation-saine-locale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-alimentation-saine-locale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-experimentation-securite-sociale-alimentation",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Poursuite des expérimentations de sécurité sociale de l’alimentation",
+          "detail": "Versement mensuel utilisable en commerces conventionnés ; cotisation selon les moyens.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-alimentation-saine-locale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-alimentation-saine-locale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-taxe-sante-aliments",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Taxe « santé » sur certains produits alimentaires",
+          "detail": "Produits gras, salés, sucrés, alcoolisés et ultra-transformés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-alimentation-saine-locale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-alimentation-saine-locale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-nutriscore-obligatoire",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Nutri-Score obligatoire",
+          "detail": "Pour identifier les produits visés par la taxe.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-alimentation-saine-locale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-alimentation-saine-locale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-encadrement-marges-bio-local",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Encadrement des marges sur les produits biologiques et locaux",
+          "detail": "Transparence des marges et approvisionnements de la grande distribution.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-alimentation-saine-locale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-alimentation-saine-locale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-agr-deux-repas-vegetariens-collectif",
+          "themeKey": "agr",
+          "subthemeKey": "agr-alimentation",
+          "title": "Deux repas végétariens minimum par semaine en restauration collective",
+          "detail": "Avec davantage de produits biologiques et locaux, en préservant les apports nutritifs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-alimentation-saine-locale"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-alimentation-saine-locale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-log-batiments-publics-convivialite",
+          "themeKey": "log",
+          "subthemeKey": "log-territoires",
+          "title": "Ouverture des bâtiments publics à la convivialité",
+          "detail": "Lieux gratuits et accessibles ; usage facilité pour les associations et événements non lucratifs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-ne-laisser-personne-seul"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-ne-laisser-personne-seul"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-prescription-sociale",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Développement de la prescription sociale",
+          "detail": "Orientation vers les activités associatives pour la santé mentale et contre l’isolement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-ne-laisser-personne-seul"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-ne-laisser-personne-seul"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-san-formation-reperage-solitude",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Formation au repérage de la solitude",
+          "detail": "Concerne soignants, enseignants et agents publics en contact avec la population.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-ne-laisser-personne-seul"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-ne-laisser-personne-seul"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-num-compagnons-ia-autorisation-parents",
+          "themeKey": "num",
+          "subthemeKey": "num-mineurs",
+          "title": "Autorisation parentale pour les compagnons IA avant 16 ans",
+          "detail": "Vise les agents conversationnels simulant une relation sociale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-ne-laisser-personne-seul"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-ne-laisser-personne-seul"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-edu-apprentissage-financement-prioritaire",
+          "themeKey": "edu",
+          "subthemeKey": "edu-pro",
+          "title": "Financement prioritaire de l’apprentissage stratégique",
+          "detail": "Bonification pour les formations répondant aux compétences de demain.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-production-formation-emploi"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-production-formation-emploi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-edu-certifications-competences-transition",
+          "themeKey": "edu",
+          "subthemeKey": "edu-pro",
+          "title": "Priorité aux compétences de transition dans les certifications",
+          "detail": "France Compétences leur réserverait une part significative des certifications accordées ou renouvelées.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-production-formation-emploi"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-production-formation-emploi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mikolajczak-edu-socle-transition-taxe-apprentissage",
+          "themeKey": "edu",
+          "subthemeKey": "edu-pro",
+          "title": "Socle de transition conditionnant le solde de la taxe d’apprentissage",
+          "detail": "Inclut l’usage éclairé de l’IA ; seuls les établissements l’intégrant recevraient ce solde.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "equinoxe-nd-production-formation-emploi"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "equinoxe-nd-production-formation-emploi"
               ]
             }
           ]
@@ -81209,6 +81968,16 @@
             "sourceIds": [
               "reussirensemble-nd-programme-agriculture"
             ]
+          },
+          "mikolajczak": {
+            "value": 1,
+            "note": "Soutient les expérimentations territoriales, sans généralisation nationale précisée.",
+            "measureIds": [
+              "mikolajczak-agr-experimentation-securite-sociale-alimentation"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-alimentation-saine-locale"
+            ]
           }
         }
       },
@@ -88016,6 +88785,16 @@
             "sourceIds": [
               "bvoltaire-2026-09-13-nous-sommes-en-train-de-manquer"
             ]
+          },
+          "mikolajczak": {
+            "value": 1,
+            "note": "Inclut l’IA dans un socle conditionnant le financement des établissements.",
+            "measureIds": [
+              "mikolajczak-edu-socle-transition-taxe-apprentissage"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-production-formation-emploi"
+            ]
           }
         }
       },
@@ -88820,6 +89599,26 @@
             "sourceIds": [
               "nouspresident-2026-10-07-pour-une-exception-agriculturelle"
             ]
+          },
+          "mikolajczak": {
+            "value": 1,
+            "note": "Souhaite davantage de bio en restauration collective, sans pourcentage.",
+            "measureIds": [
+              "mikolajczak-agr-deux-repas-vegetariens-collectif"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-alimentation-saine-locale"
+            ]
+          },
+          "delmur": {
+            "value": 2,
+            "note": "Fixe un objectif de 50 % de bio dans les cantines.",
+            "measureIds": [
+              "delmur-agr-cantines-50-bio"
+            ],
+            "sourceIds": [
+              "asdecoeur-nd-programme-2027-livret"
+            ]
           }
         }
       },
@@ -89005,6 +89804,16 @@
             "sourceIds": [
               "batho-priorites-pleine-sante-2026-11-30"
             ]
+          },
+          "mikolajczak": {
+            "value": 2,
+            "note": "Rend le Nutri-Score obligatoire.",
+            "measureIds": [
+              "mikolajczak-agr-nutriscore-obligatoire"
+            ],
+            "sourceIds": [
+              "equinoxe-nd-alimentation-saine-locale"
+            ]
           }
         }
       },
@@ -89130,6 +89939,16 @@
             ],
             "sourceIds": [
               "lafrancehumaniste-2026-02-26-souverainete-agricole-alimentaire"
+            ]
+          },
+          "delmur": {
+            "value": 2,
+            "note": "Fixe 80 % de produits français dans les cantines.",
+            "measureIds": [
+              "delmur-agr-cantines-80-francais"
+            ],
+            "sourceIds": [
+              "asdecoeur-nd-programme-2027-livret"
             ]
           }
         }
@@ -105560,6 +106379,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-30",
+      "text": "Veille du 30 décembre depuis le journal du 29, avec recherche web en direct et ouverture des sources le jour même. Mesures : 30 ajouts, Mikolajczak 18, Egger 4, Delmur 6 et Attal 2. Mikolajczak : compléments ciblés sur prévention, alimentation, lien social et formation, depuis quatre fiches officielles. Egger : compléments ciblés du PDF sur énergie, traités et budget citoyen alternatif. Delmur : immigration, sobriété, cantines et plastique depuis le PDF téléchargé et lu directement après échec du lecteur web. Ces programmes ne portent pas de date précise vérifiée : saisie au constat documentaire, sans annonce nouvelle du jour supposée ; leur relecture reste à poursuivre par rotation. Attal : courrier aux buralistes rédigé le 11 décembre et publié le 30, deux ajouts datés du courrier ; trois mesures déjà suivies confirmées. L’idée de Sandra Diniz sur l’affectation des taxes à la prévention n’est pas transformée en engagement personnel d’Attal. Sa page Ukraine du 30 confirme soutien, avoirs gelés et effort de défense, sans nouvelle mesure. Lisnard et Mélenchon : provinces et SNCF déjà suivies, source de confirmation ajoutée depuis le direct de La Dépêche ; messages X originaux inaccessibles. Questionnaire : une position du test et cinq de la banque ajoutées ; rotation agriculture/alimentation, santé, éducation, numérique, institutions, écologie, immigration et finances publiques. Une expérimentation alimentaire ne vaut pas généralisation nationale ; la restriction de publicité sur certains aliments ne prouve pas l’interdiction de toute publicité alimentaire destinée aux enfants ; le socle comprenant l’IA ne concerne explicitement que les établissements recevant le solde de la taxe d’apprentissage. Aucun énoncé ni version modifié. Revue complémentaire : Dubuisson, accueil, actualités, sommaire et dossiers santé, agriculture/eau, référendum, orientations générales ou mesures déjà suivies ; Egger, accueil et page de programme ; Branco, accueil, présentation du projet et parrainages ; Chevé, accueil téléchargé et lu directement après échec du lecteur ; Dupont-Aignan et Zemmour, accueils. Aucun autre changement de mesure établi sur ces pages. Le site de Roussel n’a pas pu être ouvert ; aucune donnée tirée de cet échec. Presse ouverte : Le Parisien du 30 sur Thevenot, maintien d’Attal confirmé sans candidature officielle validée ni nouvel accord ; article sur Léaument, soutiens citoyens non assimilés à des parrainages d’élus. Ouest-France du 29 confirme les mille promesses de Glucksmann déjà suivies. Les deux états des lieux LCP actualisés le 30 couvrent aussi Arthaud, Asselineau, Batho, Becht, Bertrand, Billetdoux, Borne, Breton, Collovati, Durif, Kazib, Labib, Lalanne, Lassalle, Legendre, Le Maire, Le Pen, Lisnard, Markovic, Mathieu, Mlekuz, Philippe, Philippot, Pigasse, Platret, Polony, Retailleau, Riner, Rohou, Roussel, Tondelier, Villepin et Hollande. Aucun changement de statut établi. Le récapitulatif LCP mentionne mille promesses pour Retailleau et 400 pour Le Pen sans date précise d’annonce dans son texte : pas de relevé daté artificiellement du jour. Les chiffres de 2022 et les annonces non chiffrées ne sont pas saisis ; Un premier relevé ajouté pour Branco : 35 promesses au 24 décembre, d’après sa page officielle relue le 27 ; il ne s’agit pas d’un décompte validé. Le dossier primaire « Juan BRANCO aux débats présidentiels », daté du 15 décembre, décrit un état plus ancien au 9 décembre, non présenté comme une annonce du jour. Aucun événement de campagne ajouté, les candidats concernés ayant déjà une déclaration cette semaine ou aucun propos personnel nouveau vérifié. Sondages : index officiel de la Commission ouvert ; dernière intention de vote Toluna du 20 déjà intégrée. Classements de personnalités, baromètres de confiance et jugement des artisans sur l’aptitude à répondre à leurs enjeux ne sont pas des intentions de vote, aucune enquête ajoutée. Agenda : info.gouv.fr actualisé le 28 relu, dates et ouverture après décret déjà saisies ; aucune échéance recalculée. Accueil du Conseil constitutionnel téléchargé et lu directement : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Cette passe poursuit la rotation hebdomadaire ; elle ne vaut pas revue exhaustive des 82 personnes et de tous les programmes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné au validateur."
+    },
     {
       "date": "2026-12-29",
       "text": "Veille du 29 décembre depuis le journal du 28, avec recherche web en direct et ouverture des sources le jour même. Recensement rétrospectif : deux candidatures ajoutées, Paul Montserrat et Serge Tinland, vérifiées sur leurs sites et, pour Tinland, sa publication LinkedIn datée. Montserrat : annonce du 13 décembre 2025 à Marmande explicitement datée dans sa biographie ; Tinland : attestation du 18 novembre 2026, sans date initiale d’annonce établie. Leurs biographies, liens et faits de candidature sont ajoutés ; aucune de ces annonces n’est présentée comme nouvelle aujourd’hui. Mesures : 26 ajouts, Montserrat 10, Tinland 8, Riner 5, Attal 2 et Villepin 1. Premier relevé ciblé pour Montserrat et Tinland, à poursuivre dans la rotation ; pages de programme non datées saisies au constat documentaire du jour. Attal : courrier immobilier rédigé le 11 décembre et mis en ligne le 29 ; deux compléments datés du courrier. Précisions avec historique : extension de Visale et agence internationale de l’IA ; les objectifs européens et autres dispositifs déjà suivis reçoivent des confirmations, sans doublon. Mélenchon : congé d’accueil précisé à vingt semaines par parent depuis La Dépêche, attribution à Clémence Guetté ; message X original inaccessible. Riner : entretien du 28 décembre au journal de Martinique La 1ère, publié le 29, téléchargé et lu directement après échec du lecteur web, recoupé avec La Dépêche. Prix fixes précisés avec historique ; pôles universitaires et de formation, flux du narcotrafic, contrôles et initiative onusienne isolés. Villepin : sanctions concertées documentées par La Dépêche, mesure de déclaration ; ses positions juridiques ne sont pas présentées comme des décisions établies. Campagne : trois déclarations ajoutées, Attal, Retailleau et Riner, premières de leur semaine ; les déclarations des autres candidats déjà publiées ne sont pas remplacées. Parrainages : aucun relevé national individuel daté ajouté. Le chiffre de Riner concerne seulement la Martinique et ne vaut pas total national ; les trois promesses affichées par Trajectoire ne sont pas datées. RTL relu sur l’alliance Mathieu, Legendre, Mlekuz et Damien avec La Démocratie Nouvelle : fait déjà suivi ; les 250 promesses collectives ne sont attribuées à aucun candidat individuellement, aucun nom commun définitivement choisi. Le site de Damien évoque aussi des soutiens de maires sans les assimiler à des promesses individuelles datées. Questionnaire : quatre positions du test et cinq de la banque ajoutées ; rotation santé, agriculture et alimentation, logement ultramarin, institutions, défense, écologie et numérique. Le congé de vingt semaines ne prouve pas une prolongation indemnisée jusqu’aux six mois ; l’agence IA ne prouve pas un rattachement à l’ONU. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Batho, accueil, entretien du 24, communiqué du 17 et priorité santé ; Mathieu, accueil, espace presse et tribune du 25 ; Mlekuz, accueil et programme ; Legendre, accueil ; Damien, accueil téléchargé ; Bonnal, fiche Librinova ; Rousseau, entretien Là-bas du 21 et Ouest-France du 22 août ; Barrot, article du Parisien du 4 décembre partiellement accessible. Pas d’autre mesure ou changement de statut établi dans ce périmètre. Le soutien de Rousseau à Mélenchon ne suffit pas à dater un renoncement personnel explicite. Platret et Lassalle : repérage nominatif sans proposition nouvelle vérifiable, pas d’ajout depuis les seuls extraits de recherche. Le direct de La Dépêche couvre aussi Hollande, Philippe, Le Pen, Glucksmann, Roussel, Knafo, Bardella et Tondelier ; aucune décision nouvelle de candidature, retrait ou alliance conclue déduite. Sondages : index officiel de la Commission ouvert ; dernière intention de vote Toluna du 20 déjà intégrée, les baromètres de confiance et de popularité ne sont pas ajoutés comme intentions de vote. Agenda : page info.gouv.fr actualisée le 28 relue, dates et ouverture après décret déjà saisies. Accueil du Conseil constitutionnel téléchargé et lu : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif de ses publications. Cette passe poursuit la rotation hebdomadaire documentée ; elle ne vaut pas relecture exhaustive des 82 personnes et de tous les programmes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné."
