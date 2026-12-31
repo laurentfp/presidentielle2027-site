@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:06:10Z",
+  "updatedAt": "2026-12-31T20:05:40Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7711,6 +7711,53 @@
       "publisher": "Les Ruches Françaises",
       "url": "https://ruches.org/juan-branco/signatures",
       "kind": "officiel"
+    },
+    "villepin-nd-programme-chapitre-10": {
+      "title": "Retrouvons notre levier d’Archimède européen !",
+      "publisher": "La France Humaniste",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "kind": "programme"
+    },
+    "villepin-nd-programme-chapitre-11": {
+      "title": "Protégeons les Français, portons la voix de la France au service d’un ordre mondial multilatéral",
+      "publisher": "La France Humaniste",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+      "kind": "programme"
+    },
+    "attal-2026-12-31-courrier-psychologues": {
+      "title": "Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre s'adressent aux psychologues",
+      "publisher": "Attal Président",
+      "url": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+      "kind": "programme",
+      "date": "2026-12-31"
+    },
+    "attal-2026-12-30-video-justice": {
+      "title": "« Attal qui vire tout le papier du tribunal ?? » : dans une vidéo, Gabriel Attal veut juger plus vite",
+      "publisher": "Attal Président",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-video-tribunal-justice-plus-rapide",
+      "kind": "programme",
+      "date": "2026-12-30"
+    },
+    "attal-2026-12-31-video-proprietaire": {
+      "title": "« Attal qui corrige mes résolutions pour 2027 ?? » : une vidéo pour devenir propriétaire",
+      "publisher": "Attal Président",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-video-resolutions-devenir-proprietaire",
+      "kind": "programme",
+      "date": "2026-12-31"
+    },
+    "leparisien-2026-12-31-direct-presidentielle": {
+      "title": "DIRECT. Présidentielle : Marine Le Pen souhaite une «renaissance de la France» lors de ses voeux pour 2027",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
+      "kind": "presse",
+      "date": "2026-12-31"
+    },
+    "sudradio-2026-12-31-voeux-candidats": {
+      "title": "\"Hâte de 2027\" avec Mélenchon ? Hollande dans la place ? Les voeux des candidats en vue de la Présidentielle",
+      "publisher": "Sud Radio",
+      "url": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle",
+      "kind": "presse",
+      "date": "2026-12-31"
     }
   },
   "candidates": [
@@ -11077,7 +11124,8 @@
           "firstSeen": "2026-10-11",
           "lastChanged": "2026-10-11",
           "sourceIds": [
-            "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            "attalpresident-2026-10-11-mesures-jeunesse-avenir",
+            "attal-2026-12-31-courrier-psychologues"
           ],
           "history": [
             {
@@ -11788,7 +11836,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-11-protection-enfants"
+            "attal-2026-12-11-protection-enfants",
+            "attal-2026-12-30-video-justice"
           ],
           "history": [
             {
@@ -11811,7 +11860,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-11-protection-enfants"
+            "attal-2026-12-11-protection-enfants",
+            "attal-2026-12-30-video-justice"
           ],
           "history": [
             {
@@ -12105,7 +12155,8 @@
             "attal-2026-12-11-aktionnaire",
             "attal-2026-12-27-banque-nationale-logement",
             "attal-2026-12-28-france-proprietaires",
-            "attal-2026-12-29-courrier-immobilier"
+            "attal-2026-12-29-courrier-immobilier",
+            "attal-2026-12-31-video-proprietaire"
           ],
           "history": [
             {
@@ -12686,7 +12737,8 @@
           "firstSeen": "2026-12-22",
           "lastChanged": "2026-12-22",
           "sourceIds": [
-            "attal-2026-12-22-annie-vidal-securite-sociale"
+            "attal-2026-12-22-annie-vidal-securite-sociale",
+            "attal-2026-12-31-courrier-psychologues"
           ],
           "history": [
             {
@@ -12709,7 +12761,8 @@
           "firstSeen": "2026-12-22",
           "lastChanged": "2026-12-22",
           "sourceIds": [
-            "attal-2026-12-22-annie-vidal-securite-sociale"
+            "attal-2026-12-22-annie-vidal-securite-sociale",
+            "attal-2026-12-31-courrier-psychologues"
           ],
           "history": [
             {
@@ -13516,6 +13569,75 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2026-12-30-courrier-buralistes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-san-recrutement-infirmieres-scolaires",
+          "themeKey": "san",
+          "subthemeKey": "san-prevention",
+          "title": "Recrutement d’infirmières scolaires supplémentaires",
+          "detail": "Renforcer le repérage des troubles psychologiques et psychiatriques et l’orientation. Courrier du 11 décembre publié le 31.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-31-courrier-psychologues"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-31-courrier-psychologues"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fis-prelevement-revenus-reseaux-sociaux",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Prélèvement de 2 % des revenus des réseaux sociaux en France",
+          "detail": "Financer la santé mentale des jeunes. Courrier du 11 décembre publié le 31.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2026-12-31-courrier-psychologues"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-31-courrier-psychologues"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-sec-ia-taches-administratives-tribunaux",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "IA pour les tâches administratives des tribunaux",
+          "detail": "Automatiser ces tâches et accélérer l’examen des dossiers, sous contrôle du juge.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-30",
+          "lastChanged": "2026-12-30",
+          "sourceIds": [
+            "attal-2026-12-30-video-justice"
+          ],
+          "history": [
+            {
+              "date": "2026-12-30",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2026-12-30-video-justice"
               ]
             }
           ]
@@ -29422,6 +29544,29 @@
           "history": [
             {
               "date": "2026-11-30",
+              "type": "ajout",
+              "sourceIds": [
+                "npa-r-2026-11-30-labib-meeting-28-novembre"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "labib-imm-egalite-droits-francais-etrangers",
+          "themeKey": "imm",
+          "subthemeKey": "imm-integration",
+          "title": "Égalité des droits entre Français et étrangers",
+          "detail": "Défend cette égalité au meeting du 28 novembre à Paris.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-28",
+          "lastChanged": "2026-11-28",
+          "sourceIds": [
+            "npa-r-2026-11-30-labib-meeting-28-novembre"
+          ],
+          "history": [
+            {
+              "date": "2026-11-28",
               "type": "ajout",
               "sourceIds": [
                 "npa-r-2026-11-30-labib-meeting-28-novembre"
@@ -70579,7 +70724,8 @@
           "firstSeen": "2026-03-06",
           "lastChanged": "2026-03-06",
           "sourceIds": [
-            "lafrancehumaniste-2026-03-06-le-moment-europeen"
+            "lafrancehumaniste-2026-03-06-le-moment-europeen",
+            "villepin-nd-programme-chapitre-10"
           ],
           "history": [
             {
@@ -71160,7 +71306,8 @@
           "firstSeen": "2026-03-06",
           "lastChanged": "2026-03-06",
           "sourceIds": [
-            "lafrancehumaniste-2026-03-06-le-moment-europeen"
+            "lafrancehumaniste-2026-03-06-le-moment-europeen",
+            "villepin-nd-programme-chapitre-10"
           ],
           "history": [
             {
@@ -71183,7 +71330,8 @@
           "firstSeen": "2026-03-06",
           "lastChanged": "2026-03-06",
           "sourceIds": [
-            "lafrancehumaniste-2026-03-06-le-moment-europeen"
+            "lafrancehumaniste-2026-03-06-le-moment-europeen",
+            "villepin-nd-programme-chapitre-10"
           ],
           "history": [
             {
@@ -72624,6 +72772,190 @@
               "type": "ajout",
               "sourceIds": [
                 "ladepeche-2026-12-29-reactions-cuba"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-etr-soutien-durable-ukraine",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Soutien financier et militaire durable à l’Ukraine",
+          "detail": "Pérenniser cet effort dans le cadre du Conseil de sécurité européen. Proposition 98.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-11"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-11"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-eur-adhesion-ukraine-droits-graduels",
+          "themeKey": "eur",
+          "subthemeKey": "eur-institutions",
+          "title": "Adhésion de l’Ukraine à droits graduels",
+          "detail": "Établir des étapes de rapprochement avec l’Union européenne. Proposition 98.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-11"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-11"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-num-agence-internationale-ia-onu",
+          "themeKey": "num",
+          "subthemeKey": "num-ia",
+          "title": "Agence internationale de l’IA sous l’égide de l’ONU",
+          "detail": "Traité de sécurité et agence dotée de pouvoirs d’inspection et de régulation. Proposition 93.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-11"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-11"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-def-interdiction-armes-autonomes",
+          "themeKey": "def",
+          "subthemeKey": "def-industrie",
+          "title": "Interdiction des armes létales sans contrôle humain",
+          "detail": "Interdire leur utilisation et leur commerce, et encadrer les autres systèmes. Proposition 99.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-11"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-11"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-etr-aide-developpement-0-7-pib",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Aide au développement à 0,7 % du PIB",
+          "detail": "Maintenir durablement ce financement. Proposition 101.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-11"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-11"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-def-pilier-europeen-otan",
+          "themeKey": "def",
+          "subthemeKey": "def-europe",
+          "title": "Pilier européen au sein de l’OTAN",
+          "detail": "Réformer l’Alliance avec un état-major européen et une interopérabilité maîtrisée en Europe pour les missions sur son sol. Proposition 88.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-10"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-eur-buy-european-act",
+          "themeKey": "eur",
+          "subthemeKey": "eur-commerce",
+          "title": "Création d’un « Buy European Act »",
+          "detail": "Orienter les marchés publics selon la souveraineté et la durabilité. Proposition 91.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-10"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-10"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-eur-statut-europeen-artiste",
+          "themeKey": "eur",
+          "subthemeKey": "eur-institutions",
+          "title": "Statut européen de l’artiste",
+          "detail": "Garantir la portabilité des droits sociaux et reconnaître la création comme temps de travail. Proposition 92.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-31",
+          "lastChanged": "2026-12-31",
+          "sourceIds": [
+            "villepin-nd-programme-chapitre-10"
+          ],
+          "history": [
+            {
+              "date": "2026-12-31",
+              "type": "ajout",
+              "sourceIds": [
+                "villepin-nd-programme-chapitre-10"
               ]
             }
           ]
@@ -78864,6 +79196,16 @@
             ],
             "sourceIds": [
               "diplomatie-gouv-2025-12-11-soutien-ukraine-barrot"
+            ]
+          },
+          "villepin": {
+            "value": 2,
+            "note": "Défend un soutien financier et militaire durable.",
+            "measureIds": [
+              "villepin-etr-soutien-durable-ukraine"
+            ],
+            "sourceIds": [
+              "villepin-nd-programme-chapitre-11"
             ]
           }
         }
@@ -85810,6 +86152,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch17-s1-utiliser-tous-les-leviers"
             ]
+          },
+          "villepin": {
+            "value": 1,
+            "note": "Propose une adhésion progressive, avec des étapes.",
+            "measureIds": [
+              "villepin-eur-adhesion-ukraine-droits-graduels"
+            ],
+            "sourceIds": [
+              "villepin-nd-programme-chapitre-11"
+            ]
           }
         }
       },
@@ -86588,6 +86940,16 @@
             "sourceIds": [
               "rassemblementnational-2025-10-23-contre-budget-2026",
               "rassemblementnational-nd-la-france-entreprend"
+            ]
+          },
+          "labib": {
+            "value": -2,
+            "note": "Défend l’égalité des droits et critique un délai d’accès aux APL visant les étrangers.",
+            "measureIds": [
+              "labib-imm-egalite-droits-francais-etrangers"
+            ],
+            "sourceIds": [
+              "npa-r-2026-11-30-labib-meeting-28-novembre"
             ]
           }
         }
@@ -88858,6 +89220,16 @@
             ],
             "sourceIds": [
               "attalpresident-2026-10-11-mesures-jeunesse-avenir"
+            ]
+          },
+          "villepin": {
+            "value": 2,
+            "note": "Propose une agence de régulation dans le cadre onusien.",
+            "measureIds": [
+              "villepin-num-agence-internationale-ia-onu"
+            ],
+            "sourceIds": [
+              "villepin-nd-programme-chapitre-11"
             ]
           }
         }
@@ -103880,13 +104252,14 @@
     },
     {
       "id": "cloture-parrainages",
-      "date": "2027-03-12",
-      "title": "Clôture des parrainages : ancien repère à confirmer",
-      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-03-12. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : Clôture du recueil des présentations (parrainages) de candidats par le Conseil constitutionnel. Un candidat doit réunir 500 présentations d'élus habilités issus d'au moins 30 départements ou collectivités d'outre-mer, sans qu'un même département ou collectivité en fournisse plus d'un dixième.",
+      "date": "2027-03-05",
+      "title": "Clôture des parrainages",
+      "description": "Le dossier info.gouv.fr actualisé le 30 décembre indique le 5 mars 2027 à 18 heures. Ce repère remplace celui du 12 mars ; le décret de convocation reste à publier.",
       "kind": "echeance",
       "sourceIds": [
         "info-gouv-2026-10-06-election-presidentielle-2027",
-        "elysee-2026-12-23-nouvelles-dates-presidentielle"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-11-24-participer-vote"
       ]
     },
     {
@@ -103901,13 +104274,14 @@
     },
     {
       "id": "publication-liste-officielle-candidats",
-      "date": "2027-03-26",
-      "title": "Liste officielle des candidats : ancien repère à confirmer",
-      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-03-26. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : Le Conseil constitutionnel arrête et publie la liste officielle des candidats au Journal officiel ; info.gouv.fr indique une publication « au plus tard le 26 mars 2027 ».",
+      "date": "2027-03-19",
+      "title": "Publication de la liste officielle des candidats",
+      "description": "Le calendrier du dossier info.gouv.fr actualisé le 30 décembre indique le 19 mars 2027, en remplacement du repère du 26 mars. Le décret de convocation reste à publier.",
       "kind": "echeance",
       "sourceIds": [
         "info-gouv-2026-10-06-election-presidentielle-2027",
-        "elysee-2026-12-23-nouvelles-dates-presidentielle"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-11-24-participer-vote"
       ]
     },
     {
@@ -104028,13 +104402,14 @@
     },
     {
       "id": "campagne-officielle-premier-tour-2027",
-      "date": "2027-04-05",
-      "title": "Campagne officielle : ancien repère à confirmer",
-      "description": "Ancien repère du calendrier des 18 avril et 2 mai : 2027-04-05. Après l’annonce des 11 et 25 avril le 23 décembre 2026, cette date n’est plus présentée comme confirmée pour le nouveau calendrier. Une nouvelle date officielle reste à vérifier. Information publiée antérieurement : L’Arcom prévoit l’égalité des temps de parole et d’antenne pendant la campagne officielle, ouverte le deuxième lundi précédant le premier tour. Le 5 avril correspond au calendrier annoncé du premier tour au 18 avril, qui reste soumis au décret de convocation.",
+      "date": "2027-03-29",
+      "title": "Ouverture de la campagne officielle du premier tour",
+      "description": "Le tableau et le texte du dossier info.gouv.fr actualisé le 30 décembre indiquent le 29 mars 2027, en remplacement du repère du 5 avril. Le décret de convocation reste à publier.",
       "kind": "echeance",
       "sourceIds": [
         "arcom-2026-11-04-recommandation-presidentielle",
-        "elysee-2026-12-23-nouvelles-dates-presidentielle"
+        "elysee-2026-12-23-nouvelles-dates-presidentielle",
+        "info-gouv-2026-11-24-participer-vote"
       ]
     },
     {
@@ -106376,9 +106751,65 @@
         "martinique1ere-2026-12-29-riner-entretien"
       ],
       "quote": "« Il faut tout de suite instaurer un dialogue »"
+    },
+    {
+      "id": "evt-branco-declaration-2026-12-31",
+      "date": "2026-12-31",
+      "type": "declaration",
+      "candidateIds": [
+        "branco"
+      ],
+      "text": "Annonce sur X avoir saisi le Conseil d’État pour obtenir une fiche pour chaque candidat doté d’un mandataire financier au 31 décembre, selon Le Parisien ; aucune décision juridictionnelle n’est établie par cet article.",
+      "quote": "« Nous avons déposé des recours devant le conseil d'Etat »",
+      "sourceIds": [
+        "leparisien-2026-12-31-direct-presidentielle"
+      ]
+    },
+    {
+      "id": "evt-arthaud-declaration-2026-12-31",
+      "date": "2026-12-31",
+      "type": "declaration",
+      "candidateIds": [
+        "arthaud"
+      ],
+      "text": "Critique les hausses de dépenses et les restrictions sociales dans un message du 31 décembre sur X, rapporté par Le Parisien.",
+      "quote": "« Qu'aucun patron, aucun politicien au pouvoir n'ose nous souhaiter une bonne année ! »",
+      "sourceIds": [
+        "leparisien-2026-12-31-direct-presidentielle"
+      ]
+    },
+    {
+      "id": "evt-hollande-declaration-2026-12-31",
+      "date": "2026-12-31",
+      "type": "declaration",
+      "candidateIds": [
+        "hollande"
+      ],
+      "text": "Évoque sa participation à l’avenir politique dans ses vœux du 31 décembre, rapportés par Sud Radio, sans annoncer sa candidature.",
+      "quote": "« à la place qui sera la mienne »",
+      "sourceIds": [
+        "sudradio-2026-12-31-voeux-candidats"
+      ]
+    },
+    {
+      "id": "evt-polony-declaration-2026-12-31",
+      "date": "2026-12-31",
+      "type": "declaration",
+      "candidateIds": [
+        "polony"
+      ],
+      "text": "Défend une orientation sociale et une ambition collective dans ses vœux du 31 décembre, rapportés par Sud Radio.",
+      "quote": "« Une France juste avec tous ses enfants. »",
+      "sourceIds": [
+        "sudradio-2026-12-31-voeux-candidats"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-31",
+      "text": "Veille du 31 décembre depuis le journal du 30, avec recherche web en direct et ouverture des sources. Mesures : 12 ajouts, Villepin 8, Attal 3 et Labib 1. Villepin : complément ciblé des chapitres 10 et 11 du programme, non datés, saisi au constat documentaire ; aucune annonce nouvelle du jour supposée. Trois mesures existantes reçoivent une confirmation. La relecture du programme reste à poursuivre par rotation. Labib : égalité des droits documentée dans la transcription primaire du meeting du 28 novembre, sans redater le discours au jour de publication. Attal : deux compléments du courrier aux psychologues rédigé le 11 décembre et publié le 31, et un complément sur la justice publié le 30. Six mesures existantes confirmées par les pages santé mentale, justice et logement ; aucune mesure modifiée ou abandonnée. Les améliorations du dispositif de remboursement déjà réalisées en qualité de Premier ministre ne sont pas transformées en nouvelles promesses. Le bilan annuel publié le 31 ne produit pas de nouvelle candidature. Questionnaire : une position du test et trois de la banque ajoutées. Rotation défense, Europe, politique étrangère, numérique, immigration, santé, fiscalité et institutions. Le seuil d’aide au développement exprimé en PIB ne documente pas celui de la banque exprimé en revenu national brut ; aucune équivalence supposée. Une condition liée aux progrès de la paix ne justifie pas une suspension inconditionnelle de l’accord UE-Israël. Aucun énoncé ni version modifié. Campagne : quatre déclarations ajoutées, Branco et Arthaud depuis Le Parisien, Hollande et Polony depuis Sud Radio ; messages X originaux inaccessibles, attribution à la presse explicite. Les déclarations déjà publiées cette semaine pour les autres candidats ne sont pas remplacées. Le recours annoncé par Branco ne vaut pas décision du Conseil d’État. Hollande reste pressenti. Revue complémentaire : Revillon d’Apreval, accueil et présentation ODANIE ; Zieba, accueil téléchargé et lu directement après échec du lecteur web ; Saforcada, accueil, programme et souveraineté nationale ; Collovati, accueil ; Arthaud, accueil ; Kazib, accueil, programme et formulaire de parrainage ; Labib, rubrique de campagne et intervention du 28 novembre ; Villepin, accueil et programme ; Attal, accueil, courrier, justice, logement et bilan annuel ; Polony, accueil. Aucun autre changement établi sur ces pages. Les accueils et extraits ne valent pas revue intégrale des programmes. Presse du jour ouverte : Le Parisien et Sud Radio couvrent aussi Le Pen, Mélenchon, Philippe, Roussel, Lisnard, Retailleau, Glucksmann, Asselineau et Bardella ; aucun changement de statut ou accord d’alliance conclu établi. Les dons annoncés par Asselineau ne sont pas des parrainages. Aucun relevé individuel chiffré et daté de promesses ajouté. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; le sondage Odoxa du 31 sur l’amélioration attendue du pays, lu dans Le Parisien, mesure l’image et n’est pas une intention de vote. Aucune enquête ajoutée. Agenda : trois repères actualisés d’après le dossier gouvernemental modifié le 30, sans recalcul rédactionnel ; le décret reste attendu. Les contradictions internes sur le second tour, l’outre-mer et les anciens éléments de la transcription ne sont pas reproduites ; aucune autre échéance modifiée. L’ouverture des parrainages reste liée au lendemain du décret. Cette passe poursuit la rotation hebdomadaire documentée ; elle ne vaut pas revue exhaustive des 82 personnes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les neuf sources antérieurement non référencées sont conservées ; le dossier gouvernemental étant désormais référencé dans l’agenda, huit restent sans référence. Avertissement examiné."
+    },
     {
       "date": "2026-12-30",
       "text": "Veille du 30 décembre depuis le journal du 29, avec recherche web en direct et ouverture des sources le jour même. Mesures : 30 ajouts, Mikolajczak 18, Egger 4, Delmur 6 et Attal 2. Mikolajczak : compléments ciblés sur prévention, alimentation, lien social et formation, depuis quatre fiches officielles. Egger : compléments ciblés du PDF sur énergie, traités et budget citoyen alternatif. Delmur : immigration, sobriété, cantines et plastique depuis le PDF téléchargé et lu directement après échec du lecteur web. Ces programmes ne portent pas de date précise vérifiée : saisie au constat documentaire, sans annonce nouvelle du jour supposée ; leur relecture reste à poursuivre par rotation. Attal : courrier aux buralistes rédigé le 11 décembre et publié le 30, deux ajouts datés du courrier ; trois mesures déjà suivies confirmées. L’idée de Sandra Diniz sur l’affectation des taxes à la prévention n’est pas transformée en engagement personnel d’Attal. Sa page Ukraine du 30 confirme soutien, avoirs gelés et effort de défense, sans nouvelle mesure. Lisnard et Mélenchon : provinces et SNCF déjà suivies, source de confirmation ajoutée depuis le direct de La Dépêche ; messages X originaux inaccessibles. Questionnaire : une position du test et cinq de la banque ajoutées ; rotation agriculture/alimentation, santé, éducation, numérique, institutions, écologie, immigration et finances publiques. Une expérimentation alimentaire ne vaut pas généralisation nationale ; la restriction de publicité sur certains aliments ne prouve pas l’interdiction de toute publicité alimentaire destinée aux enfants ; le socle comprenant l’IA ne concerne explicitement que les établissements recevant le solde de la taxe d’apprentissage. Aucun énoncé ni version modifié. Revue complémentaire : Dubuisson, accueil, actualités, sommaire et dossiers santé, agriculture/eau, référendum, orientations générales ou mesures déjà suivies ; Egger, accueil et page de programme ; Branco, accueil, présentation du projet et parrainages ; Chevé, accueil téléchargé et lu directement après échec du lecteur ; Dupont-Aignan et Zemmour, accueils. Aucun autre changement de mesure établi sur ces pages. Le site de Roussel n’a pas pu être ouvert ; aucune donnée tirée de cet échec. Presse ouverte : Le Parisien du 30 sur Thevenot, maintien d’Attal confirmé sans candidature officielle validée ni nouvel accord ; article sur Léaument, soutiens citoyens non assimilés à des parrainages d’élus. Ouest-France du 29 confirme les mille promesses de Glucksmann déjà suivies. Les deux états des lieux LCP actualisés le 30 couvrent aussi Arthaud, Asselineau, Batho, Becht, Bertrand, Billetdoux, Borne, Breton, Collovati, Durif, Kazib, Labib, Lalanne, Lassalle, Legendre, Le Maire, Le Pen, Lisnard, Markovic, Mathieu, Mlekuz, Philippe, Philippot, Pigasse, Platret, Polony, Retailleau, Riner, Rohou, Roussel, Tondelier, Villepin et Hollande. Aucun changement de statut établi. Le récapitulatif LCP mentionne mille promesses pour Retailleau et 400 pour Le Pen sans date précise d’annonce dans son texte : pas de relevé daté artificiellement du jour. Les chiffres de 2022 et les annonces non chiffrées ne sont pas saisis ; Un premier relevé ajouté pour Branco : 35 promesses au 24 décembre, d’après sa page officielle relue le 27 ; il ne s’agit pas d’un décompte validé. Le dossier primaire « Juan BRANCO aux débats présidentiels », daté du 15 décembre, décrit un état plus ancien au 9 décembre, non présenté comme une annonce du jour. Aucun événement de campagne ajouté, les candidats concernés ayant déjà une déclaration cette semaine ou aucun propos personnel nouveau vérifié. Sondages : index officiel de la Commission ouvert ; dernière intention de vote Toluna du 20 déjà intégrée. Classements de personnalités, baromètres de confiance et jugement des artisans sur l’aptitude à répondre à leurs enjeux ne sont pas des intentions de vote, aucune enquête ajoutée. Agenda : info.gouv.fr actualisé le 28 relu, dates et ouverture après décret déjà saisies ; aucune échéance recalculée. Accueil du Conseil constitutionnel téléchargé et lu directement : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Cette passe poursuit la rotation hebdomadaire ; elle ne vaut pas revue exhaustive des 82 personnes et de tous les programmes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les neuf sources antérieurement non référencées sont conservées ; avertissement examiné au validateur."
