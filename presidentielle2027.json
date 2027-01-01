@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T20:05:40Z",
+  "updatedAt": "2027-01-01T20:05:28Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7758,6 +7758,33 @@
       "url": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle",
       "kind": "presse",
       "date": "2026-12-31"
+    },
+    "attal-2027-01-01-courrier-taxis": {
+      "title": "Gabriel Attal et Antoine Armand s’adressent aux chauffeurs de taxi",
+      "publisher": "Attal Président",
+      "url": "https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand",
+      "kind": "programme",
+      "date": "2027-01-01"
+    },
+    "becht-nd-programme-securite": {
+      "title": "La sécurité",
+      "publisher": "Olivier Becht — Le Projet France",
+      "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+      "kind": "programme"
+    },
+    "agnelli-2026-12-15-climat-adaptation": {
+      "title": "Une écologie concrète, décidée au plus près des Français",
+      "publisher": "Réussir Ensemble ! — Philippe Agnelli",
+      "url": "https://www.parti-reussirensemble.fr/ecologie-concrete/",
+      "kind": "programme",
+      "date": "2026-12-15"
+    },
+    "nousfrance-2026-12-30-bertrand-septennat": {
+      "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne [Le Figaro]",
+      "publisher": "Nous France — revue de presse",
+      "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-les-jeux-ne-sont-pas-faits-le-figaro/",
+      "kind": "presse",
+      "date": "2026-12-30"
     }
   },
   "candidates": [
@@ -13641,6 +13668,121 @@
               ]
             }
           ]
+        },
+        {
+          "id": "attal-ent-fraude-plateformes-taxis",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Application de la loi contre la fraude des plateformes",
+          "detail": "Prévoit l’application de la loi du 25 juin 2026 aux plateformes aux pratiques illégales.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-01-courrier-taxis"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-01-courrier-taxis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-competence-locale-vtc",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Compétence locale sur les VTC",
+          "detail": "Propose de confier aux villes la gestion des VTC.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-01-courrier-taxis"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-01-courrier-taxis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-zones-taxis-gares-aeroports",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Zones dédiées près des gares et aéroports",
+          "detail": "Prévoit ces zones pour organiser l’activité des taxis et VTC.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-01-courrier-taxis"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-01-courrier-taxis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-distinction-statuts-taxis-vtc",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Maintien de statuts distincts pour les taxis et VTC",
+          "detail": "Propose de maintenir cette distinction face à la confusion entretenue par certaines applications.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-01-courrier-taxis"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-01-courrier-taxis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ecol-regulation-licences-robotaxis",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Régulation des licences de taxis autonomes",
+          "detail": "Propose d’en contrôler l’obtention pour préserver la valeur des licences des taxis.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-01-courrier-taxis"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-01-courrier-taxis"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -14986,7 +15128,8 @@
           "firstSeen": "2026-10-08",
           "lastChanged": "2026-10-08",
           "sourceIds": [
-            "sudradio-2026-10-08-qui-est-olivier-becht-qui-se"
+            "sudradio-2026-10-08-qui-est-olivier-becht-qui-se",
+            "becht-nd-programme-securite"
           ],
           "history": [
             {
@@ -15641,6 +15784,236 @@
               ]
             }
           ]
+        },
+        {
+          "id": "becht-sec-recrutement-10000-policiers",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Recrutement de 10 000 policiers supplémentaires",
+          "detail": "Prévoit ces recrutements pour renforcer la présence sur le terrain.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-reduction-taches-administratives",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Réduction des tâches administratives des policiers",
+          "detail": "Propose d’augmenter leur temps sur le terrain.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-travaux-interet-general",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Travaux d’intérêt général pour les petits délinquants",
+          "detail": "Prévoit le recours à cette sanction.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-places-haute-securite",
+          "themeKey": "sec",
+          "subthemeKey": "sec-prisons",
+          "title": "Places supplémentaires en prisons de haute sécurité",
+          "detail": "Aucun nombre précisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-confiscation-avoirs",
+          "themeKey": "sec",
+          "subthemeKey": "sec-criminalite",
+          "title": "Confiscation des avoirs criminels",
+          "detail": "Prévoit cette confiscation.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-obligation-soins-psychiatriques",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Obligation de soins psychiatriques en cas de dangerosité",
+          "detail": "Vise les personnes souffrant de troubles psychiatriques dangereux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-delai-jugement-18-mois",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Jugement des affaires sous dix-huit mois",
+          "detail": "Prévoit davantage de moyens judiciaires pour respecter ce délai maximal.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-sec-protection-legitime-defense",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Protection des policiers en légitime défense",
+          "detail": "Aucun mécanisme juridique précisé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-imm-refonte-code-sejour",
+          "themeKey": "imm",
+          "subthemeKey": "imm-regularisation",
+          "title": "Refonte du code de l’entrée et du séjour",
+          "detail": "Propose un remaniement complet.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "becht-imm-integration-condition-sejour",
+          "themeKey": "imm",
+          "subthemeKey": "imm-integration",
+          "title": "Intégration comme condition de séjour",
+          "detail": "Vise l’intégration à la culture et aux valeurs françaises.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "becht-nd-programme-securite"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "becht-nd-programme-securite"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://becht2027.fr/",
@@ -15950,15 +16323,16 @@
           "id": "bertrand-inst-mandat-unique-cinq-ans",
           "themeKey": "inst",
           "subthemeKey": "inst-constitution",
-          "title": "Mandat présidentiel unique de cinq ans",
-          "detail": "Xavier Bertrand propose un mandat présidentiel unique de cinq ans, pour que le président soit « débarrassé de l'obsession de la réélection ». Formulé dans un entretien à La Provence le 4 juillet 2026 et confirmé dans un entretien à Ouest-France le 3 août 2026.",
+          "title": "Mandat présidentiel unique de sept ans",
+          "detail": "Xavier Bertrand défend un septennat unique, selon la revue de presse de Nous France du 30 décembre 2026 consacrée à son entretien au Figaro. Cette durée remplace les cinq ans documentés auparavant.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-07-04",
-          "lastChanged": "2026-07-04",
+          "lastChanged": "2027-01-01",
           "sourceIds": [
             "laprovence-2026-07-04-republique-des-territoires-mandat-unique",
-            "ouestfrance-2026-08-03-xavier-bertrand-presque-candidat"
+            "ouestfrance-2026-08-03-xavier-bertrand-presque-candidat",
+            "nousfrance-2026-12-30-bertrand-septennat"
           ],
           "history": [
             {
@@ -15967,6 +16341,16 @@
               "sourceIds": [
                 "laprovence-2026-07-04-republique-des-territoires-mandat-unique",
                 "ouestfrance-2026-08-03-xavier-bertrand-presque-candidat"
+              ]
+            },
+            {
+              "date": "2027-01-01",
+              "type": "modification",
+              "before": "Mandat présidentiel unique de cinq ans — Xavier Bertrand propose un mandat présidentiel unique de cinq ans, pour que le président soit « débarrassé de l'obsession de la réélection ». Formulé dans un entretien à La Provence le 4 juillet 2026 et confirmé dans un entretien à Ouest-France le 3 août 2026.",
+              "after": "Mandat présidentiel unique de sept ans — Xavier Bertrand défend un septennat unique, selon la revue de presse de Nous France du 30 décembre 2026 consacrée à son entretien au Figaro. Cette durée remplace les cinq ans documentés auparavant.",
+              "note": "Durée du mandat actualisée ; identifiant et historique conservés. Le texte du site Nous France est la source de cette précision.",
+              "sourceIds": [
+                "nousfrance-2026-12-30-bertrand-septennat"
               ]
             }
           ]
@@ -74187,6 +74571,75 @@
               ]
             }
           ]
+        },
+        {
+          "id": "agnelli-ecol-carte-nationale-adaptation",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Carte nationale des actions d’adaptation climatique",
+          "detail": "Chaque commune et intercommunalité publierait ses actions dans un format commun sur une plateforme publique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "agnelli-2026-12-15-climat-adaptation"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "agnelli-2026-12-15-climat-adaptation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "agnelli-ecol-libre-acces-nature",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-biodiversite",
+          "title": "Libre accès aux espaces naturels",
+          "detail": "Passage à pied et à vélo sur les chemins, indépendamment du propriétaire ; exclusion des champs cultivés, prairies de fauche, jardins et abords des maisons. Chasse et espaces protégés resteraient encadrés.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "agnelli-2026-12-15-climat-adaptation"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "agnelli-2026-12-15-climat-adaptation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "agnelli-def-force-civile-robustesse",
+          "themeKey": "def",
+          "subthemeKey": "def-service",
+          "title": "Force civile au sein du service national",
+          "detail": "Rattachée à la sécurité civile, elle interviendrait lors de catastrophes et de ruptures d’approvisionnement, en appui aux communes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-15",
+          "lastChanged": "2026-12-15",
+          "sourceIds": [
+            "agnelli-2026-12-15-climat-adaptation"
+          ],
+          "history": [
+            {
+              "date": "2026-12-15",
+              "type": "ajout",
+              "sourceIds": [
+                "agnelli-2026-12-15-climat-adaptation"
+              ]
+            }
+          ]
         }
       ],
       "programmeUrl": "https://www.parti-reussirensemble.fr/programme/"
@@ -74630,6 +75083,98 @@
               ]
             }
           ]
+        },
+        {
+          "id": "montserrat-etr-neutralite-ukraine-hors-otan",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Neutralité de l’Ukraine hors de l’OTAN",
+          "detail": "Propose une Ukraine indépendante et sécurisée, sans adhésion à l’Alliance.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-etr-referendum-paix-europe",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Référendum sur un plan de paix en Ukraine",
+          "detail": "Propose une consultation des citoyens de l’Union européenne, de Russie et d’Ukraine.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-def-maintien-conditionnel-otan",
+          "themeKey": "def",
+          "subthemeKey": "def-otan",
+          "title": "Maintien dans l’OTAN en attendant une armée européenne",
+          "detail": "S’oppose à un retrait tant qu’une armée européenne puissante n’existe pas, avec une prévalence française.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "montserrat-def-service-civique-six-mois",
+          "themeKey": "def",
+          "subthemeKey": "def-service",
+          "title": "Service civique obligatoire d’au moins six mois",
+          "detail": "À accomplir avant trente ans.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "montserrat-nd-programme-2027"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "montserrat-nd-programme-2027"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -74843,6 +75388,75 @@
           "history": [
             {
               "date": "2026-12-29",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-sec-cannabis-monopole-public",
+          "themeKey": "sec",
+          "subthemeKey": "sec-criminalite",
+          "title": "Légalisation du cannabis sous monopole public",
+          "detail": "Propose un monopole public de distribution.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-fis-remplacement-ifi-isf",
+          "themeKey": "fis",
+          "subthemeKey": "fis-patrimoine",
+          "title": "Remplacement de l’IFI par l’ISF",
+          "detail": "Propose de supprimer l’impôt sur la fortune immobilière et de rétablir l’impôt de solidarité sur la fortune.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
+              "type": "ajout",
+              "sourceIds": [
+                "tinland-nd-programme-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tinland-ecol-renationalisation-autoroutes",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Renationalisation des autoroutes sans indemnisation",
+          "detail": "Propose une reprise publique de l’ensemble des autoroutes sans dédommagement.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-01",
+          "lastChanged": "2027-01-01",
+          "sourceIds": [
+            "tinland-nd-programme-candidature"
+          ],
+          "history": [
+            {
+              "date": "2027-01-01",
               "type": "ajout",
               "sourceIds": [
                 "tinland-nd-programme-candidature"
@@ -75877,6 +76491,16 @@
             ],
             "sourceIds": [
               "odanie2027-nd-le-manifeste-illustre"
+            ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Propose de remplacer l’IFI par l’ISF.",
+            "measureIds": [
+              "tinland-fis-remplacement-ifi-isf"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
             ]
           }
         }
@@ -78227,6 +78851,16 @@
             "sourceIds": [
               "tinland-nd-programme-candidature"
             ]
+          },
+          "montserrat": {
+            "value": -1,
+            "note": "S’oppose au retrait tant qu’une armée européenne puissante n’existe pas.",
+            "measureIds": [
+              "montserrat-def-maintien-conditionnel-otan"
+            ],
+            "sourceIds": [
+              "montserrat-nd-programme-2027"
+            ]
           }
         }
       },
@@ -78472,6 +79106,16 @@
             "sourceIds": [
               "orange-2026-10-27-philippe-immigration-legale-par-deux",
               "21news-2026-10-28-philippe-echec-integration"
+            ]
+          },
+          "montserrat": {
+            "value": 2,
+            "note": "Propose au moins six mois de service civique obligatoire avant trente ans.",
+            "measureIds": [
+              "montserrat-def-service-civique-six-mois"
+            ],
+            "sourceIds": [
+              "montserrat-nd-programme-2027"
             ]
           }
         },
@@ -79998,6 +80642,16 @@
             "sourceIds": [
               "odanie2027-nd-le-manifeste-illustre"
             ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Propose une légalisation sous monopole public.",
+            "measureIds": [
+              "tinland-sec-cannabis-monopole-public"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
+            ]
           }
         }
       },
@@ -81194,14 +81848,13 @@
             ]
           },
           "bertrand": {
-            "value": -1,
-            "note": "Propose un mandat présidentiel unique de cinq ans.",
+            "value": 2,
+            "note": "Défend désormais un mandat unique de sept ans.",
             "measureIds": [
               "bertrand-inst-mandat-unique-cinq-ans"
             ],
             "sourceIds": [
-              "laprovence-2026-07-04-republique-des-territoires-mandat-unique",
-              "ouestfrance-2026-08-03-xavier-bertrand-presque-candidat"
+              "nousfrance-2026-12-30-bertrand-septennat"
             ]
           },
           "herlin": {
@@ -81304,13 +81957,12 @@
         "stances": {
           "bertrand": {
             "value": 2,
-            "note": "Propose un mandat présidentiel unique de cinq ans.",
+            "note": "Défend un septennat non renouvelable.",
             "measureIds": [
               "bertrand-inst-mandat-unique-cinq-ans"
             ],
             "sourceIds": [
-              "laprovence-2026-07-04-republique-des-territoires-mandat-unique",
-              "ouestfrance-2026-08-03-xavier-bertrand-presque-candidat"
+              "nousfrance-2026-12-30-bertrand-septennat"
             ]
           },
           "tondelier": {
@@ -83469,6 +84121,16 @@
               "rassemblementnational-2025-10-23-contre-budget-2026",
               "publicsenat-2025-10-23-contre-budget-du-rn-des-propositions",
               "rassemblementnational-nd-la-france-entreprend"
+            ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Supprimerait l’IFI pour le remplacer par l’ISF.",
+            "measureIds": [
+              "tinland-fis-remplacement-ifi-isf"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
             ]
           }
         }
@@ -86556,6 +87218,16 @@
             "sourceIds": [
               "nationbuilder-nd-cahier-paix-et-defense-nationale"
             ]
+          },
+          "montserrat": {
+            "value": 2,
+            "note": "Son plan de paix prévoit une Ukraine neutre hors de l’OTAN.",
+            "measureIds": [
+              "montserrat-etr-neutralite-ukraine-hors-otan"
+            ],
+            "sourceIds": [
+              "montserrat-nd-programme-2027"
+            ]
           }
         }
       },
@@ -87974,6 +88646,16 @@
             ],
             "sourceIds": [
               "roussel-nd-accueil-grand-oral-batiment"
+            ]
+          },
+          "tinland": {
+            "value": 2,
+            "note": "Propose une renationalisation totale sans indemnisation.",
+            "measureIds": [
+              "tinland-ecol-renationalisation-autoroutes"
+            ],
+            "sourceIds": [
+              "tinland-nd-programme-candidature"
             ]
           }
         }
@@ -106806,6 +107488,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2027-01-01",
+      "text": "Veille du 1er janvier 2027 depuis le journal du 31 décembre, avec recherche web en direct et ouverture des sources. Mesures : 25 ajouts, Attal 5, Becht 10, Agnelli 3, Tinland 3 et Montserrat 4. Attal : courrier aux taxis rédigé le 11 décembre et publié aujourd’hui ; ajouts datés du courrier, sans dater sa rédaction du jour. La réflexion sur le transport sanitaire n’est pas transformée en dispositif précis. Becht : complément ciblé de la page sécurité, non datée, saisi au constat documentaire ; les centres de redressement déjà suivis reçoivent une confirmation. Aucun nombre de places de prison ni immunité policière déduit. Agnelli : trois compléments climat et sécurité civile depuis son texte signé du 15 décembre, sans attribution d’une nouvelle annonce du jour. Tinland : trois compléments ciblés du programme non daté, cannabis, ISF et autoroutes ; les recettes estimées par le candidat ne sont pas présentées comme des résultats vérifiés. Montserrat : quatre compléments ciblés du programme non daté, Ukraine, OTAN et service civique. Ces relectures restent à poursuivre par rotation. Une mesure de Bertrand modifiée avec historique du jour : septennat unique, d’après la revue de presse de Nous France du 30 décembre ; l’article original du Figaro, ouvert, ne donne pas ce passage dans sa partie accessible. L’identifiant historique évoquant cinq ans est conservé. La recherche d’une autre voie pour les retraites ne suffit pas à saisir une nouvelle réforme précise ni un abandon explicite de la mesure antérieure de capitalisation. Questionnaire : quatre positions ajoutées dans le test, trois dans la banque et deux actualisées pour Bertrand. Rotation sécurité, fiscalité, écologie/transports, défense, diplomatie et institutions ; revue complémentaire travail, immigration et agriculture. Le maintien conditionnel dans l’OTAN ne vaut pas opposition définitive à toute sortie ; aucune position sur un commandement européen commun déduite. Les zones pour taxis ne définissent pas une politique de transports collectifs ; aucune position forcée. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Becht, accueil et sécurité ; Bertrand, accueil, vision et revue de presse du 30 ; Billetdoux, accueil et déclaration sans transcription nouvelle ; Agnelli, accueil, sommaire et climat ; Tinland, accueil/programme et signatures ; Montserrat, accueil et programme ; Dubuisson, accueil et espace élus ; Chevé, accueil téléchargé et lu directement après échec du lecteur web. Aucun autre changement établi dans ces pages ; un accueil ne vaut pas lecture exhaustive d’un programme. Presse ouverte : RTL du 1er janvier couvre Philippe, Retailleau, Lisnard, Attal, Riner, Villepin, Zemmour, Polony, Bertrand, Hollande et Glucksmann ; les hypothèses de retrait et de ralliement ne sont pas des décisions acquises. Le Figaro du 1er janvier sur Vallaud, Hollande et Glucksmann est ouvert : pas de ralliement personnel de Hollande établi. AFP/Maritima du 1er janvier couvre aussi Roussel, Bardella, Philippe, Polony, Dupont-Aignan et Hollande. Les vœux généraux ne donnent pas de mesure précise supplémentaire ; aucune seconde déclaration hebdomadaire ajoutée ni changement de candidature déduit. Parrainages : pages de Tinland et Dubuisson et appel de Montserrat examinés ; ni liste à venir, formulaire, objectif de 500 ni soutien citoyen ne vaut total daté de promesses. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index officiel des notices ouvert, dernière intention de vote Toluna du 20 décembre déjà intégrée ; aucune nouvelle enquête ajoutée ni moyenne d’agrégateur reprise. Agenda : info.gouv.fr et Service Public ouverts ; dates annoncées et inscription déjà suivies, décret encore attendu ; aucune échéance modifiée ni recalculée. Cette passe poursuit la rotation hebdomadaire ; elle ne vaut pas revue exhaustive des 82 personnes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les huit sources antérieurement non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2026-12-31",
       "text": "Veille du 31 décembre depuis le journal du 30, avec recherche web en direct et ouverture des sources. Mesures : 12 ajouts, Villepin 8, Attal 3 et Labib 1. Villepin : complément ciblé des chapitres 10 et 11 du programme, non datés, saisi au constat documentaire ; aucune annonce nouvelle du jour supposée. Trois mesures existantes reçoivent une confirmation. La relecture du programme reste à poursuivre par rotation. Labib : égalité des droits documentée dans la transcription primaire du meeting du 28 novembre, sans redater le discours au jour de publication. Attal : deux compléments du courrier aux psychologues rédigé le 11 décembre et publié le 31, et un complément sur la justice publié le 30. Six mesures existantes confirmées par les pages santé mentale, justice et logement ; aucune mesure modifiée ou abandonnée. Les améliorations du dispositif de remboursement déjà réalisées en qualité de Premier ministre ne sont pas transformées en nouvelles promesses. Le bilan annuel publié le 31 ne produit pas de nouvelle candidature. Questionnaire : une position du test et trois de la banque ajoutées. Rotation défense, Europe, politique étrangère, numérique, immigration, santé, fiscalité et institutions. Le seuil d’aide au développement exprimé en PIB ne documente pas celui de la banque exprimé en revenu national brut ; aucune équivalence supposée. Une condition liée aux progrès de la paix ne justifie pas une suspension inconditionnelle de l’accord UE-Israël. Aucun énoncé ni version modifié. Campagne : quatre déclarations ajoutées, Branco et Arthaud depuis Le Parisien, Hollande et Polony depuis Sud Radio ; messages X originaux inaccessibles, attribution à la presse explicite. Les déclarations déjà publiées cette semaine pour les autres candidats ne sont pas remplacées. Le recours annoncé par Branco ne vaut pas décision du Conseil d’État. Hollande reste pressenti. Revue complémentaire : Revillon d’Apreval, accueil et présentation ODANIE ; Zieba, accueil téléchargé et lu directement après échec du lecteur web ; Saforcada, accueil, programme et souveraineté nationale ; Collovati, accueil ; Arthaud, accueil ; Kazib, accueil, programme et formulaire de parrainage ; Labib, rubrique de campagne et intervention du 28 novembre ; Villepin, accueil et programme ; Attal, accueil, courrier, justice, logement et bilan annuel ; Polony, accueil. Aucun autre changement établi sur ces pages. Les accueils et extraits ne valent pas revue intégrale des programmes. Presse du jour ouverte : Le Parisien et Sud Radio couvrent aussi Le Pen, Mélenchon, Philippe, Roussel, Lisnard, Retailleau, Glucksmann, Asselineau et Bardella ; aucun changement de statut ou accord d’alliance conclu établi. Les dons annoncés par Asselineau ne sont pas des parrainages. Aucun relevé individuel chiffré et daté de promesses ajouté. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index de la Commission ouvert, dernière intention de vote Toluna du 20 déjà intégrée ; le sondage Odoxa du 31 sur l’amélioration attendue du pays, lu dans Le Parisien, mesure l’image et n’est pas une intention de vote. Aucune enquête ajoutée. Agenda : trois repères actualisés d’après le dossier gouvernemental modifié le 30, sans recalcul rédactionnel ; le décret reste attendu. Les contradictions internes sur le second tour, l’outre-mer et les anciens éléments de la transcription ne sont pas reproduites ; aucune autre échéance modifiée. L’ouverture des parrainages reste liée au lendemain du décret. Cette passe poursuit la rotation hebdomadaire documentée ; elle ne vaut pas revue exhaustive des 82 personnes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les neuf sources antérieurement non référencées sont conservées ; le dossier gouvernemental étant désormais référencé dans l’agenda, huit restent sans référence. Avertissement examiné."
