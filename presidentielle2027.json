@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:05:28Z",
+  "updatedAt": "2027-01-02T20:10:31Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -7785,6 +7785,110 @@
       "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-les-jeux-ne-sont-pas-faits-le-figaro/",
       "kind": "presse",
       "date": "2026-12-30"
+    },
+    "attal-2027-01-02-courrier-dirigeants-pme": {
+      "title": "Gabriel Attal s'adresse aux dirigeants de PME",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-pme",
+      "kind": "programme",
+      "date": "2027-01-02"
+    },
+    "attal-2027-01-02-csg-premiers-3000-euros": {
+      "title": "Salaires : 270 € de plus avec Gabriel Attal, 88 € avec David Lisnard",
+      "publisher": "Site de campagne de Gabriel Attal",
+      "url": "https://attalpresident.fr/actualites/csg-salaires-gabriel-attal-face-a-david-lisnard",
+      "kind": "programme",
+      "date": "2027-01-02"
+    },
+    "dupontaignan-nd-accueil-publications-officielles": {
+      "title": "Nicolas Dupont-Aignan - Candidat à l'élection présidentielle 2027 !",
+      "publisher": "Site de campagne de Nicolas Dupont-Aignan",
+      "url": "https://www.dupontaignan.fr/",
+      "kind": "reseau-social"
+    },
+    "leparisien-2027-01-02-direct-iran": {
+      "title": "DIRECT. Guerre au Moyen-Orient : de nouvelles frappes en cours sur l'Iran, la défense antiaérienne activée à Téhéran",
+      "publisher": "Le Parisien",
+      "url": "https://www.leparisien.fr/international/iran/direct-guerre-en-iran-donald-trump-confirme-des-frappes-teheran-demande-une-reunion-durgence-de-lonu-02-01-2027-UGNFWGEX2NFU5DOVNHWO3DCI5M.php",
+      "kind": "presse",
+      "date": "2027-01-02"
+    },
+    "glucksmann-2026-11-09-livret-ecologique": {
+      "title": "Révolution écologique : les premiers 100 jours",
+      "publisher": "Site de campagne de Raphaël Glucksmann",
+      "url": "https://glucks2027.fr/revolution-ecologique/",
+      "kind": "programme",
+      "date": "2026-11-09"
+    },
+    "glucksmann-nd-livret-ecologique-souverainete": {
+      "title": "Sortir des fossiles pour retrouver notre souveraineté",
+      "publisher": "Site de campagne de Raphaël Glucksmann",
+      "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+      "kind": "programme"
+    },
+    "glucksmann-nd-livret-ecologique-adaptation": {
+      "title": "Adapter la France au nouveau régime climatique",
+      "publisher": "Site de campagne de Raphaël Glucksmann",
+      "url": "https://glucks2027.fr/revolution-ecologique/adaptation/",
+      "kind": "programme"
+    },
+    "glucksmann-nd-livret-ecologique-etat-exemplaire": {
+      "title": "Une révolution équitable, un État exemplaire",
+      "publisher": "Site de campagne de Raphaël Glucksmann",
+      "url": "https://glucks2027.fr/revolution-ecologique/revolution-equitable/",
+      "kind": "programme"
+    },
+    "ladepeche-2026-07-29-ncho-candidature": {
+      "title": "Coiffeuse à Toulouse, Brigitte veut devenir... présidente de la République : \"Mes enfants m’ont dit que c’était peut-être la crise de la quarantaine !\"",
+      "publisher": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/07/29/coiffeuse-a-toulouse-brigitte-veut-devenir-presidente-de-la-republique-mes-enfants-mont-dit-que-cetait-peut-etre-la-crise-de-la-quarantaine-13487345.php",
+      "kind": "presse",
+      "date": "2026-07-29"
+    },
+    "ncho-nd-programme": {
+      "title": "Programme",
+      "publisher": "Site de campagne de Brigitte N’Cho",
+      "url": "https://www.revelation2027.fr/programme/",
+      "kind": "programme"
+    },
+    "ncho-nd-mon-histoire": {
+      "title": "Mon histoire",
+      "publisher": "Site de campagne de Brigitte N’Cho",
+      "url": "https://www.revelation2027.fr/mon-histoire/",
+      "kind": "programme"
+    },
+    "ncho-2026-10-19-pacte-republicain": {
+      "title": "Présidentielle 2027 : une cheffe d’entreprise occitane lance le « Pacte Républicain »",
+      "publisher": "Mouvement Révélation",
+      "url": "https://www.revelation2027.fr/pacte-republicain-communique/",
+      "kind": "programme",
+      "date": "2026-10-19"
+    },
+    "tendanceouest-2026-05-01-raeymaekers-candidature": {
+      "title": "Election présidentielle en 2027. Le Caennais Guido Raeymaekers est candidat : \"Je suis de gauche, de droite, du centre\"",
+      "publisher": "Tendance Ouest",
+      "url": "https://www.tendanceouest.com/actualite-438437-election-presidentielle-en-2027-le-caennais-guido-raeymaekers-est-candidat-je-suis-de-gauche-de-droite-du-centre",
+      "kind": "presse",
+      "date": "2026-05-01"
+    },
+    "raeymaekers-nd-biographie": {
+      "title": "Guido RAEYMAEKERS, qui suis-je ?",
+      "publisher": "Site de campagne de Guido Raeymaekers",
+      "url": "https://candidat-2027.fr/president-ideal/qui-suis-je/",
+      "kind": "programme"
+    },
+    "raeymaekers-2026-07-02-communique-candidature": {
+      "title": "Présidentielle 2027 : Un chirurgien dentiste normand annonce sa candidature pour défendre un programme pragmatique et apolitique",
+      "publisher": "Union cincinnatiste, communiqué diffusé sur 24presse",
+      "url": "https://www.24presse.com/communique-de-presse/politique/presidentielle_2027___un_chirurgien_dentiste_normand_annonce_sa_candidature_pour_defendre_un_programme_pragmatique_et_apolitique_9928067/",
+      "kind": "programme",
+      "date": "2026-07-02"
+    },
+    "raeymaekers-nd-programme": {
+      "title": "Programme",
+      "publisher": "Site de campagne de Guido Raeymaekers",
+      "url": "https://candidat-2027.fr/programme/",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -9542,7 +9646,8 @@
           "sourceIds": [
             "attalpresident-nd-programme-de-gabriel-attal-travail-et",
             "attal-2026-12-10-manche-droit-brut",
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -10161,7 +10266,8 @@
           "sourceIds": [
             "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
             "attalpresident-nd-programme-de-gabriel-attal-travail-et",
-            "attal-2026-12-26-courrier-commercants"
+            "attal-2026-12-26-courrier-commercants",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -10736,7 +10842,8 @@
             "attalpresident-2026-10-11-mesures-jeunesse-avenir",
             "lemonde-2026-12-04-debat-ia",
             "attal-2026-12-10-ia-salaires",
-            "attal-2026-12-25-formation-professionnelle"
+            "attal-2026-12-25-formation-professionnelle",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -10995,7 +11102,8 @@
             "attalpresident-2026-09-30-cnews-europe1-projet-espoir",
             "attalpresident-2026-09-29-assises-afer-epargne",
             "attal-2026-12-24-retraites-systeme",
-            "attal-2026-12-26-capitalisation"
+            "attal-2026-12-26-capitalisation",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -11448,15 +11556,16 @@
           "themeKey": "fis",
           "subthemeKey": "fis-revenu",
           "title": "Suppression de la CSG sur les salaires",
-          "detail": "Au débat LCI du 16 novembre 2026, Gabriel Attal a proposé de supprimer la CSG sur les salaires, pour un gain annoncé pouvant atteindre 270 € nets par mois, selon la dépêche AFP publiée par Boursorama. La page IA du 10 décembre précise les salaires inférieurs à 3 000 € bruts et une mise en œuvre dès l’été 2027.",
+          "detail": "Propose de supprimer la CSG sur les premiers 3 000 € bruts de chaque salaire dès l’été 2027, avec un gain annoncé jusqu’à 270 € nets par mois et sans hausse du coût employeur.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-11-16",
-          "lastChanged": "2026-12-10",
+          "lastChanged": "2027-01-02",
           "sourceIds": [
             "boursorama-2026-11-16-hausse-smic-urss-melenchon-le-pen",
             "attal-2026-12-10-ia-salaires",
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2027-01-02-csg-premiers-3000-euros"
           ],
           "history": [
             {
@@ -11475,6 +11584,16 @@
               "note": "Précision issue du compte rendu de campagne daté du 10 décembre.",
               "sourceIds": [
                 "attal-2026-12-10-ia-salaires"
+              ]
+            },
+            {
+              "date": "2027-01-02",
+              "type": "modification",
+              "before": "La fiche limitait la mesure aux salaires inférieurs à 3 000 € bruts.",
+              "after": "Suppression sur la première tranche de 3 000 € bruts de chaque salaire, y compris au-dessus de ce seuil.",
+              "note": "Précision de périmètre dans la publication de campagne du 2 janvier.",
+              "sourceIds": [
+                "attal-2027-01-02-csg-premiers-3000-euros"
               ]
             }
           ]
@@ -13113,7 +13232,8 @@
           "lastChanged": "2026-12-26",
           "sourceIds": [
             "attal-2026-12-26-courrier-commercants",
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -13289,7 +13409,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -13335,7 +13456,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -13496,7 +13618,8 @@
           "firstSeen": "2026-12-11",
           "lastChanged": "2026-12-11",
           "sourceIds": [
-            "attal-2026-12-28-courrier-petites-entreprises"
+            "attal-2026-12-28-courrier-petites-entreprises",
+            "attal-2027-01-02-courrier-dirigeants-pme"
           ],
           "history": [
             {
@@ -13780,6 +13903,121 @@
               "type": "ajout",
               "sourceIds": [
                 "attal-2027-01-01-courrier-taxis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fis-rapprochement-is-pme-grands-groupes",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Réduction de l’écart d’impôt sur les bénéfices entre PME et grands groupes",
+          "detail": "Propose de corriger cet écart, sans fixer de taux cible.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-02-courrier-dirigeants-pme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-02-courrier-dirigeants-pme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-fis-is-reduit-benefices-reinvestis",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Impôt sur les sociétés réduit sur les bénéfices réinvestis",
+          "detail": "Propose un taux réduit pour les bénéfices réinvestis dans l’entreprise.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-02-courrier-dirigeants-pme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-02-courrier-dirigeants-pme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-fonds-pme-non-cotees",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Fonds d’investissement pour les PME non cotées",
+          "detail": "Avec Bpifrance, la Caisse des dépôts et les régions, pour les entreprises jugées trop petites par les investisseurs.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-02-courrier-dirigeants-pme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-02-courrier-dirigeants-pme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-eur-union-marches-capitaux",
+          "themeKey": "eur",
+          "subthemeKey": "eur-institutions",
+          "title": "Union européenne des marchés de capitaux",
+          "detail": "Propose de la réaliser pour financer les entreprises.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-02-courrier-dirigeants-pme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-02-courrier-dirigeants-pme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-ent-programmation-investissements-six-filieres",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "Programmation pluriannuelle d’investissements dans six filières",
+          "detail": "IA et quantique, énergie, défense, spatial, biotechnologies et innovations écologiques ; plusieurs centaines de milliards d’euros, sans montant arrêté.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-11",
+          "lastChanged": "2026-12-11",
+          "sourceIds": [
+            "attal-2027-01-02-courrier-dirigeants-pme"
+          ],
+          "history": [
+            {
+              "date": "2026-12-11",
+              "type": "ajout",
+              "sourceIds": [
+                "attal-2027-01-02-courrier-dirigeants-pme"
               ]
             }
           ]
@@ -23090,7 +23328,8 @@
           "firstSeen": "2026-10-10",
           "lastChanged": "2026-10-10",
           "sourceIds": [
-            "debout-la-france-2026-10-10-projet-economie-et-travail"
+            "debout-la-france-2026-10-10-projet-economie-et-travail",
+            "dupontaignan-nd-accueil-publications-officielles"
           ],
           "history": [
             {
@@ -24517,7 +24756,8 @@
           "lastChanged": "2024-02-05",
           "sourceIds": [
             "debout-la-france-2024-02-05-projet-retraites",
-            "debout-la-france-2026-10-10-projet-economie-et-travail"
+            "debout-la-france-2026-10-10-projet-economie-et-travail",
+            "dupontaignan-nd-accueil-publications-officielles"
           ],
           "history": [
             {
@@ -24986,6 +25226,121 @@
               "type": "ajout",
               "sourceIds": [
                 "dlf-2026-11-19-plan-sauvetage-agriculture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupontaignan-etr-non-participation-frappes-iran",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Non-participation française aux frappes contre l’Iran",
+          "detail": "Demande que la France reste à l’écart des opérations américano-israéliennes.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "dupontaignan-nd-accueil-publications-officielles"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "dupontaignan-nd-accueil-publications-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupontaignan-etr-fin-bombardements-iran",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Arrêt immédiat des bombardements contre l’Iran",
+          "detail": "Le demande dans son message du 2 janvier reproduit sur son site.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "dupontaignan-nd-accueil-publications-officielles"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "dupontaignan-nd-accueil-publications-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupontaignan-etr-renonciation-iran-arme-nucleaire",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Renonciation de l’Iran à l’arme nucléaire",
+          "detail": "La demande dans le cadre d’un accord de paix.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "dupontaignan-nd-accueil-publications-officielles"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "dupontaignan-nd-accueil-publications-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupontaignan-etr-reouverture-detroit-ormuz",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Réouverture du détroit d’Ormuz",
+          "detail": "La demande dans le cadre d’un accord de paix.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "dupontaignan-nd-accueil-publications-officielles"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "dupontaignan-nd-accueil-publications-officielles"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupontaignan-ent-fin-obligation-facturation-electronique",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Suppression de l’obligation de facturation électronique",
+          "detail": "La demande dans son message du 2 janvier sur les risques pour les données des entreprises.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "dupontaignan-nd-accueil-publications-officielles"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "dupontaignan-nd-accueil-publications-officielles"
               ]
             }
           ]
@@ -25694,7 +26049,8 @@
           "sourceIds": [
             "publicsenat-2025-06-23-presidentielle-pas-candidat-pour-le-m",
             "blick-2026-11-09-glucksmann-200-milliards-ecologie",
-            "batiweb-2026-11-09-glucksmann-revolution-ecologique"
+            "batiweb-2026-11-09-glucksmann-revolution-ecologique",
+            "glucksmann-nd-livret-ecologique-souverainete"
           ],
           "history": [
             {
@@ -25730,7 +26086,8 @@
           "sourceIds": [
             "publicsenat-2025-06-23-presidentielle-pas-candidat-pour-le-m",
             "blick-2026-11-09-glucksmann-200-milliards-ecologie",
-            "batiweb-2026-11-09-glucksmann-revolution-ecologique"
+            "batiweb-2026-11-09-glucksmann-revolution-ecologique",
+            "glucksmann-nd-livret-ecologique-souverainete"
           ],
           "history": [
             {
@@ -25878,13 +26235,15 @@
           "themeKey": "edu",
           "subthemeKey": "edu-ecole",
           "title": "Rénovation du bâti scolaire",
-          "detail": "Raphaël Glucksmann propose de rénover le bâti scolaire, dans le cadre de son plan sur cinq ans pour l'école publique, selon Public Sénat (24 août 2026).",
+          "detail": "Propose de rénover 4 000 écoles primaires chaque année et plus de 2 800 collèges et lycées ; priorité aux établissements ayant fermé lors des chaleurs. Livret écologique présenté le 9 novembre 2026.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-24",
-          "lastChanged": "2026-08-24",
+          "lastChanged": "2027-01-02",
           "sourceIds": [
-            "publicsenat-2026-08-24-fiscalite-ecole-immigration-ce-que-pr"
+            "publicsenat-2026-08-24-fiscalite-ecole-immigration-ce-que-pr",
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
           ],
           "history": [
             {
@@ -25892,6 +26251,17 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-08-24-fiscalite-ecole-immigration-ce-que-pr"
+              ]
+            },
+            {
+              "date": "2027-01-02",
+              "type": "modification",
+              "before": "Objectif non chiffré.",
+              "after": "4 000 écoles primaires par an et plus de 2 800 collèges et lycées.",
+              "note": "Précision du livret de novembre ; rythme des collèges et lycées non précisé.",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
               ]
             }
           ]
@@ -26702,7 +27072,8 @@
           "sourceIds": [
             "blick-2026-11-09-glucksmann-200-milliards-ecologie",
             "batiweb-2026-11-09-glucksmann-revolution-ecologique",
-            "publicsenat-2026-11-09-glucksmann-200-milliards"
+            "publicsenat-2026-11-09-glucksmann-200-milliards",
+            "glucksmann-nd-livret-ecologique-souverainete"
           ],
           "history": [
             {
@@ -27162,6 +27533,356 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-22-glucksmann-kessaci-narcotrafic"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-prolongation-reacteurs-existants",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Prolongation et sécurisation des réacteurs nucléaires existants",
+          "detail": "Prévoit ces deux dispositions dans son livret écologique.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-souverainete",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-souverainete",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-controle-surete-independant",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Indépendance du contrôle de la sûreté et de la sécurité nucléaires",
+          "detail": "Propose de rétablir cette indépendance.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-souverainete",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-souverainete",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-retrait-partenariats-rosatom",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-nucleaire",
+          "title": "Retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom",
+          "detail": "Propose d’engager ce retrait.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-souverainete",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-souverainete",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-eco-electricite-hausse-plafonnee-inflation",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Hausse du prix de l’électricité plafonnée à l’inflation",
+          "detail": "Propose de garantir ce plafond.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-souverainete",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-souverainete",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-eco-heures-creuses-diurnes-electricite",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Multiplication des heures creuses électriques en journée",
+          "detail": "Pour les consommateurs et les TPE au tarif réglementé.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-souverainete",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-souverainete",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-recuperation-chaleur-data-centers",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Récupération obligatoire de la chaleur des centres de données",
+          "detail": "Pour alimenter les réseaux locaux.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-souverainete",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-souverainete",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-plan-fraicheur-urbain",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Plan national d’accès à la fraîcheur",
+          "detail": "Ombrage urbain, refuges climatiques et toitures fraîches, avec les collectivités.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-piscines-gratuites-canicule",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Gratuité des piscines pendant les canicules",
+          "detail": "Prévoit cette disposition pour l’accès à la fraîcheur.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-location-climatiseurs-urgence",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Location de climatiseurs d’urgence pendant les canicules",
+          "detail": "Prévoit cette disposition pour l’accès à la fraîcheur.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ent-negociation-travail-chaleurs-extremes",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Négociations sur le travail par chaleurs extrêmes",
+          "detail": "Avec les partenaires sociaux, pour adapter les conditions de travail.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-investissement-securite-civile-1-md",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-climat",
+          "title": "Un milliard d’euros pour la sécurité civile dès juin 2027",
+          "detail": "Investissement pour faire face aux canicules et aux incendies.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-log-fonds-avance-indemnisation-sinistres",
+          "themeKey": "log",
+          "subthemeKey": "log-territoires",
+          "title": "Fonds d’avance des indemnisations aux sinistrés",
+          "detail": "Propose d’avancer le paiement des dommages.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-adaptation",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-adaptation",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ecol-electrification-flottes-etat",
+          "themeKey": "ecol",
+          "subthemeKey": "ecol-transports",
+          "title": "Conversion à l’électrique des flottes de l’État",
+          "detail": "Commande publique privilégiant les véhicules fabriqués en France ou en Europe.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-etat-exemplaire",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-etat-exemplaire",
+                "glucksmann-2026-11-09-livret-ecologique"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-train-prioritaire-ministres",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Priorité au train pour les déplacements professionnels des ministres",
+          "detail": "Propose de privilégier le train plutôt que l’avion.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-09",
+          "lastChanged": "2026-11-09",
+          "sourceIds": [
+            "glucksmann-nd-livret-ecologique-etat-exemplaire",
+            "glucksmann-2026-11-09-livret-ecologique"
+          ],
+          "history": [
+            {
+              "date": "2026-11-09",
+              "type": "ajout",
+              "sourceIds": [
+                "glucksmann-nd-livret-ecologique-etat-exemplaire",
+                "glucksmann-2026-11-09-livret-ecologique"
               ]
             }
           ]
@@ -28094,6 +28815,98 @@
               ]
             }
           ]
+        },
+        {
+          "id": "herlin-sec-perpetuite-retroactive",
+          "themeKey": "sec",
+          "subthemeKey": "sec-peines",
+          "title": "Perpétuité rétroactive pour les personnes condamnées pour les crimes les plus graves",
+          "detail": "Propose qu’elles ne puissent plus sortir de prison ; cette rétroactivité est une proposition du candidat.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "herlin27-nd-mon-deprogramme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "herlin27-nd-mon-deprogramme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "herlin-sec-armement-securite-privee",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Armement des agents de sécurité privée",
+          "detail": "Après contrôle du ministère de l’Intérieur.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "herlin27-nd-mon-deprogramme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "herlin27-nd-mon-deprogramme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "herlin-def-annulation-dissuasion-avancee",
+          "themeKey": "def",
+          "subthemeKey": "def-industrie",
+          "title": "Annulation de la dissuasion nucléaire avancée",
+          "detail": "Propose d’annuler le dispositif porté par Emmanuel Macron.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "herlin27-nd-mon-deprogramme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "herlin27-nd-mon-deprogramme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "herlin-inst-retour-septennat",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Retour au septennat",
+          "detail": "Propose un mandat présidentiel de sept ans.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "herlin27-nd-mon-deprogramme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "herlin27-nd-mon-deprogramme"
+              ]
+            }
+          ]
         }
       ],
       "programmeUrl": "https://www.herlin27.fr/programme"
@@ -28290,6 +29103,52 @@
               "type": "ajout",
               "sourceIds": [
                 "lemonde-2026-12-20-hollande-centre"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hollande-etr-cessation-hostilites-iran",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Cessation immédiate des hostilités contre l’Iran",
+          "detail": "Demande rapportée par Le Parisien dans son direct du 2 janvier, d’après son message sur X.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "leparisien-2027-01-02-direct-iran"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2027-01-02-direct-iran"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hollande-etr-reprise-negociations-nucleaire-iran",
+          "themeKey": "etr",
+          "subthemeKey": "etr-proche-orient",
+          "title": "Reprise des négociations sur le nucléaire iranien",
+          "detail": "Demande rapportée par Le Parisien dans son direct du 2 janvier, d’après son message sur X.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "leparisien-2027-01-02-direct-iran"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "leparisien-2027-01-02-direct-iran"
               ]
             }
           ]
@@ -75466,6 +76325,468 @@
         }
       ],
       "birthYear": 1962
+    },
+    {
+      "id": "ncho",
+      "firstName": "Brigitte",
+      "lastName": "N’Cho",
+      "sortName": "ncho",
+      "party": "Révélation",
+      "partyShort": "Révélation",
+      "status": "declare",
+      "statusDate": "2026-07-29",
+      "statusSourceIds": [
+        "ladepeche-2026-07-29-ncho-candidature",
+        "ncho-nd-mon-histoire",
+        "ncho-2026-10-19-pacte-republicain"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-07-29",
+          "status": "declare",
+          "note": "Confirme sa candidature dans un entretien à La Dépêche du Midi publié le 29 juillet 2026 ; la date initiale de l’annonce n’est pas établie.",
+          "sourceIds": [
+            "ladepeche-2026-07-29-ncho-candidature",
+            "ncho-nd-mon-histoire",
+            "ncho-2026-10-19-pacte-republicain"
+          ]
+        }
+      ],
+      "bio": "Coiffeuse et cheffe d’entreprise à Toulouse, Brigitte N’Cho a fondé le mouvement Révélation. Arrivée de Côte d’Ivoire en 2002, elle a obtenu son CAP de coiffure en 2013 et a ouvert plusieurs salons.",
+      "currentRoles": [
+        "Coiffeuse et cheffe d’entreprise à Toulouse",
+        "Fondatrice du mouvement Révélation"
+      ],
+      "websiteUrl": "https://www.revelation2027.fr/",
+      "programmeUrl": "https://www.revelation2027.fr/programme/",
+      "measures": [
+        {
+          "id": "ncho-eco-carburant-120",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Carburant autour de 1,20 € le litre",
+          "detail": "Par une baisse des taxes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-fis-tva-5-premiere-necessite-energie",
+          "themeKey": "fis",
+          "subthemeKey": "fis-consommation",
+          "title": "TVA à 5 % sur les produits de première nécessité et l’énergie domestique",
+          "detail": "Propose ce taux réduit.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-agr-prix-planchers-lait-viande-cereales",
+          "themeKey": "agr",
+          "subthemeKey": "agr-revenus",
+          "title": "Prix planchers pour le lait, la viande et les céréales",
+          "detail": "Propose un prix minimum pour ces productions.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-agr-moratoire-mercosur",
+          "themeKey": "agr",
+          "subthemeKey": "agr-commerce",
+          "title": "Moratoire sur l’accord avec le Mercosur",
+          "detail": "Propose un moratoire, sans engagement explicite de sortie définitive.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-edu-classes-20-eleves",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Classes de 20 élèves au maximum",
+          "detail": "Propose ce plafond.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-san-100-sante-dentaire-lourd",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Extension du 100 % Santé aux soins dentaires lourds et aux prothèses",
+          "detail": "Propose cette extension.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-ent-interdiction-licenciement-automatisation",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Interdiction des licenciements fondés sur la seule automatisation",
+          "detail": "Vise les licenciements économiques dus à ce seul motif.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ncho-num-presence-humaine-services",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "Présence humaine obligatoire dans les services",
+          "detail": "À l’hôpital, à l’école et aux guichets publics.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "ncho-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ncho-nd-programme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raeymaekers",
+      "firstName": "Guido",
+      "lastName": "Raeymaekers",
+      "sortName": "raeymaekers",
+      "party": "Union cincinnatiste",
+      "partyShort": "UC",
+      "status": "declare",
+      "statusDate": "2026-05-01",
+      "statusSourceIds": [
+        "tendanceouest-2026-05-01-raeymaekers-candidature",
+        "raeymaekers-nd-biographie",
+        "raeymaekers-2026-07-02-communique-candidature"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-05-01",
+          "status": "declare",
+          "note": "Confirme sa candidature dans un entretien à Tendance Ouest publié le 1er mai 2026 ; la date initiale de l’annonce n’est pas établie.",
+          "sourceIds": [
+            "tendanceouest-2026-05-01-raeymaekers-candidature",
+            "raeymaekers-nd-biographie",
+            "raeymaekers-2026-07-02-communique-candidature"
+          ]
+        }
+      ],
+      "bio": "Chirurgien-dentiste installé à Caen, Guido Raeymaekers porte le mouvement Union cincinnatiste. Né en Belgique et naturalisé français en 1986, il a obtenu son doctorat en chirurgie dentaire en 1989.",
+      "currentRoles": [
+        "Chirurgien-dentiste à Caen"
+      ],
+      "websiteUrl": "https://candidat-2027.fr/",
+      "programmeUrl": "https://candidat-2027.fr/programme/",
+      "measures": [
+        {
+          "id": "raeymaekers-inst-gouvernement-technique-experts",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Gouvernement technique composé d’experts",
+          "detail": "Ministres choisis pour leur spécialité professionnelle.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-05-01",
+          "lastChanged": "2026-05-01",
+          "sourceIds": [
+            "tendanceouest-2026-05-01-raeymaekers-candidature"
+          ],
+          "history": [
+            {
+              "date": "2026-05-01",
+              "type": "ajout",
+              "sourceIds": [
+                "tendanceouest-2026-05-01-raeymaekers-candidature"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-inst-referendum-questions-societales",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum sur toute question sociétale",
+          "detail": "Propose de soumettre ces questions au vote.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-inst-diplome-bac-plus-cinq-elus",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Diplôme de niveau bac + 5 exigé pour être élu",
+          "detail": "Propose cette condition d’éligibilité.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-eco-aides-limitees-degressives",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prestations",
+          "title": "Aides sociales limitées et dégressives dans le temps",
+          "detail": "Cite le RSA et la complémentaire santé solidaire.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-def-armee-federation-europeenne",
+          "themeKey": "def",
+          "subthemeKey": "def-europe",
+          "title": "Armée d’une fédération européenne",
+          "detail": "Prévoit une armée relevant d’une présidence fédérale.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-edu-classes-de-niveau",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Classes organisées par niveau",
+          "detail": "Propose de regrouper les élèves selon leurs aptitudes.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-san-socle-remboursement-minimum",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Socle minimal et évolutif de soins remboursés",
+          "detail": "Propose de limiter les soins remboursables.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-san-ticket-moderateur-non-remboursable",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Ticket modérateur non remboursable et toujours positif",
+          "detail": "Éventuellement proportionnel aux revenus.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "raeymaekers-sec-magistrats-40-ans-experience",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Accès à la magistrature après 40 ans et un métier juridique",
+          "detail": "Sur concours, après une expérience juridique professionnelle.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2027-01-02",
+          "lastChanged": "2027-01-02",
+          "sourceIds": [
+            "raeymaekers-nd-programme"
+          ],
+          "history": [
+            {
+              "date": "2027-01-02",
+              "type": "ajout",
+              "sourceIds": [
+                "raeymaekers-nd-programme"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "questionnaire": {
@@ -79196,7 +80517,7 @@
             "value": -2,
             "note": "Propose d'annuler la « dissuasion nucléaire avancée ».",
             "measureIds": [
-              "herlin-def-missile-hypersonique"
+              "herlin-def-annulation-dissuasion-avancee"
             ],
             "sourceIds": [
               "herlin27-nd-mon-deprogramme"
@@ -79263,6 +80584,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch17-s2-desobeir-a-chaque-fois-que"
+            ]
+          },
+          "raeymaekers": {
+            "value": 2,
+            "note": "Propose une armée relevant d’une présidence fédérale européenne.",
+            "measureIds": [
+              "raeymaekers-def-armee-federation-europeenne"
+            ],
+            "sourceIds": [
+              "raeymaekers-nd-programme"
             ]
           }
         },
@@ -81861,7 +83192,7 @@
             "value": 2,
             "note": "Propose le retour au septennat.",
             "measureIds": [
-              "herlin-inst-ric"
+              "herlin-inst-retour-septennat"
             ],
             "sourceIds": [
               "herlin27-nd-mon-deprogramme"
@@ -83074,6 +84405,16 @@
             ],
             "sourceIds": [
               "rassemblementnational-nd-la-france-entreprend"
+            ]
+          },
+          "ncho": {
+            "value": 2,
+            "note": "Propose des prix planchers pour le lait, la viande et les céréales.",
+            "measureIds": [
+              "ncho-agr-prix-planchers-lait-viande-cereales"
+            ],
+            "sourceIds": [
+              "ncho-nd-programme"
             ]
           }
         },
@@ -85993,6 +87334,16 @@
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
             ]
+          },
+          "raeymaekers": {
+            "value": -2,
+            "note": "Propose un socle minimal et un ticket modérateur non remboursable.",
+            "measureIds": [
+              "raeymaekers-san-ticket-moderateur-non-remboursable"
+            ],
+            "sourceIds": [
+              "raeymaekers-nd-programme"
+            ]
           }
         }
       },
@@ -87930,6 +89281,16 @@
             ],
             "sourceIds": [
               "debout-la-france-2026-10-12-projet-justice"
+            ]
+          },
+          "herlin": {
+            "value": 2,
+            "note": "Propose une perpétuité sans sortie pour les crimes les plus graves.",
+            "measureIds": [
+              "herlin-sec-perpetuite-retroactive"
+            ],
+            "sourceIds": [
+              "herlin27-nd-mon-deprogramme"
             ]
           }
         }
@@ -107485,9 +108846,50 @@
       "sourceIds": [
         "sudradio-2026-12-31-voeux-candidats"
       ]
+    },
+    {
+      "id": "evt-dupontaignan-declaration-2027-01-02",
+      "date": "2027-01-02",
+      "type": "declaration",
+      "candidateIds": [
+        "dupontaignan"
+      ],
+      "text": "Réagit aux hausses de prix dans un message du 2 janvier reproduit sur son site de campagne.",
+      "quote": "« 2027 commence par une nouvelle offensive contre le pouvoir d’achat ! »",
+      "sourceIds": [
+        "dupontaignan-nd-accueil-publications-officielles"
+      ]
+    },
+    {
+      "id": "evt-ncho-candidature-2026-07-29",
+      "date": "2026-07-29",
+      "type": "candidature",
+      "candidateIds": [
+        "ncho"
+      ],
+      "text": "Confirme sa candidature dans un entretien à La Dépêche du Midi publié le 29 juillet 2026 ; la date initiale de l’annonce n’est pas établie.",
+      "sourceIds": [
+        "ladepeche-2026-07-29-ncho-candidature"
+      ]
+    },
+    {
+      "id": "evt-raeymaekers-candidature-2026-05-01",
+      "date": "2026-05-01",
+      "type": "candidature",
+      "candidateIds": [
+        "raeymaekers"
+      ],
+      "text": "Confirme sa candidature dans un entretien à Tendance Ouest publié le 1er mai 2026 ; la date initiale de l’annonce n’est pas établie.",
+      "sourceIds": [
+        "tendanceouest-2026-05-01-raeymaekers-candidature"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2027-01-02",
+      "text": "Veille du 2 janvier 2027 depuis le journal du 1er janvier, avec recherche web en direct et ouverture des documents. Deux candidatures antérieures ajoutées par rattrapage : Brigitte N’Cho, candidature attestée par son entretien à La Dépêche du 29 juillet 2026, et Guido Raeymaekers, entretien à Tendance Ouest du 1er mai 2026. Ces dates sont les attestations consultées, pas des dates initiales d’annonce établies. Deux faits de candidature correspondants ajoutés. L’ancienne déclaration de N’Cho du 22 mai, repérée en recherche, renvoie une erreur 404 et n’est pas citée. Mesures : 47 ajouts, Attal 5, Herlin 4, Dupont-Aignan 5, Hollande 2, Glucksmann 14, N’Cho 8 et Raeymaekers 9. Attal : courrier aux PME écrit le 11 décembre et publié le 2 janvier ; ajouts datés du courrier. Les écarts fiscaux cités par le candidat ne sont pas présentés comme des statistiques vérifiées. Huit mesures existantes confirmées. Une mesure précisée avec historique du jour : suppression de la CSG sur les premiers 3 000 € bruts de chaque salaire, y compris au-delà de ce seuil. Les comparaisons chiffrées du site avec Lisnard ne sont pas reprises comme évaluations indépendantes. Herlin : compléments ciblés du programme non daté, saisis au constat documentaire ; perpétuité rétroactive, sécurité privée, dissuasion et septennat. La rétroactivité souhaitée ne constitue pas un droit en vigueur. Dupont-Aignan : messages du 2 janvier lisibles et datés dans le fil officiel de son site ; Iran et facturation électronique. Les originaux Facebook ont échoué à l’ouverture ; la source conservée est la republication sur le site du candidat. Deux mesures existantes confirmées. Une déclaration hebdomadaire ajoutée sur le pouvoir d’achat, première de la semaine. Hollande : cessation des hostilités et négociations sur le nucléaire iranien, rapportées par Le Parisien ; message X original inaccessible. Il reste pressenti. Aucune seconde déclaration hebdomadaire ajoutée. Glucksmann : rattrapage des parties souveraineté, adaptation et État exemplaire du livret écologique présenté le 9 novembre 2026 ; trois mesures confirmées et une précisée avec historique, rénovation du bâti scolaire chiffrée, sans inventer de rythme annuel pour les collèges et lycées. N’Cho et Raeymaekers : premiers compléments ciblés des programmes non datés, saisis au constat du jour ; relecture intégrale à poursuivre par rotation. Le gouvernement technique de Raeymaekers est daté de l’entretien du 1er mai. Questionnaire : deux positions du test et deux de la banque ajoutées ; les références des positions d’Herlin sur le septennat et la dissuasion avancée sont rattachées aux mesures spécifiques, valeurs et notes conservées. Rotation fiscalité, entreprises et travail, Europe, économie et prix, sécurité, défense, institutions, écologie, numérique, logement, éducation, santé, agriculture et diplomatie dans le test et la banque. Le moratoire de N’Cho sur le Mercosur ne vaut pas demande de fin définitive de l’accord ; l’interdiction des licenciements pour seule automatisation ne vaut pas interdiction générale. Les classes de niveau de Raeymaekers ne précisent pas le dispositif exact du questionnaire au collège. Aucune position forcée ni énoncé ou version modifié. Revue complémentaire sur pages ouvertes : Herlin, accueil, programme et actualités ; Dupont-Aignan, accueils, fil et parrainages ; Glucksmann, accueil et trois chapitres ; Legendre, accueil ; Ruffin, accueil de l’ancien programme ; Cazeneuve, accueil ; Lisnard, site de campagne et Nouvelle Énergie ; N’Cho, histoire, programme, actualités et communiqué ; Raeymaekers, programme, biographie, communiqué et entretien. Presse du jour ouverte : Ouest-France confirme le soutien personnel de Daniel Fasquelle à Lisnard ; pas de retrait de Retailleau ni d’alliance entre les deux candidats établi. Fasquelle n’est pas un candidat recensé ; ce soutien est consigné ici sans événement attribué à tort à Retailleau. LCP couvre Philippe, Glucksmann, Mélenchon et Le Pen : annonces de déplacements, sans nouvelles mesures détaillées ; les réunions publiques ne sont pas ajoutées à l’agenda officiel. Le Monde couvre Lecornu, Philippe et Lisnard ; aucun retour en candidature de Lecornu établi. Le suivi du Dauphiné du 24 décembre a servi au contrôle des statuts de Bouamrane, Faure, Guedj, Maurel, Royal, Tondelier, Ruffin et des candidatures encore engagées ; ses dates divergentes et ses catégories ne sont pas recopiées. Berger, Castets, Castex et Lagarde : repérage nominatif complémentaire, sans modification fondée sur les seuls résultats. Autain également recherchée ; suivi nominatif du Parisien ouvert mais sans corps exploitable, aucun ajout depuis son extrait. Lisnard : proposition de tests de sécurité repérée par agrégateur, mais original X illisible ; aucun ajout fondé uniquement sur cet intermédiaire. Polyfact inaccessible, non utilisé pour attribuer de nouvelles positions. Parrainages : pages de Dupont-Aignan et Legendre, appels de N’Cho et Raeymaekers examinés ; objectif de 500 et demandes aux maires ne sont pas des promesses individuelles chiffrées. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur web : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index thématique des notices de la Commission ouvert ; aucune nouvelle intention de vote repérée ni moyenne ou projection ajoutée. Dernière enquête intégrée : Toluna du 20 décembre. Agenda : info.gouv.fr et Service Public ouverts ; dates annoncées et inscription déjà suivies, ouverture des parrainages toujours liée au décret. Aucune échéance modifiée ou recalculée. Cette passe poursuit la rotation hebdomadaire documentée et ne vaut pas revue exhaustive des 84 personnes ni de leurs programmes. Tous les candidats, identifiants, historiques, événements et journaux antérieurs sont conservés. Les huit sources antérieurement non référencées sont conservées ; avertissement examiné."
+    },
     {
       "date": "2027-01-01",
       "text": "Veille du 1er janvier 2027 depuis le journal du 31 décembre, avec recherche web en direct et ouverture des sources. Mesures : 25 ajouts, Attal 5, Becht 10, Agnelli 3, Tinland 3 et Montserrat 4. Attal : courrier aux taxis rédigé le 11 décembre et publié aujourd’hui ; ajouts datés du courrier, sans dater sa rédaction du jour. La réflexion sur le transport sanitaire n’est pas transformée en dispositif précis. Becht : complément ciblé de la page sécurité, non datée, saisi au constat documentaire ; les centres de redressement déjà suivis reçoivent une confirmation. Aucun nombre de places de prison ni immunité policière déduit. Agnelli : trois compléments climat et sécurité civile depuis son texte signé du 15 décembre, sans attribution d’une nouvelle annonce du jour. Tinland : trois compléments ciblés du programme non daté, cannabis, ISF et autoroutes ; les recettes estimées par le candidat ne sont pas présentées comme des résultats vérifiés. Montserrat : quatre compléments ciblés du programme non daté, Ukraine, OTAN et service civique. Ces relectures restent à poursuivre par rotation. Une mesure de Bertrand modifiée avec historique du jour : septennat unique, d’après la revue de presse de Nous France du 30 décembre ; l’article original du Figaro, ouvert, ne donne pas ce passage dans sa partie accessible. L’identifiant historique évoquant cinq ans est conservé. La recherche d’une autre voie pour les retraites ne suffit pas à saisir une nouvelle réforme précise ni un abandon explicite de la mesure antérieure de capitalisation. Questionnaire : quatre positions ajoutées dans le test, trois dans la banque et deux actualisées pour Bertrand. Rotation sécurité, fiscalité, écologie/transports, défense, diplomatie et institutions ; revue complémentaire travail, immigration et agriculture. Le maintien conditionnel dans l’OTAN ne vaut pas opposition définitive à toute sortie ; aucune position sur un commandement européen commun déduite. Les zones pour taxis ne définissent pas une politique de transports collectifs ; aucune position forcée. Aucun énoncé ni version modifié. Revue complémentaire sur pages ouvertes : Becht, accueil et sécurité ; Bertrand, accueil, vision et revue de presse du 30 ; Billetdoux, accueil et déclaration sans transcription nouvelle ; Agnelli, accueil, sommaire et climat ; Tinland, accueil/programme et signatures ; Montserrat, accueil et programme ; Dubuisson, accueil et espace élus ; Chevé, accueil téléchargé et lu directement après échec du lecteur web. Aucun autre changement établi dans ces pages ; un accueil ne vaut pas lecture exhaustive d’un programme. Presse ouverte : RTL du 1er janvier couvre Philippe, Retailleau, Lisnard, Attal, Riner, Villepin, Zemmour, Polony, Bertrand, Hollande et Glucksmann ; les hypothèses de retrait et de ralliement ne sont pas des décisions acquises. Le Figaro du 1er janvier sur Vallaud, Hollande et Glucksmann est ouvert : pas de ralliement personnel de Hollande établi. AFP/Maritima du 1er janvier couvre aussi Roussel, Bardella, Philippe, Polony, Dupont-Aignan et Hollande. Les vœux généraux ne donnent pas de mesure précise supplémentaire ; aucune seconde déclaration hebdomadaire ajoutée ni changement de candidature déduit. Parrainages : pages de Tinland et Dubuisson et appel de Montserrat examinés ; ni liste à venir, formulaire, objectif de 500 ni soutien citoyen ne vaut total daté de promesses. Aucun relevé ajouté. Accueil du Conseil constitutionnel téléchargé et lu directement après échec du lecteur : aucun nouveau décompte repéré sur cette page, sans contrôle exhaustif des publications. Sondages : index officiel des notices ouvert, dernière intention de vote Toluna du 20 décembre déjà intégrée ; aucune nouvelle enquête ajoutée ni moyenne d’agrégateur reprise. Agenda : info.gouv.fr et Service Public ouverts ; dates annoncées et inscription déjà suivies, décret encore attendu ; aucune échéance modifiée ni recalculée. Cette passe poursuit la rotation hebdomadaire ; elle ne vaut pas revue exhaustive des 82 personnes. Aucun candidat, mesure, source, question, sondage ou événement antérieur supprimé ; identifiants, historiques et journaux conservés. Les huit sources antérieurement non référencées sont conservées ; avertissement examiné."
