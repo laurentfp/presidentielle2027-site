@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "reports": [
+    {
+      "title": "Veille hebdomadaire — 27 décembre 2026 au 2 janvier 2027",
+      "path": "./reports/veille%20presidentielle%202027%202027-01-02.pdf",
+      "markdownPath": "./reports/veille%20presidentielle%202027%202027-01-02.md",
+      "date": "2 janvier 2027",
+      "editionDate": "2027-01-02",
+      "publicationDate": "2027-01-02",
+      "periodStart": "2026-12-27",
+      "periodEnd": "2027-01-02",
+      "cutoff": "2027-01-02T18:10:00+01:00",
+      "comparisonDate": "2026-12-26",
+      "comparisonPublicationDate": "2026-12-26",
+      "baseUpdatedAt": "2027-01-01T20:05:28Z",
+      "sourceCount": 62,
+      "summary": "Précisions institutionnelles de Lisnard, mesures ultramarines de Riner, congé d’accueil de Mélenchon et protection de l’enfance chez Asselineau. Courriers d’Attal distingués des annonces initiales ; budgets promulgués après censures, 14 axes France 2040 et conditions d’exécution."
+    },
     {
       "title": "Veille hebdomadaire — 20 au 26 décembre 2026",
       "path": "./reports/veille%20presidentielle%202027%202026-12-26.pdf",
@@ -93,19 +109,19 @@
   "matrix": [
     {
       "theme": "Démographie",
-      "actor": "Insee ; Attal",
-      "analysis": "Inchangé — Insee ; Attal. Pas de nouvelle cible démographique vérifiée. Abondement naissance réexpliqué, sans effet natalité démontré.",
-      "implication": "Fait établi : document de campagne. Inférence : distinguer redistribution et natalité. Projection Insee conditionnelle ; hypothèses détaillées dans la synthèse.",
-      "decision": "Inchangé",
-      "editionDate": "2026-12-26",
+      "actor": "Mélenchon ; Insee",
+      "analysis": "Suivi renforcé — Mélenchon ; Insee. Congé d’accueil précisé, sans objectif natalité quantifié.",
+      "implication": "Fait établi : vingt semaines par parent. Inférence : ne pas en déduire un effet sur les naissances ; tester revenu, couverture et emploi.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C17",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "26 décembre 2026",
-          "title": "Retraite par capitalisation : explications du projet",
-          "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
-          "note": ""
+          "id": "C12",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire",
+          "publisher": "La Dépêche du Midi",
+          "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
+          "kind": "presse",
+          "date": "2026-12-29"
         },
         {
           "id": "T1",
@@ -119,18 +135,26 @@
     },
     {
       "theme": "IA et emploi",
-      "actor": "Attal",
-      "analysis": "Suivi renforcé — Attal. Complément documentaire : formation et reconversion ; débat du 8, compte rendu du 25.",
-      "implication": "Fait établi : objectifs de formation. Inférence : emplois accessibles en 2040 seulement si compétences et débouchés concordent ; coûts et certification manquent.",
+      "actor": "Attal ; Dares / France Stratégie",
+      "analysis": "Suivi renforcé — Attal ; Dares / France Stratégie. Publication PME et régulation des robotaxis.",
+      "implication": "Fait établi : objectifs de formation et licences. Scénario : emplois accessibles en 2040 si compétences et débouchés concordent ; transition des métiers à financer.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C5",
+          "id": "C11",
+          "title": "Gabriel Attal et Antoine Armand s’adressent aux chauffeurs de taxi",
+          "publisher": "Attal Président",
+          "url": "https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand",
+          "kind": "programme",
+          "date": "2027-01-01 ; courrier du 11 décembre"
+        },
+        {
+          "id": "C19",
           "publisher": "Campagne Gabriel Attal",
-          "date": "25 décembre 2026",
-          "title": "Formation professionnelle : Robin Reda devant le Medef",
-          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
+          "date": "2 janvier 2027 ; courrier du 11 décembre 2026",
+          "title": "Courrier aux dirigeants de PME",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-pme",
           "note": ""
         },
         {
@@ -146,51 +170,51 @@
     {
       "theme": "Productivité",
       "actor": "Attal ; Eurostat",
-      "analysis": "Suivi renforcé — Attal ; Eurostat. Pas de gain réalisé prouvé ; les objectifs IA restent distincts des observations macroéconomiques.",
-      "implication": "Fait établi : données réelles de productivité, pas causalité IA. Scénario : gains possibles si investissement, organisation et partage salarial suivent.",
-      "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "analysis": "Inchangé — Attal ; Eurostat. Politique commune d’IA réexpliquée ; pas de gain français nouveau démontré.",
+      "implication": "Fait établi : propositions, distinctes des observations Eurostat. Inférence : tester adoption, organisation et partage des gains, sans causalité IA présumée.",
+      "decision": "Inchangé",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C5",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "25 décembre 2026",
-          "title": "Formation professionnelle : Robin Reda devant le Medef",
-          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
-          "note": ""
+          "id": "C8",
+          "title": "Une PAC de l'intelligence artificielle : on vous explique la proposition de Gabriel Attal",
+          "publisher": "Gabriel Attal — campagne présidentielle",
+          "url": "https://attalpresident.fr/actualites/pac-de-l-ia-gabriel-attal-explication",
+          "kind": "programme",
+          "date": "2026-12-29"
         },
         {
           "id": "T18",
           "publisher": "Eurostat",
           "date": "8 décembre 2026",
           "title": "EU labour productivity growth increased in Q3 2026",
-          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261208-3",
-          "note": "Observation UE, troisième trimestre 2026 sur un an, PIB réel par personne et par heure ; pas de causalité IA ni d’extrapolation à 2040."
+          "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261208-3",
+          "note": "Observation UE, troisième trimestre 2026 comparé au même trimestre 2025, PIB en volume par personne ou heure travaillée ; ni causalité IA ni projection 2040."
         }
       ]
     },
     {
       "theme": "Industrie",
-      "actor": "Attal ; RTE",
-      "analysis": "Suivi renforcé — Attal ; RTE. Électrification et véhicule accessible précisés dans des récapitulatifs.",
-      "implication": "Fait établi : propositions. Inférence : tester capacités, chaînes européennes et réseaux ; aucun emploi net 2040 ni prix industriel garanti.",
+      "actor": "Riner ; Attal ; RTE",
+      "analysis": "Suivi renforcé — Riner ; Attal ; RTE. Pôles ultramarins et investissements PME documentés.",
+      "implication": "Fait établi : orientations sans coût consolidé. Scénario : emplois et autonomie si énergie, compétences et débouchés suivent ; pas de gain net chiffré.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C3",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "23 décembre 2026",
-          "title": "Électrifier la France : le plan Messmer II",
-          "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
-          "note": ""
+          "id": "C4",
+          "title": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "publisher": "Martinique La 1ère — France Télévisions",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "kind": "entretien",
+          "date": "2026-12-29"
         },
         {
-          "id": "C4",
+          "id": "C19",
           "publisher": "Campagne Gabriel Attal",
-          "date": "25 décembre 2026",
-          "title": "Une voiture électrique à 10 000 €",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+          "date": "2 janvier 2027 ; courrier du 11 décembre 2026",
+          "title": "Courrier aux dirigeants de PME",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-pme",
           "note": ""
         },
         {
@@ -205,35 +229,32 @@
     },
     {
       "theme": "Finances publiques",
-      "actor": "Direction du Budget ; candidats suivis",
-      "analysis": "Ajout / modification — Direction du Budget ; candidats suivis. Consignes de réserve et de report ; nouveau repère documentaire HCFP antérieur à la période.",
-      "implication": "Fait établi : publication et comptes rendus. Inférence : réserve temporaire ≠ économie durable ; tester coûts de transition et exécution. HCFP ne valide aucun programme.",
+      "actor": "Institutions ; Attal",
+      "analysis": "Ajout / modification — Institutions ; Attal. Budgets publiés ; dépenses, fiscalité et investissements à articuler.",
+      "implication": "Fait établi : promulgation après censures. Inférence : distinguer autorisation et exécution ; coûts nets manquants. HCFP : hypothèses générales, pas validation de programme.",
       "decision": "Ajout / modification",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "G7",
-          "publisher": "Polradar",
-          "date": "22 décembre 2026",
-          "title": "Bercy relève la réserve de précaution du budget 2027",
-          "url": "https://polradar.fr/breves/budget-2027-reserve-precaution-bercy/",
-          "note": "Texte sous CC BY 4.0 ; recoupement du compte rendu du Monde et de la référence officielle."
+          "id": "G1",
+          "publisher": "Conseil constitutionnel",
+          "date": "30 décembre 2026",
+          "title": "Décision n° 2026-919 DC — loi de finances pour 2027",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
         },
         {
-          "id": "G8",
-          "publisher": "Direction du Budget",
-          "date": "22 décembre 2026",
-          "title": "Publication de la circulaire de lancement de gestion 2027",
-          "url": "https://www.budget.gouv.fr/calendrier-budgetaire/publication-dune-circulaire-4",
-          "note": ""
+          "id": "G2",
+          "publisher": "Conseil constitutionnel",
+          "date": "30 décembre 2026",
+          "title": "Décision n° 2026-918 DC — financement de la sécurité sociale pour 2027",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm"
         },
         {
-          "id": "G4",
-          "publisher": "Direction du Budget",
-          "date": "21 décembre 2026 ; publication le 22",
-          "title": "Circulaire CPPB2620565C : gestion budgétaire 2027 et réserve de précaution",
-          "url": "https://www.budget.gouv.fr/documentation/file-download/34643",
-          "note": "Référence ouverte au lecteur web ; PDF scanné sans texte extractible. Les chiffres de gestion sont attribués aux comptes rendus G6–G7, pas à une transcription primaire."
+          "id": "G3",
+          "publisher": "Franceinfo",
+          "date": "31 décembre 2026",
+          "title": "Les textes budgétaires pour 2027 promulgués au Journal officiel",
+          "url": "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html"
         },
         {
           "id": "T22",
@@ -255,34 +276,34 @@
     },
     {
       "theme": "Éducation",
-      "actor": "Attal ; Lisnard",
-      "analysis": "Suivi renforcé — Attal ; Lisnard. Comptes rendus scolaires et formation ; dénomination crédit scolarité constatée sans date de changement.",
-      "implication": "Fait établi : compléments documentaires. Scénario : autonomie en 2040 si apprentissages et insertion progressent ; recrutement, inclusion et moyens à établir.",
+      "actor": "Riner ; Lisnard ; Asselineau",
+      "analysis": "Suivi renforcé — Riner ; Lisnard ; Asselineau. Formation ultramarine, garantie territoriale et prévention scolaire.",
+      "implication": "Fait établi : engagements. Scénario : autonomie accrue si enseignants, soins et financement disponibles ; projections d’effectifs ≠ économies automatiques.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C6",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "24 décembre 2026",
-          "title": "Débat sur l’école : Robin Reda porte la vision de Gabriel Attal",
-          "url": "https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique",
-          "note": ""
+          "id": "C1",
+          "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-28",
+          "kind": "entretien"
         },
         {
-          "id": "C5",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "25 décembre 2026",
-          "title": "Formation professionnelle : Robin Reda devant le Medef",
-          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
-          "note": ""
+          "id": "C4",
+          "title": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "publisher": "Martinique La 1ère — France Télévisions",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "kind": "entretien",
+          "date": "2026-12-29"
         },
         {
-          "id": "C11",
-          "publisher": "Nouvelle Énergie / David Lisnard",
-          "date": "non daté ; consulté le 26 décembre 2026",
-          "title": "École : le projet de David Lisnard",
-          "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+          "id": "C20",
+          "publisher": "UPR",
+          "date": "1er janvier 2027",
+          "title": "François Asselineau invité de Marc Tellenne sur Karl Zero",
+          "url": "https://upr.fr/actualites/francois-asselineau-invite-de-marc-tellenne-sur-karl-zero-01-01-2027",
           "note": ""
         },
         {
@@ -305,19 +326,18 @@
     },
     {
       "theme": "Énergie",
-      "actor": "Attal",
-      "analysis": "Suivi renforcé — Attal. Objectifs réexpliqués ; aucune nouvelle capacité mise en service établie.",
-      "implication": "Fait établi : campagne. Inférence : séquencer usages, production, prix et réseaux. Scénarios RTE/ADEME et bilans SDES ne sont pas des positions candidates.",
-      "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "actor": "Institutions ; Attal ; RTE / ADEME / SDES",
+      "analysis": "Ajout / modification — Institutions ; Attal ; RTE / ADEME / SDES. Résiliation de certains contrats photovoltaïques validée sous réserve.",
+      "implication": "Fait établi : changement juridique, pas capacité retirée. Inférence : tester sécurité d’investissement, prix et électrification ; aucune trajectoire 2040 assurée.",
+      "decision": "Ajout / modification",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C3",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "23 décembre 2026",
-          "title": "Électrifier la France : le plan Messmer II",
-          "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
-          "note": ""
+          "id": "G1",
+          "publisher": "Conseil constitutionnel",
+          "date": "30 décembre 2026",
+          "title": "Décision n° 2026-919 DC — loi de finances pour 2027",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
         },
         {
           "id": "T20",
@@ -330,7 +350,7 @@
         {
           "id": "T9",
           "publisher": "ADEME",
-          "date": "mars 2024",
+          "date": "travaux 2019–2021 ; actualisation 2024 ; page consultée le 2 janvier 2027",
           "title": "Transition(s) 2050 — synthèse, édition actualisée",
           "url": "https://www.ademe.fr/les-futurs-en-transition/les-scenarios",
           "note": "Scénarios, France métropolitaine, horizon 2050 ; travaux 2019–2021 actualisés en 2024 ; hypothèse climatique commune +2,1 °C en 2100. Aucune prévision unique et aucune validation de programme."
@@ -347,61 +367,53 @@
     },
     {
       "theme": "Eau",
-      "actor": "Engagements ultramarins suivis ; OFB / SIE ; BRGM",
-      "analysis": "Inchangé — Engagements ultramarins suivis ; OFB / SIE ; BRGM. Pas de changement significatif vérifié des engagements analysés le 19.",
-      "implication": "Fait établi : repères conservés. Scénario : résilience en 2040 si ouvrages et entretien suivent. Sispea observe des services ; Explore2 exige une lecture territorialisée.",
-      "decision": "Inchangé",
-      "editionDate": "2026-12-26",
+      "actor": "Riner ; OFB / SIE ; BRGM",
+      "analysis": "Ajout / modification — Riner ; OFB / SIE ; BRGM. Plan sur cinq ans documenté après la clôture du 26.",
+      "implication": "Fait établi : annonce. Scénario : continuité 2040 si ouvrages et entretien financés ; coûts, risques et tarifs manquent. Explore2 métropolitain non transposable aux Antilles.",
+      "decision": "Ajout / modification",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "B1",
-          "publisher": "PresiTracker2027",
-          "date": "19 décembre 2026",
-          "title": "Veille du 13 au 19 décembre 2026",
-          "url": "https://laurentfp.github.io/presidentielle2027-site/reports/veille%20presidentielle%202027%202026-12-19.pdf",
-          "note": ""
+          "id": "C3",
+          "title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
+          "publisher": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
+          "kind": "presse",
+          "date": "2026-12-27"
         },
         {
           "id": "T12",
           "publisher": "OFB / Système d’information sur l’eau",
-          "date": "rapport 2026 ; observations 2024 ; consulté le 26 décembre 2026",
+          "date": "juin 2026 ; données 2024",
           "title": "Observatoire des services publics d’eau et d’assainissement — panorama des services",
           "url": "https://ofb.gouv.fr/doc/observatoire-des-services-publics-eau-et-assainissement-panorama-des-services-et-de-leur",
-          "note": "Observations Sispea 2024, France : échantillon de services déclarants, couverture variable selon la compétence. Aucun débit futur déduit de ces données."
+          "note": "OFB / SIE, observations Sispea des services français en 2024 ; couverture variable des services déclarants, 92 à 99 % de la population selon compétence ; aucune projection locale 2040."
         },
         {
           "id": "T13",
           "publisher": "BRGM / consortium Explore2",
-          "date": "28 juin 2024 (restitution)",
-          "title": "Explore2 : des clés pour la gestion de l’eau de demain",
+          "date": "20 août 2025",
+          "title": "Explore2 : simuler les possibles futurs de la ressource en eau en France",
           "url": "https://www.brgm.fr/fr/reference-projet-acheve/explore2-simuler-possibles-futurs-ressource-eau-france",
-          "note": "Projections hydroclimatiques, France hexagonale, XXIe siècle, plusieurs scénarios d’émissions ; besoin d’études spécifiques outre-mer."
+          "note": "Projections hydroclimatiques en France métropolitaine, XXIe siècle, plusieurs scénarios climatiques. Ne caractérise pas directement les réseaux ni la ressource aux Antilles."
         }
       ]
     },
     {
       "theme": "Alimentation",
-      "actor": "Batho ; Attal ; Agreste ; FranceAgriMer",
-      "analysis": "Inchangé — Batho ; Attal ; Agreste ; FranceAgriMer. Priorité environnementale réaffirmée ; pas de nouvelle trajectoire agricole vérifiée.",
-      "implication": "Fait établi : déclarations. Inférence : tester concurrence d’usages des sols, notamment avec les carburants ; ne pas déduire la causalité des prix d’un propos candidat.",
-      "decision": "Inchangé",
-      "editionDate": "2026-12-26",
+      "actor": "Riner ; Agreste ; FranceAgriMer",
+      "analysis": "Suivi renforcé — Riner ; Agreste ; FranceAgriMer. Prix fixes pour dix produits précisés.",
+      "implication": "Fait établi : proposition. Inférence : accessibilité ≠ souveraineté productive ; tester approvisionnement, marges, revenus agricoles et dépendances par filière.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C13",
-          "publisher": "Delphine Batho",
-          "date": "24 décembre 2026",
-          "title": "La santé c’est la priorité absolue",
-          "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
-          "note": ""
-        },
-        {
           "id": "C4",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "25 décembre 2026",
-          "title": "Une voiture électrique à 10 000 €",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
-          "note": ""
+          "title": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "publisher": "Martinique La 1ère — France Télévisions",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "kind": "entretien",
+          "date": "2026-12-29"
         },
         {
           "id": "T14",
@@ -423,19 +435,19 @@
     },
     {
       "theme": "Adaptation climatique",
-      "actor": "Batho ; HCC",
-      "analysis": "Inchangé — Batho ; HCC. Pas de dispositif nouveau suffisamment documenté retenu ; priorité réaffirmée.",
-      "implication": "Fait établi : orientation de campagne et diagnostic HCC. Scénario : bénéfices 2040 conditionnés à des plans locaux et budgets ; aucune baisse de risque quantifiée.",
-      "decision": "Inchangé",
-      "editionDate": "2026-12-26",
+      "actor": "Lisnard ; HCC",
+      "analysis": "Suivi renforcé — Lisnard ; HCC. Responsabilité proposée à la place de la précaution ; aucun nouveau plan d’adaptation détaillé retenu.",
+      "implication": "Fait établi : méthode juridique. Inférence : mesurer effets sur prévention des risques et investissement ; diagnostic HCC indépendant des positions candidates.",
+      "decision": "Suivi renforcé",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C13",
-          "publisher": "Delphine Batho",
-          "date": "24 décembre 2026",
-          "title": "La santé c’est la priorité absolue",
-          "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
-          "note": ""
+          "id": "C1",
+          "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "publisher": "Le Grand Continent",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-28",
+          "kind": "entretien"
         },
         {
           "id": "T11",
@@ -444,48 +456,47 @@
           "title": "Rapport annuel grand public 2026",
           "url": "https://www.hautconseilclimat.fr/publications/rapport-annuel-grand-public-2026/",
           "note": "Diagnostic national et recommandations d’atténuation et d’adaptation ; horizons 2030–2035, sans validation de programme."
-        },
-        {
-          "id": "T13",
-          "publisher": "BRGM / consortium Explore2",
-          "date": "28 juin 2024 (restitution)",
-          "title": "Explore2 : des clés pour la gestion de l’eau de demain",
-          "url": "https://www.brgm.fr/fr/reference-projet-acheve/explore2-simuler-possibles-futurs-ressource-eau-france",
-          "note": "Projections hydroclimatiques, France hexagonale, XXIe siècle, plusieurs scénarios d’émissions ; besoin d’études spécifiques outre-mer."
         }
       ]
     },
     {
       "theme": "Politique de santé",
-      "actor": "Attal ; Batho ; DREES",
-      "analysis": "Ajout / modification — Attal ; Batho ; DREES. Couverture élargie : hôpital, prévention et accès aux soins ; annonces initiales parfois antérieures.",
-      "implication": "Fait établi : propositions attribuées. Inférence : tester consultations nettes, effectifs disponibles, implantation et financement ; nombres de médecins ≠ temps médical.",
+      "actor": "Attal ; Riner ; Asselineau ; institutions",
+      "analysis": "Ajout / modification — Attal ; Riner ; Asselineau ; institutions. Courriers santé mentale, chlordécone, soins aux victimes ; pénalité de rendez-vous censurée.",
+      "implication": "Fait établi : propositions et censure distinctes. Scénario : accès amélioré si effectifs et financement ; professionnels recensés ≠ temps de soin disponible.",
       "decision": "Ajout / modification",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C1",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "20 décembre 2026",
-          "title": "Lettre aux médecins et aux soignants, par Jean-François Rousset",
-          "url": "https://attalpresident.fr/actualites/jean-francois-rousset-lettre-medecins-soignants",
+          "id": "C10",
+          "title": "Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre s'adressent aux psychologues",
+          "publisher": "Attal Président",
+          "url": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+          "kind": "programme",
+          "date": "2026-12-31 ; courrier du 11 décembre"
+        },
+        {
+          "id": "C3",
+          "title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner a tenu son premier meeting et défendu sa candidature malgré les critiques",
+          "publisher": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
+          "kind": "presse",
+          "date": "2026-12-27"
+        },
+        {
+          "id": "C20",
+          "publisher": "UPR",
+          "date": "1er janvier 2027",
+          "title": "François Asselineau invité de Marc Tellenne sur Karl Zero",
+          "url": "https://upr.fr/actualites/francois-asselineau-invite-de-marc-tellenne-sur-karl-zero-01-01-2027",
           "note": ""
         },
         {
-          "id": "C2",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "22 décembre 2026",
-          "title": "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
-          "url": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
-          "note": ""
-        },
-        {
-          "id": "C13",
-          "publisher": "Delphine Batho",
-          "date": "24 décembre 2026",
-          "title": "La santé c’est la priorité absolue",
-          "url": "https://www.delphinebatho.fr/la-sante-cest-la-priorite-absolue/",
-          "note": ""
+          "id": "G2",
+          "publisher": "Conseil constitutionnel",
+          "date": "30 décembre 2026",
+          "title": "Décision n° 2026-918 DC — financement de la sécurité sociale pour 2027",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm"
         },
         {
           "id": "T7",
@@ -499,19 +510,19 @@
     },
     {
       "theme": "Défense",
-      "actor": "Attal ; SGDSN / ministère des Armées",
-      "analysis": "Inchangé — Attal ; SGDSN / ministère des Armées. Compte rendu de Kyiv consolide les engagements déjà présentés.",
-      "implication": "Fait établi : réaffirmation, pas mise en œuvre. Scénario : capacités européennes si financement, industrie et coopération suivent ; risques et coûts non chiffrés ici.",
+      "actor": "Candidats réagissant sur Cuba ; ministère des Armées",
+      "analysis": "Inchangé — Candidats réagissant sur Cuba ; ministère des Armées. Condamnations rapportées ; pas de nouveau paquet capacitaire chiffré retenu.",
+      "implication": "Fait établi : déclarations. Inférence : autonomie sécuritaire et capacités militaires requièrent moyens et coopération ; pas d’alliance commune déduite.",
       "decision": "Inchangé",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C7",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "21 décembre 2026",
-          "title": "Trois jours en Ukraine : récit du déplacement",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
-          "note": ""
+          "id": "C13",
+          "title": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+          "publisher": "LCP",
+          "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28",
+          "kind": "presse"
         },
         {
           "id": "T16",
@@ -533,35 +544,43 @@
     },
     {
       "theme": "Souveraineté européenne",
-      "actor": "Mélenchon ; Attal",
-      "analysis": "Suivi renforcé — Mélenchon ; Attal. Précisions de méthode institutionnelle et rapport au droit européen ; réaffirmation d’Attal.",
-      "implication": "Fait établi : déclarations. Inférence : examiner procédures et accords ; une intention politique ne démontre pas sa faisabilité juridique ni l’autonomie stratégique 2040.",
+      "actor": "Glucksmann ; Attal ; Lisnard",
+      "analysis": "Suivi renforcé — Glucksmann ; Attal ; Lisnard. Réactions à Cuba, politique IA et rapport aux normes.",
+      "implication": "Fait établi : positions attribuées. Inférence : tester accords européens, dette commune et articulation des droits ; autonomie 2040 non acquise.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
+          "id": "C13",
+          "title": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+          "publisher": "LCP",
+          "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28",
+          "kind": "presse"
+        },
+        {
+          "id": "C14",
+          "title": "Frappes américaines sur Cuba : Gabriel Attal veut une Europe capable de peser",
+          "publisher": "Gabriel Attal — campagne présidentielle",
+          "url": "https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe",
+          "kind": "programme",
+          "date": "2026-12-29"
+        },
+        {
           "id": "C8",
+          "title": "Une PAC de l'intelligence artificielle : on vous explique la proposition de Gabriel Attal",
+          "publisher": "Gabriel Attal — campagne présidentielle",
+          "url": "https://attalpresident.fr/actualites/pac-de-l-ia-gabriel-attal-explication",
+          "kind": "programme",
+          "date": "2026-12-29"
+        },
+        {
+          "id": "C1",
+          "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
           "publisher": "Le Grand Continent",
-          "date": "21 décembre 2026",
-          "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
-          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
-          "note": ""
-        },
-        {
-          "id": "C19",
-          "publisher": "Le Monde",
-          "date": "24 décembre 2026",
-          "title": "Le recours contesté à l’article 11 pour passer à la VIe République",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
-          "note": ""
-        },
-        {
-          "id": "C7",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "21 décembre 2026",
-          "title": "Trois jours en Ukraine : récit du déplacement",
-          "url": "https://attalpresident.fr/actualites/gabriel-attal-ukraine-kyiv-recit-deplacement",
-          "note": ""
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-28",
+          "kind": "entretien"
         },
         {
           "id": "T17",
@@ -575,35 +594,34 @@
     },
     {
       "theme": "Contrat intergénérationnel",
-      "actor": "Attal ; Direction du Budget",
-      "analysis": "Suivi renforcé — Attal ; Direction du Budget. Capitalisation réexpliquée ; investissement et coût des transitions à comparer.",
-      "implication": "Fait établi : comptes rendus, rendements de campagne hypothétiques. Scénario : gains pour les trentenaires seulement si couverture équitable, frais et risques maîtrisés.",
+      "actor": "Mélenchon ; Attal ; institutions",
+      "analysis": "Suivi renforcé — Mélenchon ; Attal ; institutions. Congé, transmission immobilière et gel de prestations.",
+      "implication": "Fait établi : statuts distincts. Scénario : gains pour les trentenaires si indemnisation et financement équitables ; risque d’écart entre héritiers et non-héritiers.",
       "decision": "Suivi renforcé",
-      "editionDate": "2026-12-26",
+      "editionDate": "2027-01-02",
       "sources": [
         {
-          "id": "C16",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "24 décembre 2026",
-          "title": "Retraites : le système libre, simple et universel",
-          "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
-          "note": ""
+          "id": "C12",
+          "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire",
+          "publisher": "La Dépêche du Midi",
+          "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
+          "kind": "presse",
+          "date": "2026-12-29"
         },
         {
-          "id": "C17",
-          "publisher": "Campagne Gabriel Attal",
-          "date": "26 décembre 2026",
-          "title": "Retraite par capitalisation : explications du projet",
-          "url": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications",
-          "note": ""
+          "id": "C7",
+          "title": "Gabriel Attal et Xavier Lépine s'adressent aux agents immobiliers",
+          "publisher": "Gabriel Attal — campagne présidentielle",
+          "url": "https://attalpresident.fr/actualites/agents-immobiliers-courrier-gabriel-attal-xavier-lepine",
+          "kind": "programme",
+          "date": "2026-12-29 ; courrier du 11 décembre"
         },
         {
-          "id": "G7",
-          "publisher": "Polradar",
-          "date": "22 décembre 2026",
-          "title": "Bercy relève la réserve de précaution du budget 2027",
-          "url": "https://polradar.fr/breves/budget-2027-reserve-precaution-bercy/",
-          "note": "Texte sous CC BY 4.0 ; recoupement du compte rendu du Monde et de la référence officielle."
+          "id": "G1",
+          "publisher": "Conseil constitutionnel",
+          "date": "30 décembre 2026",
+          "title": "Décision n° 2026-919 DC — loi de finances pour 2027",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
         },
         {
           "id": "T1",
